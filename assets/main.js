@@ -22,3 +22,16 @@ document.querySelector('#inquiry-form')?.addEventListener('submit',async e=>{
     if(status){status.textContent='Submission failed. Please email cynthiasu@lemesy.com directly.';status.className='err'}
   }finally{if(button)button.disabled=false}
 });
+
+// OEM video: fall back to the still image if no video file is available
+const oemVideo = document.querySelector('.oem-video');
+if (oemVideo) {
+  const v = oemVideo.querySelector('video');
+  let failed = false;
+  const fail = () => { if (failed) { return } failed = true; oemVideo.classList.add('video-missing') };
+  v.addEventListener('error', fail);
+  v.querySelectorAll('source').forEach((s) => s.addEventListener('error', () => {
+    if (v.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) fail();
+  }));
+  window.setTimeout(() => { if (!failed && v.readyState === 0 && !v.videoWidth) fail(); }, 8000);
+}
