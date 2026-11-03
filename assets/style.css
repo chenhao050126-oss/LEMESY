@@ -158,3 +158,18 @@
 .listing-grid{grid-template-columns:1fr}
 .spec-table th{width:120px}
 }
+
+/* ---- team banner ---- */
+.team-section{background:#fff}
+.team-banner{line-height:0;margin:0;padding:0}
+.team-banner img{display:block;width:100%;height:auto}
+.team-banner a{display:block}
+.team-mobile{display:none;padding:34px 5% 30px}
+@media(max-width:760px){
+.team-banner{display:none}
+.team-mobile{display:block}
+.team-mobile h2{font-size:clamp(30px,8.5vw,40px);line-height:1.02;margin-bottom:12px}
+.team-mobile p{font-size:13px;color:#5f5a56}
+.team-mobile .feature-list{margin:14px 0 18px}
+.team-mobile .button{margin-top:4px}
+}
