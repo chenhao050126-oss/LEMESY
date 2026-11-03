@@ -33,5 +33,4 @@ if (oemVideo) {
   v.querySelectorAll('source').forEach((s) => s.addEventListener('error', () => {
     if (v.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) fail();
   }));
-  window.setTimeout(() => { if (!failed && v.readyState === 0 && !v.videoWidth) fail(); }, 8000);
 }
