@@ -34,3 +34,55 @@ if (oemVideo) {
     if (v.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) fail();
   }));
 }
+
+/* A CLOSER LOOK — factory gallery carousel */
+(function () {
+  var rail = document.getElementById('closer-rail');
+  if (!rail) { return }
+  var items = rail.querySelectorAll('.closer-item');
+  var total = items.length;
+  if (total < 2) { return }
+  var dots = document.querySelectorAll('.closer-dots button');
+  var idxEl = document.getElementById('closer-idx');
+  var prev = document.getElementById('closer-prev');
+  var next = document.getElementById('closer-next');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  function behavior() { return reduce.matches ? 'auto' : 'smooth' }
+  function step() { return items[1].offsetLeft - items[0].offsetLeft }
+  function current() {
+    var i = Math.round(rail.scrollLeft / step());
+    return Math.max(0, Math.min(total - 1, i));
+  }
+  function sync() {
+    var i = current();
+    if (idxEl) { idxEl.textContent = (i + 1 < 10 ? '0' : '') + (i + 1) }
+    for (var d = 0; d < dots.length; d++) {
+      dots[d].setAttribute('aria-current', d === i ? 'true' : 'false');
+    }
+    if (prev) { prev.disabled = rail.scrollLeft <= 2 }
+    if (next) { next.disabled = rail.scrollLeft >= rail.scrollWidth - rail.clientWidth - 2 }
+  }
+  function to(i) {
+    i = Math.max(0, Math.min(total - 1, i));
+    rail.scrollTo({ left: items[i].offsetLeft - items[0].offsetLeft, behavior: behavior() });
+  }
+
+  if (prev) { prev.addEventListener('click', function () { to(current() - 1) }) }
+  if (next) { next.addEventListener('click', function () { to(current() + 1) }) }
+  for (var d = 0; d < dots.length; d++) {
+    (function (k) {
+      dots[k].addEventListener('click', function () { to(k) });
+    })(d);
+  }
+  rail.addEventListener('scroll', function () {
+    window.clearTimeout(rail._t);
+    rail._t = window.setTimeout(sync, 70);
+  }, { passive: true });
+  rail.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); to(current() + 1) }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); to(current() - 1) }
+  });
+  window.addEventListener('resize', sync);
+  sync();
+})();
