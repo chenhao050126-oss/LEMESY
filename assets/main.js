@@ -160,45 +160,61 @@ if (oemVideo) {
   });
 })();
 
-/* certificates lightbox */
+/* certificates carousel */
 (function () {
-  var box = document.getElementById('certbox');
-  if (!box) { return }
-  var img = document.getElementById('certbox-img');
-  var cap = document.getElementById('certbox-cap');
-  var prev = box.querySelector('.certbox-prev');
-  var next = box.querySelector('.certbox-next');
-  var list = []; var idx = 0; var label = '';
-  function render() {
-    img.src = list[idx];
-    cap.textContent = label;
-    if (prev) { prev.style.display = list.length > 1 ? '' : 'none' }
-    if (next) { next.style.display = list.length > 1 ? '' : 'none' }
+  var rail = document.getElementById('certs-rail');
+  if (!rail) { return }
+  var items = rail.querySelectorAll('.cert-card');
+  var total = items.length;
+  if (total < 2) { return }
+  var dots = document.querySelectorAll('.certs-dots button');
+  var idxEl = document.getElementById('certs-idx');
+  var prev = document.getElementById('certs-prev');
+  var next = document.getElementById('certs-next');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var target = 0;
+  var lock = 0;
+
+  function behavior() { return reduce.matches ? 'auto' : 'smooth' }
+  function step() { return items[1].offsetLeft - items[0].offsetLeft }
+  function maxScroll() { return Math.max(0, rail.scrollWidth - rail.clientWidth) }
+  function paint() {
+    if (idxEl) { idxEl.textContent = (target + 1 < 10 ? '0' : '') + (target + 1) }
+    for (var d = 0; d < dots.length; d++) {
+      dots[d].setAttribute('aria-current', d === target ? 'true' : 'false');
+    }
+    if (prev) { prev.disabled = target <= 0 }
+    if (next) { next.disabled = target >= total - 1 }
   }
-  function open(el) {
-    var srcs = el.getAttribute('data-imgs') || el.querySelector('img').src;
-    list = srcs.split(',');
-    label = el.getAttribute('data-cap') || '';
-    idx = 0; render();
-    box.hidden = false;
-    document.body.style.overflow = 'hidden';
+  function to(i) {
+    target = Math.max(0, Math.min(total - 1, i));
+    var left = Math.min(items[target].offsetLeft - items[0].offsetLeft, maxScroll());
+    lock = Date.now() + 800;
+    rail.scrollTo({ left: left, behavior: behavior() });
+    paint();
   }
-  function close() {
-    box.hidden = true;
-    document.body.style.overflow = '';
+  function fromScroll() {
+    if (Date.now() < lock) { return }
+    var i = Math.round(rail.scrollLeft / step());
+    if (rail.scrollLeft >= maxScroll() - 4) { i = total - 1 }
+    i = Math.max(0, Math.min(total - 1, i));
+    if (i !== target) { target = i; paint() }
   }
-  var thumbs = document.querySelectorAll('.cert-thumb');
-  for (var i = 0; i < thumbs.length; i++) {
-    (function (b) { b.addEventListener('click', function () { open(b) }) })(thumbs[i]);
+  if (prev) { prev.addEventListener('click', function () { to(target - 1) }) }
+  if (next) { next.addEventListener('click', function () { to(target + 1) }) }
+  for (var d = 0; d < dots.length; d++) {
+    (function (k) { dots[k].addEventListener('click', function () { to(k) }) })(d);
   }
-  box.querySelector('.certbox-close').addEventListener('click', close);
-  if (prev) { prev.addEventListener('click', function () { idx = (idx - 1 + list.length) % list.length; render() }) }
-  if (next) { next.addEventListener('click', function () { idx = (idx + 1) % list.length; render() }) }
-  box.addEventListener('click', function (e) { if (e.target === box) { close() } });
-  document.addEventListener('keydown', function (e) {
-    if (box.hidden) { return }
-    if (e.key === 'Escape') { close() }
-    if (e.key === 'ArrowRight' && next && next.style.display !== 'none') { idx = (idx + 1) % list.length; render() }
-    if (e.key === 'ArrowLeft' && prev && prev.style.display !== 'none') { idx = (idx - 1 + list.length) % list.length; render() }
+  rail.addEventListener('scroll', function () {
+    window.clearTimeout(rail._t);
+    rail._t = window.setTimeout(fromScroll, 90);
+  }, { passive: true });
+  rail.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); to(target + 1) }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); to(target - 1) }
   });
+  window.addEventListener('resize', function () {
+    rail.scrollTo({ left: Math.min(items[target].offsetLeft - items[0].offsetLeft, maxScroll()), behavior: 'auto' });
+  });
+  paint();
 })();
