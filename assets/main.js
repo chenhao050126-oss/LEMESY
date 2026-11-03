@@ -160,61 +160,106 @@ if (oemVideo) {
   });
 })();
 
-/* certificates carousel */
+/* certificates carousel — autoplay */
 (function () {
   var rail = document.getElementById('certs-rail');
   if (!rail) { return }
   var items = rail.querySelectorAll('.cert-card');
   var total = items.length;
   if (total < 2) { return }
-  var dots = document.querySelectorAll('.certs-dots button');
+  var dotBox = document.querySelector('.certs-dots');
   var idxEl = document.getElementById('certs-idx');
+  var totalEl = document.getElementById('certs-total');
   var prev = document.getElementById('certs-prev');
   var next = document.getElementById('certs-next');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   var target = 0;
+  var pages = 1;
   var lock = 0;
+  var timer = null;
+  var paused = false;
 
   function behavior() { return reduce.matches ? 'auto' : 'smooth' }
   function step() { return items[1].offsetLeft - items[0].offsetLeft }
   function maxScroll() { return Math.max(0, rail.scrollWidth - rail.clientWidth) }
+  function maxPage() { return Math.max(0, Math.round(maxScroll() / step())) }
+
+  function buildDots() {
+    pages = maxPage() + 1;
+    if (!dotBox) { return }
+    var html = '';
+    for (var i = 0; i < pages; i++) {
+      html += '<button type="button" aria-label="Go to page ' + (i + 1) + '" aria-current="false"></button>';
+    }
+    dotBox.innerHTML = html;
+    var btns = dotBox.querySelectorAll('button');
+    for (var k = 0; k < btns.length; k++) {
+      (function (n) { btns[n].addEventListener('click', function () { to(n); restart() }) })(k);
+    }
+    if (totalEl) { totalEl.textContent = pages < 10 ? '0' + pages : String(pages) }
+  }
+
   function paint() {
     if (idxEl) { idxEl.textContent = (target + 1 < 10 ? '0' : '') + (target + 1) }
+    var dots = dotBox ? dotBox.querySelectorAll('button') : [];
     for (var d = 0; d < dots.length; d++) {
       dots[d].setAttribute('aria-current', d === target ? 'true' : 'false');
     }
     if (prev) { prev.disabled = target <= 0 }
-    if (next) { next.disabled = target >= total - 1 }
+    if (next) { next.disabled = target >= pages - 1 }
   }
+
   function to(i) {
-    target = Math.max(0, Math.min(total - 1, i));
-    var left = Math.min(items[target].offsetLeft - items[0].offsetLeft, maxScroll());
+    target = Math.max(0, Math.min(pages - 1, i));
+    var left = Math.min(target * step(), maxScroll());
     lock = Date.now() + 800;
     rail.scrollTo({ left: left, behavior: behavior() });
     paint();
   }
+
   function fromScroll() {
     if (Date.now() < lock) { return }
     var i = Math.round(rail.scrollLeft / step());
-    if (rail.scrollLeft >= maxScroll() - 4) { i = total - 1 }
-    i = Math.max(0, Math.min(total - 1, i));
+    i = Math.max(0, Math.min(pages - 1, i));
     if (i !== target) { target = i; paint() }
   }
-  if (prev) { prev.addEventListener('click', function () { to(target - 1) }) }
-  if (next) { next.addEventListener('click', function () { to(target + 1) }) }
-  for (var d = 0; d < dots.length; d++) {
-    (function (k) { dots[k].addEventListener('click', function () { to(k) }) })(d);
+
+  function tick() {
+    if (paused || document.hidden) { return }
+    to(target >= pages - 1 ? 0 : target + 1);
   }
+  function start() {
+    if (reduce.matches || pages < 2) { return }
+    window.clearInterval(timer);
+    timer = window.setInterval(tick, 4500);
+  }
+  function restart() { window.clearInterval(timer); start() }
+  function stop() { window.clearInterval(timer); timer = null }
+
+  buildDots();
+  paint();
+  start();
+
+  if (prev) { prev.addEventListener('click', function () { to(target - 1); restart() }) }
+  if (next) { next.addEventListener('click', function () { to(target + 1); restart() }) }
   rail.addEventListener('scroll', function () {
     window.clearTimeout(rail._t);
     rail._t = window.setTimeout(fromScroll, 90);
   }, { passive: true });
   rail.addEventListener('keydown', function (e) {
-    if (e.key === 'ArrowRight') { e.preventDefault(); to(target + 1) }
-    if (e.key === 'ArrowLeft') { e.preventDefault(); to(target - 1) }
+    if (e.key === 'ArrowRight') { e.preventDefault(); to(target + 1); restart() }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); to(target - 1); restart() }
   });
+  rail.addEventListener('mouseenter', function () { paused = true });
+  rail.addEventListener('mouseleave', function () { paused = false });
+  rail.addEventListener('focusin', function () { paused = true });
+  rail.addEventListener('focusout', function () { paused = false });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) { stop() } else { start() } });
   window.addEventListener('resize', function () {
-    rail.scrollTo({ left: Math.min(items[target].offsetLeft - items[0].offsetLeft, maxScroll()), behavior: 'auto' });
+    buildDots();
+    target = Math.min(target, pages - 1);
+    rail.scrollTo({ left: target * step(), behavior: 'auto' });
+    paint();
+    restart();
   });
-  paint();
 })();
