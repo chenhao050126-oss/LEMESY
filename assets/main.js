@@ -99,3 +99,27 @@ if (oemVideo) {
   });
   paint();
 })();
+
+/* consolidated nav — product categories dropdown */
+(function () {
+  var drop = document.querySelector('.nav-drop');
+  if (!drop) { return }
+  var toggle = drop.querySelector('.nav-drop-toggle');
+  if (!toggle) { return }
+  function close() {
+    drop.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+  toggle.addEventListener('click', function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    var open = drop.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('click', function (e) {
+    if (!drop.contains(e.target)) { close() }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { close() }
+  });
+})();
