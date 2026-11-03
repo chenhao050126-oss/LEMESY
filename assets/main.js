@@ -123,3 +123,39 @@ if (oemVideo) {
     if (e.key === 'Escape') { close() }
   });
 })();
+
+/* product gallery + listing search */
+(function () {
+  var shot = document.getElementById('pdp-shot');
+  var thumbs = document.querySelectorAll('.pdp-thumb');
+  if (shot && thumbs.length) {
+    for (var i = 0; i < thumbs.length; i++) {
+      (function (b) {
+        b.addEventListener('click', function () {
+          var src = b.getAttribute('data-src');
+          if (!src) { return }
+          shot.src = src;
+          for (var k = 0; k < thumbs.length; k++) { thumbs[k].classList.remove('is-active') }
+          b.classList.add('is-active');
+        });
+      })(thumbs[i]);
+    }
+  }
+
+  var input = document.getElementById('prod-search');
+  var grid = document.getElementById('prod-grid');
+  if (!input || !grid) { return }
+  var cards = grid.querySelectorAll('.pcard');
+  var count = document.getElementById('prod-count');
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    for (var j = 0; j < cards.length; j++) {
+      var hay = (cards[j].getAttribute('data-name') || '') + ' ' + (cards[j].textContent || '');
+      var hit = !q || hay.toLowerCase().indexOf(q) !== -1;
+      cards[j].style.display = hit ? '' : 'none';
+      if (hit) { shown++ }
+    }
+    if (count) { count.textContent = String(shown) }
+  });
+})();

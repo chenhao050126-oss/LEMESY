@@ -95,3 +95,66 @@
 .nav-sub a:hover{background:transparent}
 .page-moved{padding:10px 5%;font-size:11px}
 }
+
+/* ---- product detail page ---- */
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:16px 5% 0;font-size:11px;color:#948e88}
+.crumbs a{color:#948e88}.crumbs a:hover{color:#ff5909}
+.crumbs b{color:#151515;font-weight:700}
+.pdp{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;padding:20px 5% 44px;align-items:start}
+.pdp-gallery{min-width:0}
+.pdp-stage{background:#fff;border:1px solid #f0ece8;border-radius:16px;padding:16px;display:grid;place-items:center}
+.pdp-stage img{width:100%;height:auto;max-height:520px;object-fit:contain}
+.pdp-thumbs{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.pdp-thumb{width:74px;height:74px;padding:4px;border:1px solid #eeece9;border-radius:10px;background:#fff;cursor:pointer}
+.pdp-thumb.is-active{border-color:#ff5909}
+.pdp-thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.pdp-info{min-width:0}
+.pdp-info h1{font-size:clamp(24px,2.6vw,34px);margin:6px 0 12px}
+.pdp-lede{font-size:14px;color:#5f5a56;max-width:520px}
+.pdp-price{margin:18px 0 2px;font-size:14px;color:#5f5a56;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.pdp-price b{font-size:30px;color:#151515;font-weight:800;letter-spacing:-.02em}
+.pdp-unit{color:#948e88}
+.pdp-moq{font-size:12px;color:#948e88;margin:0 0 16px}
+.ladder{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 18px}
+.ladder caption{caption-side:top;text-align:left;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#a09a94;padding-bottom:8px}
+.ladder td{padding:9px 2px;border-bottom:1px solid #f0ece8}
+.ladder td:last-child{text-align:right;font-weight:700}
+.pdp-cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:20px 0 12px}
+.pdp-specs{padding:0 5% 44px}
+.pdp-specs h2{font-size:22px;margin-bottom:16px}
+.spec-table{width:100%;border-collapse:collapse;font-size:13px;max-width:760px}
+.spec-table th{text-align:left;font-weight:600;color:#8a8580;width:200px;padding:11px 0;border-bottom:1px solid #f0ece8;vertical-align:top}
+.spec-table td{padding:11px 0;border-bottom:1px solid #f0ece8}
+/* ---- category listing ---- */
+.listing{display:grid;grid-template-columns:250px 1fr;gap:36px;padding:26px 5% 48px;align-items:start}
+.listing-side{min-width:0}
+.side-search label{display:block;font-size:12px;font-weight:700;margin-bottom:8px}
+.side-search input{width:100%;padding:11px 13px;border:1px solid #e4e0db;border-radius:10px;font-size:13px;background:#fff}
+.side-search input:focus{outline:2px solid #ff5909;outline-offset:1px;border-color:#ff5909}
+.side-cats{margin-top:24px}
+.side-cats h2{font-size:13px;margin-bottom:10px}
+.side-cats a{display:block;padding:10px 12px;font-size:13px;border-radius:9px;color:#4a4a4a}
+.side-cats a:hover{background:#fff6f0;color:#ff5909}
+.side-cats a[aria-current]{background:#fff1e8;color:#ff5909;font-weight:700}
+.listing-main{min-width:0}
+.listing-head{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#948e88;margin-bottom:16px}
+.listing-head p{margin:0}
+.listing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pcard{display:flex;flex-direction:column;border:1px solid #efece9;border-radius:14px;padding:14px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.pcard:hover{border-color:#f3c9ad;box-shadow:0 14px 34px rgba(21,21,21,.07)}
+.pcard-img{background:#faf8f6;border-radius:10px;display:grid;place-items:center;padding:10px;margin-bottom:14px}
+.pcard-img img{width:100%;height:210px;object-fit:contain}
+.pcard h3{font-size:15px;line-height:1.3;margin:0 0 8px;letter-spacing:-.01em}
+.pcard-meta{font-size:11px;color:#a09a94;margin:0 0 6px}
+.pcard-price{font-size:13px;font-weight:700;color:#151515;margin:0 0 10px}
+.pcard-link{font-size:12px;font-weight:700;color:#ff5909;margin-top:auto}
+@media(max-width:1100px){.pdp{grid-template-columns:1fr;gap:26px}.listing{grid-template-columns:1fr;gap:24px}.listing-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){
+.crumbs{padding:12px 5% 0;font-size:10px}
+.pdp{padding:14px 5% 30px;gap:20px}
+.pdp-thumb{width:58px;height:58px}
+.pdp-price b{font-size:26px}
+.listing{padding:18px 5% 32px}
+.listing-grid{grid-template-columns:1fr}
+.spec-table th{width:120px}
+}
