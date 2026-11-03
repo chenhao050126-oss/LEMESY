@@ -33,8 +33,8 @@
 @media(max-width:760px){.workshop img{height:210px;max-height:none}}
 
 /* ---- A CLOSER LOOK : factory gallery ---- */
-.closer{padding:64px 0 48px 5%;background:#fff;border-top:1px solid #f1efec}
-.closer-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;padding-right:5%;margin-bottom:28px}
+.closer{padding:64px 5% 48px;background:#fff;border-top:1px solid #f1efec}
+.closer-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:28px}
 .closer-head .eyebrow{letter-spacing:2.4px;color:#8a8580;margin-bottom:14px;display:flex;align-items:center;gap:12px}
 .closer-head .eyebrow::before{content:"";display:block;flex:0 0 auto;width:28px;height:2px;background:#ff5909}
 .closer-head h2{font-size:clamp(27px,3vw,42px);line-height:1.06;margin:0;max-width:760px}
@@ -42,13 +42,13 @@
 .closer-nav button{width:44px;height:44px;border-radius:50%;border:1px solid #e4e0db;background:#fff;color:#151515;font-size:15px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0;transition:background .2s,color .2s,border-color .2s}
 .closer-nav button:hover:not(:disabled){background:#ff5909;border-color:#ff5909;color:#fff}
 .closer-nav button:disabled{opacity:.28;cursor:default}
-.closer-rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;padding:0 5% 0 0;margin:0}
+.closer-rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;padding:0;margin:0}
 .closer-rail::-webkit-scrollbar{display:none}
 .closer-rail:focus-visible{outline:2px solid #ff5909;outline-offset:4px}
-.closer-item{margin:0;flex:0 0 420px;max-width:420px;scroll-snap-align:start}
+.closer-item{margin:0;flex:0 0 calc((100% - 28px) / 3);max-width:calc((100% - 28px) / 3);min-width:0;scroll-snap-align:start}
 .closer-item img{width:100%;aspect-ratio:16/10;height:auto;object-fit:cover;border-radius:14px;background:#f3f1ee;display:block}
-.closer-item figcaption{margin-top:10px;font-size:12px;line-height:1.4;color:#8a8580}
-.closer-foot{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-right:5%;margin-top:20px}
+.closer-item figcaption{margin-top:10px;font-size:12px;line-height:1.4;color:#8a8580;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.closer-foot{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:20px}
 .closer-count{font-size:12px;font-weight:700;letter-spacing:.14em;color:#a09a94;font-variant-numeric:tabular-nums;margin:0}
 .closer-count b{color:#151515;font-weight:800}
 .closer-dots{display:flex;align-items:center;justify-content:flex-end;gap:7px;flex-wrap:wrap}
@@ -56,14 +56,13 @@
 .closer-dots button::after{content:"";position:absolute;inset:-8px;border-radius:50%}
 .closer-dots button:hover{background:#b8b2ac}
 .closer-dots button[aria-current="true"]{width:24px;background:#ff5909}
-@media(max-width:1100px){.closer-item{flex:0 0 350px;max-width:350px}}
 @media(max-width:760px){
-.closer{padding:42px 0 32px 5%}
-.closer-head{display:block;margin-bottom:18px;padding-right:5%}
+.closer{padding:42px 5% 32px}
+.closer-head{display:block;margin-bottom:18px}
 .closer-head h2{font-size:clamp(25px,7.4vw,31px)}
 .closer-nav{margin-top:16px;padding-bottom:0}
 .closer-nav button{width:38px;height:38px;font-size:14px}
-.closer-item{flex:0 0 80vw;max-width:80vw}
+.closer-item{flex:0 0 100%;max-width:100%}
 .closer-item img{border-radius:11px}
 .closer-item figcaption{font-size:11px;margin-top:8px}
 .closer-foot{margin-top:16px;gap:12px}
