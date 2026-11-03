@@ -189,10 +189,8 @@
 .certs-rail::-webkit-scrollbar{display:none}
 .certs-rail:focus-visible{outline:2px solid #ff5909;outline-offset:4px}
 .cert-card{flex:0 0 calc((100% - 54px) / 4);max-width:calc((100% - 54px) / 4);min-width:0;scroll-snap-align:start;border:1px solid #efece9;border-radius:14px;padding:12px;background:#fff;margin:0}
-.cert-thumb{border-radius:10px;overflow:hidden;background:#f7f5f2;padding:10px}
-.cert-thumb.pair{display:flex;gap:6px;align-items:flex-start}
-.cert-thumb.pair img{width:calc(50% - 3px)}
-.cert-thumb img{width:100%;aspect-ratio:210/297;height:auto;object-fit:cover;object-position:top center;display:block;border-radius:3px;box-shadow:0 2px 8px rgba(21,21,21,.07)}
+.cert-thumb{border-radius:10px;overflow:hidden;background:#f7f5f2;padding:10px;display:flex;gap:6px;align-items:flex-start}
+.cert-thumb img{width:calc(50% - 3px);flex:0 0 calc(50% - 3px);aspect-ratio:210/297;height:auto;object-fit:cover;object-position:top center;display:block;border-radius:3px;box-shadow:0 2px 8px rgba(21,21,21,.07)}
 .cert-card h3{font-size:14px;margin:11px 0 4px}
 .cert-meta{font-size:12px;color:#ff5909;font-weight:700;margin:0 0 3px}
 .cert-no{font-size:10.5px;color:#a09a94;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:0;letter-spacing:.01em;word-break:break-word}
