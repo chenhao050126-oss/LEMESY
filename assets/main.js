@@ -159,3 +159,46 @@ if (oemVideo) {
     if (count) { count.textContent = String(shown) }
   });
 })();
+
+/* certificates lightbox */
+(function () {
+  var box = document.getElementById('certbox');
+  if (!box) { return }
+  var img = document.getElementById('certbox-img');
+  var cap = document.getElementById('certbox-cap');
+  var prev = box.querySelector('.certbox-prev');
+  var next = box.querySelector('.certbox-next');
+  var list = []; var idx = 0; var label = '';
+  function render() {
+    img.src = list[idx];
+    cap.textContent = label;
+    if (prev) { prev.style.display = list.length > 1 ? '' : 'none' }
+    if (next) { next.style.display = list.length > 1 ? '' : 'none' }
+  }
+  function open(el) {
+    var srcs = el.getAttribute('data-imgs') || el.querySelector('img').src;
+    list = srcs.split(',');
+    label = el.getAttribute('data-cap') || '';
+    idx = 0; render();
+    box.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+  function close() {
+    box.hidden = true;
+    document.body.style.overflow = '';
+  }
+  var thumbs = document.querySelectorAll('.cert-thumb');
+  for (var i = 0; i < thumbs.length; i++) {
+    (function (b) { b.addEventListener('click', function () { open(b) }) })(thumbs[i]);
+  }
+  box.querySelector('.certbox-close').addEventListener('click', close);
+  if (prev) { prev.addEventListener('click', function () { idx = (idx - 1 + list.length) % list.length; render() }) }
+  if (next) { next.addEventListener('click', function () { idx = (idx + 1) % list.length; render() }) }
+  box.addEventListener('click', function (e) { if (e.target === box) { close() } });
+  document.addEventListener('keydown', function (e) {
+    if (box.hidden) { return }
+    if (e.key === 'Escape') { close() }
+    if (e.key === 'ArrowRight' && next && next.style.display !== 'none') { idx = (idx + 1) % list.length; render() }
+    if (e.key === 'ArrowLeft' && prev && prev.style.display !== 'none') { idx = (idx - 1 + list.length) % list.length; render() }
+  });
+})();

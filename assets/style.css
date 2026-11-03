@@ -173,3 +173,40 @@
 .team-mobile .feature-list{margin:14px 0 18px}
 .team-mobile .button{margin-top:4px}
 }
+
+/* ---- certifications grid ---- */
+.certs{padding:56px 5% 40px;background:#fff;border-top:1px solid #f1efec}
+.certs-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:30px}
+.certs-head h2{font-size:clamp(27px,3vw,40px);margin:6px 0 10px}
+.certs-head p{max-width:560px;font-size:13px;color:#5f5a56;margin:0}
+.certs-head .button{flex:0 0 auto;margin-bottom:4px}
+.certs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cert-card{border:1px solid #efece9;border-radius:14px;padding:12px;background:#fff;transition:border-color .2s}
+.cert-card:hover{border-color:#f3c9ad}
+.cert-thumb{position:relative;display:block;width:100%;padding:0;border:0;border-radius:10px;overflow:hidden;background:#f6f4f1;cursor:pointer}
+.cert-thumb img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top center;display:block}
+.cert-count{position:absolute;right:10px;bottom:10px;background:rgba(21,21,21,.72);color:#fff;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px}
+.cert-card h3{font-size:15px;margin:12px 0 4px}
+.cert-meta{font-size:12px;color:#ff5909;font-weight:700;margin:0 0 2px}
+.cert-no{font-size:11px;color:#a09a94;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:0 0 8px;letter-spacing:.01em}
+.cert-link{font-size:12px;font-weight:700;color:#151515}
+.cert-card:hover .cert-link{color:#ff5909}
+.certbox{position:fixed;inset:0;z-index:100;background:rgba(15,15,15,.86);display:flex;align-items:center;justify-content:center;padding:44px 64px}
+.certbox img{max-width:min(820px,100%);max-height:84vh;object-fit:contain;background:#fff;border-radius:8px;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.certbox-close{position:absolute;top:16px;right:22px;font-size:36px;line-height:1;color:#fff;background:none;border:0;cursor:pointer;padding:4px}
+.certbox-prev,.certbox-next{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.08);color:#fff;font-size:20px;cursor:pointer}
+.certbox-prev{left:20px}.certbox-next{right:20px}
+.certbox-prev:hover,.certbox-next:hover{background:rgba(255,255,255,.2)}
+.certbox-cap{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:#fff;font-size:13px;margin:0;white-space:nowrap;max-width:90%;overflow:hidden;text-overflow:ellipsis}
+.certbox[hidden]{display:none}
+@media(max-width:1100px){.certs-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){
+.certs{padding:40px 5% 30px}
+.certs-head{display:block}
+.certs-head .button{margin-top:14px}
+.certs-grid{grid-template-columns:1fr}
+.certbox{padding:14px}
+.certbox-prev{left:8px}.certbox-next{right:8px}
+.certbox img{max-height:76vh}
+.certbox-cap{bottom:10px}
+}
