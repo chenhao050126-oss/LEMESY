@@ -214,3 +214,34 @@
 .certs-dots button{width:6px;height:6px}
 .certs-dots button[aria-current="true"]{width:20px}
 }
+
+/* ---- how we work ---- */
+.paths{padding:58px 5% 52px;background:#fff;border-top:1px solid #f1efec}
+.paths-head{max-width:720px;margin-bottom:32px}
+.paths-head .eyebrow{letter-spacing:2.4px;color:#948e88;display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.paths-head .eyebrow::before{content:"";width:28px;height:2px;background:#ff5909;display:block;flex:0 0 auto}
+.paths-head h2{font-size:clamp(27px,3vw,42px);line-height:1.08;margin:0 0 12px}
+.paths-lead{font-size:14px;line-height:1.65;color:#5f5a56;margin:0}
+.paths-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.path-card{display:flex;flex-direction:column;padding:34px 32px 30px;border:1px solid #efece9;border-radius:16px;background:#faf8f6}
+.path-card .path-no{font-size:11px;font-weight:800;letter-spacing:.16em;color:#a09a94;margin:0 0 14px}
+.path-card h3{font-size:clamp(20px,2vw,26px);line-height:1.2;margin:0 0 12px;letter-spacing:-.015em}
+.path-card p{font-size:13.5px;line-height:1.65;color:#5f5a56;margin:0 0 18px}
+.path-list{list-style:none;padding:0;margin:0 0 24px;display:flex;flex-direction:column;gap:9px}
+.path-list li{position:relative;padding-left:24px;font-size:13.5px;color:#3d3a37}
+.path-list li::before{content:"\2192";position:absolute;left:0;top:0;color:#ff5909;font-weight:700}
+.path-link{margin-top:auto;font-size:13px;font-weight:800;color:#ff5909;text-decoration:none}
+.path-link:hover{text-decoration:underline}
+.path-card.path-dark{background:#151515;border-color:#151515;color:#fff}
+.path-card.path-dark .path-no{color:rgba(255,255,255,.45)}
+.path-card.path-dark h3{color:#fff}
+.path-card.path-dark p{color:rgba(255,255,255,.72)}
+.path-card.path-dark .path-list li{color:rgba(255,255,255,.86)}
+.path-card.path-dark .path-list li::before{color:#ff8a4d}
+.path-card.path-dark .path-link{color:#ff8a4d}
+@media(max-width:760px){
+.paths{padding:40px 5% 34px}
+.paths-grid{grid-template-columns:1fr;gap:16px}
+.path-card{padding:26px 22px 24px}
+.path-card h3{font-size:21px}
+}
