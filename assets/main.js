@@ -8,18 +8,30 @@ document.querySelector('#inquiry-form')?.addEventListener('submit',async e=>{
   const form=e.currentTarget,status=document.querySelector('#form-status'),button=form.querySelector('button[type=submit]');
   if(button)button.disabled=true;
   if(status){status.textContent='Sending your inquiry…';status.className=''}
-  const fd=new FormData(form),data={};
-  fd.forEach((v,k)=>{const val=String(v).trim();if(val&&k!=='website')data[k]=val});
+  const fd=new FormData(form),data={},file=form.querySelector('input[type=file]');
+  const hasFile=!!(file&&file.files&&file.files.length);
+  fd.forEach((v,k)=>{if(k==='attachment')return;const val=String(v).trim();if(val&&k!=='website')data[k]=val});
   data._subject='LEMESY Website Inquiry — '+(data.product||'General');
   data._template='table';
   try{
-    const res=await fetch('https://formsubmit.co/ajax/cynthiasu@lemesy.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+    let res;
+    if(hasFile){
+      const body=new FormData();
+      Object.keys(data).forEach(k=>body.append(k,data[k]));
+      body.append('attachment',file.files[0]);
+      res=await fetch('https://formsubmit.co/ajax/cynthiasu@lemesy.com',{method:'POST',headers:{Accept:'application/json'},body});
+    }else{
+      res=await fetch('https://formsubmit.co/ajax/cynthiasu@lemesy.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+    }
     let j={};try{j=await res.json()}catch{}
-    if(!res.ok)throw new Error(j.message||'Unable to send. Please try again later.');
+    if(!res.ok)throw new Error(j.message||'Unable to send.');
     if(status){status.textContent='Thank you — your inquiry has been sent. We reply within 1 business day.';status.className='ok'}
     form.reset();
   }catch(err){
-    if(status){status.textContent='Submission failed. Please email cynthiasu@lemesy.com directly.';status.className='err'}
+    if(status){
+      status.innerHTML='Sending failed. Please email <a href="mailto:cynthiasu@lemesy.com?subject=Inquiry%20from%20the%20LEMESY%20website">cynthiasu@lemesy.com</a> directly — we reply within 1 business day.';
+      status.className='err';
+    }
   }finally{if(button)button.disabled=false}
 });
 
