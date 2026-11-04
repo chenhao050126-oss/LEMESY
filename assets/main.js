@@ -2,7 +2,7 @@ const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('na
 menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)});
 const names={chairs:'Massage Chairs',cushions:'Massage Cushions',pillows:'Massage Pillows',compression:'Air Compression',foot:'Foot Massagers',mats:'Massage Mattresses'};
 const chosen=names[new URLSearchParams(location.search).get('product')];
-if(chosen)document.querySelectorAll('select[name=product]').forEach(s=>s.value=chosen);
+if(chosen)document.querySelectorAll('[name=product]').forEach(s=>s.value=chosen);
 document.querySelector('#inquiry-form')?.addEventListener('submit',async e=>{
   e.preventDefault();
   const form=e.currentTarget,status=document.querySelector('#form-status'),button=form.querySelector('button[type=submit]');
