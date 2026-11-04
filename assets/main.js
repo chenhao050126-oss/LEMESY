@@ -275,3 +275,15 @@ if (oemVideo) {
     restart();
   });
 })();
+
+/* header shadow on scroll */
+(function () {
+  var hdr = document.querySelector('header');
+  if (!hdr) { return }
+  function onScroll() {
+    if (window.scrollY > 8) { hdr.classList.add('is-stuck') }
+    else { hdr.classList.remove('is-stuck') }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();

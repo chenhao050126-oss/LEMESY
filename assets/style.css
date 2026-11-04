@@ -269,3 +269,8 @@
 .inq-aside .inq-touch{margin-top:18px;padding-top:16px}
 .inq-aside .inq-badges{margin-top:16px}
 }
+
+/* header refinement */
+header{position:sticky;top:0;background:rgba(255,250,246,.95);border-bottom:1px solid rgba(21,21,21,.07);backdrop-filter:saturate(160%) blur(12px);-webkit-backdrop-filter:saturate(160%) blur(12px);transition:box-shadow .25s ease}
+header.is-stuck{box-shadow:0 10px 30px rgba(21,21,21,.07)}
+section[id]{scroll-margin-top:84px}
