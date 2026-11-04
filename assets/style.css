@@ -274,3 +274,13 @@
 header{position:sticky;top:0;background:rgba(255,250,246,.95);border-bottom:1px solid rgba(21,21,21,.07);backdrop-filter:saturate(160%) blur(12px);-webkit-backdrop-filter:saturate(160%) blur(12px);transition:box-shadow .25s ease}
 header.is-stuck{box-shadow:0 10px 30px rgba(21,21,21,.07)}
 section[id]{scroll-margin-top:84px}
+
+/* dark header */
+header{background:#17171a;border-bottom:1px solid rgba(255,255,255,.09);color:#f6f2ee}
+header nav a{color:#cfc9c3}
+header nav a:hover,header nav a[aria-current]{color:#ff8a4d}
+header .nav-drop-toggle{color:#cfc9c3}
+header .menu-toggle{color:#f6f2ee}
+header .brand img{filter:none}
+header .nav-sub a{color:#151515}
+header .nav-sub a:hover{color:#ff5909}
