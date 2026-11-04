@@ -275,15 +275,14 @@ header{position:sticky;top:0;background:rgba(255,250,246,.95);border-bottom:1px 
 header.is-stuck{box-shadow:0 10px 30px rgba(21,21,21,.07)}
 section[id]{scroll-margin-top:84px}
 
-/* brand orange header */
-header{background:linear-gradient(90deg,#ff7a33,#ff5909);border-bottom:0;color:#fff}
-header nav a{color:rgba(255,255,255,.93)}
-header nav a:hover,header nav a[aria-current]{color:#fff}
-header .nav-drop-toggle{color:rgba(255,255,255,.9)}
-header .menu-toggle{color:#fff}
+/* clean white header */
+header{background:#ffffff;border-bottom:1px solid #e8e3dd;color:#151515}
+header nav a{color:#3d3a37}
+header nav a:hover,header nav a[aria-current]{color:#ff5909}
+header .nav-drop-toggle{color:#3a3a3a}
+header .menu-toggle{color:#151515}
 header .brand img{filter:none}
-header>.button{background:#fff;color:#ff5909;box-shadow:0 6px 18px rgba(120,40,0,.18)}
-header>.button:hover{background:#fff6f0}
+header>.button{background:#ff5909;color:#fff;box-shadow:0 6px 16px rgba(255,89,9,.22)}
 header .nav-sub a{color:#151515}
 header .nav-sub a:hover{color:#ff5909}
-header.is-stuck{box-shadow:0 10px 30px rgba(255,89,9,.22)}
+header.is-stuck{box-shadow:0 8px 22px rgba(21,21,21,.08)}
