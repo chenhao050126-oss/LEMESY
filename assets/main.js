@@ -42,9 +42,22 @@ document.querySelector('#inquiry-form')?.addEventListener('submit',async e=>{
     form.reset();
     if(fileInput)fileInput.value='';
   }catch(err){
-    const note=(err&&err.message==='FILE_TOO_BIG')?'The reference image is over 5 MB — remove it or send it by email. ':'';
+    const note=(err&&err.message==='FILE_TOO_BIG')?'The reference image is over 5 MB - remove it, or attach it to the email. ':'';
     if(status){
-      status.innerHTML=note+'Sending failed. Please email <a href="mailto:cynthiasu@lemesy.com?subject=Inquiry%20from%20the%20LEMESY%20website">cynthiasu@lemesy.com</a> directly — we reply within 1 business day.';
+      const lines=[
+        'Name: '+(data.name||''),
+        'Company: '+(data.company||''),
+        'Email: '+(data.email||''),
+        'WhatsApp / Phone: '+(data.phone||''),
+        'Product type: '+(data.product||''),
+        'Estimated quantity: '+(data.quantity||''),
+        '',
+        'Requirements:',
+        (data.requirements||'')
+      ].join(String.fromCharCode(10));
+      const subj='Website inquiry - '+(data.product||'')+' - '+(data.name||'');
+      const href='mailto:cynthiasu@lemesy.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(lines);
+      status.innerHTML=note+'Sending failed automatically. <a href="'+href+'">Click here to send the same details by email</a> - your message is already filled in. We reply within 1 business day.';
       status.className='err';
     }
   }finally{if(button)button.disabled=false}
