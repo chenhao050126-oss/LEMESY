@@ -3,33 +3,48 @@ menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded'
 const names={chairs:'Massage Chairs',cushions:'Massage Cushions',pillows:'Massage Pillows',compression:'Air Compression',foot:'Foot Massagers',mats:'Massage Mattresses'};
 const chosen=names[new URLSearchParams(location.search).get('product')];
 if(chosen)document.querySelectorAll('[name=product]').forEach(s=>s.value=chosen);
+function fileToBase64(file){
+  return new Promise(function(resolve,reject){
+    var r=new FileReader();
+    r.onload=function(){var s=String(r.result||'');resolve(s.slice(s.indexOf(',')+1))};
+    r.onerror=reject;
+    r.readAsDataURL(file);
+  });
+}
 document.querySelector('#inquiry-form')?.addEventListener('submit',async e=>{
   e.preventDefault();
-  const form=e.currentTarget,status=document.querySelector('#form-status'),button=form.querySelector('button[type=submit]');
+  const form=e.currentTarget;
+  const status=document.querySelector('#form-status');
+  const button=form.querySelector('button[type=submit]');
+  const fileInput=form.querySelector('input[type=file]');
+  const file=fileInput&&fileInput.files&&fileInput.files[0];
   if(button)button.disabled=true;
   if(status){status.textContent='Sending your inquiry…';status.className=''}
-  const fd=new FormData(form),data={},file=form.querySelector('input[type=file]');
-  const hasFile=!!(file&&file.files&&file.files.length);
-  fd.forEach((v,k)=>{if(k==='attachment')return;const val=String(v).trim();if(val&&k!=='website')data[k]=val});
-  data._subject='LEMESY Website Inquiry — '+(data.product||'General');
-  data._template='table';
+  const data={};
+  new FormData(form).forEach(function(v,k){
+    if(k==='attachment')return;
+    const val=String(v).trim();
+    if(val)data[k]=val;
+  });
   try{
-    let res;
-    if(hasFile){
-      const body=new FormData();
-      Object.keys(data).forEach(k=>body.append(k,data[k]));
-      body.append('attachment',file.files[0]);
-      res=await fetch('https://formsubmit.co/ajax/cynthiasu@lemesy.com',{method:'POST',headers:{Accept:'application/json'},body});
-    }else{
-      res=await fetch('https://formsubmit.co/ajax/cynthiasu@lemesy.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+    if(file){
+      if(file.size>5*1024*1024)throw new Error('FILE_TOO_BIG');
+      data.attachment={filename:file.name,content:await fileToBase64(file)};
     }
-    let j={};try{j=await res.json()}catch{}
-    if(!res.ok)throw new Error(j.message||'Unable to send.');
+    const res=await fetch('/api/inquiry',{
+      method:'POST',
+      headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify(data)
+    });
+    let j={};try{j=await res.json()}catch(err){}
+    if(!res.ok||!j.ok)throw new Error(j.error||'Unable to send.');
     if(status){status.textContent='Thank you — your inquiry has been sent. We reply within 1 business day.';status.className='ok'}
     form.reset();
+    if(fileInput)fileInput.value='';
   }catch(err){
+    const note=(err&&err.message==='FILE_TOO_BIG')?'The reference image is over 5 MB — remove it or send it by email. ':'';
     if(status){
-      status.innerHTML='Sending failed. Please email <a href="mailto:cynthiasu@lemesy.com?subject=Inquiry%20from%20the%20LEMESY%20website">cynthiasu@lemesy.com</a> directly — we reply within 1 business day.';
+      status.innerHTML=note+'Sending failed. Please email <a href="mailto:cynthiasu@lemesy.com?subject=Inquiry%20from%20the%20LEMESY%20website">cynthiasu@lemesy.com</a> directly — we reply within 1 business day.';
       status.className='err';
     }
   }finally{if(button)button.disabled=false}
