@@ -315,15 +315,3 @@ if (oemVideo) {
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 })();
-
-/* hide the floating WhatsApp button while the reader scrolls */
-(function(){
-  var btn=document.querySelector('.wa-float');
-  if(!btn) return;
-  var t=null;
-  window.addEventListener('scroll',function(){
-    btn.classList.add('is-hidden');
-    if(t) clearTimeout(t);
-    t=setTimeout(function(){ btn.classList.remove('is-hidden') }, 700);
-  },{passive:true});
-})();

@@ -355,5 +355,3 @@ footer{padding-top:46px}
 .article{padding-bottom:110px}
 }
 /* hide the WhatsApp button while scrolling so it never covers the text */
-.wa-float{transition:transform .22s ease,box-shadow .18s ease,opacity .22s ease}
-.wa-float.is-hidden{transform:translateY(140%);opacity:0;pointer-events:none}
