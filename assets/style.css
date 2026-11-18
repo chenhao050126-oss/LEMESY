@@ -320,3 +320,31 @@ footer{padding-top:46px}
 .wa-float-text{display:none}
 .wa-float svg{width:24px;height:24px}
 }
+
+/* long-form article */
+.article{max-width:780px;margin:0 auto;padding:8px 5% 60px}
+.article-head{border-bottom:1px solid #efece9;padding-bottom:22px;margin-bottom:34px}
+.article h1{font-size:clamp(26px,3.2vw,40px);line-height:1.15;margin:10px 0 14px}
+.article-lead{font-size:15px;line-height:1.75;color:#4a4a4a;margin:0 0 14px}
+.article-meta{font-size:12px;color:#a09a94;margin:0}
+.article h2{font-size:clamp(19px,2.2vw,24px);margin:38px 0 12px;line-height:1.3}
+.article p{font-size:14.5px;line-height:1.8;color:#33302d;margin:0 0 16px}
+.article ul{margin:0 0 16px;padding-left:20px}
+.article li{font-size:14.5px;line-height:1.8;color:#33302d;margin-bottom:8px}
+.article-table{width:100%;border-collapse:collapse;margin:18px 0 22px;font-size:13px}
+.article-table th{text-align:left;background:#faf8f6;padding:10px 12px;border-bottom:1px solid #e8e3dd;font-weight:700}
+.article-table td{padding:10px 12px;border-bottom:1px solid #f0ece8;vertical-align:top;line-height:1.6}
+.article-cta{margin:40px 0;padding:26px 24px;border:1px solid #f3c9ad;border-radius:14px;background:#fff8f3}
+.article-cta h3{margin:0 0 10px;font-size:18px}
+.article-cta p{font-size:13.5px;margin:0 0 10px}
+.article-cta-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:16px 0 0}
+.article-links{padding-left:18px}
+/* blog listing */
+.post-list{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;padding:0 5% 60px}
+.post-card{border:1px solid #efece9;border-radius:14px;padding:24px;display:flex;flex-direction:column;background:#fff;text-decoration:none}
+.post-card:hover{border-color:#f3c9ad}
+.post-card .eyebrow{margin:0 0 10px}
+.post-card h2{font-size:19px;line-height:1.35;margin:0 0 10px;color:#151515}
+.post-card p{font-size:13.5px;color:#5f5a56;line-height:1.7;margin:0 0 16px}
+.post-card .post-more{font-size:12px;font-weight:700;color:#ff5909;margin-top:auto}
+@media(max-width:760px){.post-list{grid-template-columns:1fr;padding:0 5% 40px}.article{padding:4px 5% 40px}}
