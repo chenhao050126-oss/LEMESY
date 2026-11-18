@@ -348,3 +348,12 @@ footer{padding-top:46px}
 .post-card p{font-size:13.5px;color:#5f5a56;line-height:1.7;margin:0 0 16px}
 .post-card .post-more{font-size:12px;font-weight:700;color:#ff5909;margin-top:auto}
 @media(max-width:760px){.post-list{grid-template-columns:1fr;padding:0 5% 40px}.article{padding:4px 5% 40px}}
+
+/* article header must not inherit the nav header layout */
+.article-head{display:block}
+@media(max-width:760px){
+.article{padding-bottom:110px}
+}
+/* hide the WhatsApp button while scrolling so it never covers the text */
+.wa-float{transition:transform .22s ease,box-shadow .18s ease,opacity .22s ease}
+.wa-float.is-hidden{transform:translateY(140%);opacity:0;pointer-events:none}
