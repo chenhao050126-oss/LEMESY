@@ -126,7 +126,7 @@
 .pdp-cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:20px 0 12px}
 .pdp-specs{padding:0 5% 24px}
 .pdp-specs h2{font-size:22px;margin-bottom:16px}
-.spec-table{width:100%;border-collapse:collapse;font-size:13px;max-width:760px}
+.spec-table{width:100%;border-collapse:collapse;font-size:13px}
 .spec-table th{text-align:left;font-weight:600;color:#8a8580;width:200px;padding:11px 0;border-bottom:1px solid #f0ece8;vertical-align:top}
 .spec-table td{padding:11px 0;border-bottom:1px solid #f0ece8}
 /* ---- category listing ---- */
@@ -375,12 +375,13 @@ footer{padding-top:46px}
 /* ---------- product highlights ---------- */
 .pdp-detail{padding:0 5% 44px;margin-top:0}
 .pdp-detail h2{font-size:22px;line-height:1.3;margin:0 0 18px}
-.pdp-highlights{list-style:none;margin:0;padding:0;max-width:760px;display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px}
+.pdp-highlights{list-style:none;margin:0;padding:0;display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 40px}
 .pdp-highlights li{position:relative;padding-left:20px;font-size:15px;line-height:1.65;color:#3f3a35}
 .pdp-highlights li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;
   border-radius:50%;background:#ff5b0a}
 .pdp-highlights li b{color:#1f1b18}
+@media(min-width:1100px){.pdp-highlights{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){
   .pdp-detail{padding:0 5% 28px;margin-top:26px}
   .pdp-detail h2{font-size:20px;margin-bottom:14px}
