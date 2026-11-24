@@ -357,7 +357,7 @@ footer{padding-top:46px}
 /* hide the WhatsApp button while scrolling so it never covers the text */
 
 /* ---------- category FAQ ---------- */
-.faq{padding:64px 0 56px;border-top:1px solid #e8e3dd}
+.faq{padding:64px 5% 56px;border-top:1px solid #e8e3dd}
 .faq-head{max-width:760px;margin-bottom:8px}
 .faq-head h2{font-size:clamp(22px,2.4vw,30px);line-height:1.25;margin:6px 0 0}
 .faq-list{max-width:900px;margin-top:18px}
@@ -368,7 +368,7 @@ footer{padding-top:46px}
 .faq-item[open] summary::after{content:"\2212"}
 .faq-item p{margin:0 0 18px;max-width:760px;line-height:1.7;color:#3f3a35}
 @media(max-width:760px){
-.faq{padding:44px 0 40px}
+.faq{padding:44px 5% 40px}
 .faq-item summary{padding:16px 30px 16px 0;font-size:15px}
 }
 
@@ -381,7 +381,7 @@ footer{padding-top:46px}
 .pdp-highlights li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;
   border-radius:50%;background:#ff5b0a}
 .pdp-highlights li b{color:#1f1b18}
-@media(min-width:1100px){.pdp-highlights{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1100px){.pdp-highlights{grid-template-columns:repeat(3,minmax(0,1fr))}.pdp-highlights li:last-child{grid-column:span 2}}
 @media(max-width:760px){
   .pdp-detail{padding:0 5% 28px;margin-top:26px}
   .pdp-detail h2{font-size:20px;margin-bottom:14px}
