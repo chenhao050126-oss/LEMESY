@@ -389,3 +389,11 @@ footer{padding-top:46px}
   .pdp-highlights li{font-size:14px}
 }
 .faq-lead{max-width:760px;margin:12px 0 4px;line-height:1.7;color:#3f3a35}
+/* ---------- related models ---------- */
+.pdp-related{padding:0 5% 44px;margin-top:0}
+.pdp-related-list{list-style:none;margin:0 0 12px;padding:0;display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 24px}
+.pdp-related-list li{border-bottom:1px solid #ece7e1;padding-bottom:8px}
+.pdp-related-list a{font-size:15px;line-height:1.5;color:#1f1b18;text-decoration:none}
+.pdp-related-list a:hover{color:#ff5b0a}
+@media(max-width:760px){.pdp-related-list{grid-template-columns:1fr}}
