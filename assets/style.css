@@ -411,12 +411,12 @@ footer{padding-top:46px}
 @media(max-width:760px){.pdp-cta{gap:12px}.button-wa{width:100%;justify-content:center}}
 
 /* top contact bar */
-.topbar{background:#ff5909;color:#fff;font-size:14px;line-height:1}
-.topbar-in{max-width:1440px;margin:0 auto;padding:12px 4%;display:flex;align-items:center;gap:32px;flex-wrap:wrap}
-.topbar a{display:inline-flex;align-items:center;gap:9px;color:#fff;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;letter-spacing:-.01em}
-.topbar a:hover{color:#ffe2cf}
-.topbar svg{width:16px;height:16px;flex:0 0 auto;opacity:.95}
-.topbar-right{margin-left:auto;color:rgba(255,255,255,.84);font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap}
+.topbar{background:#252b2e;color:#cfd3d6;font-size:14px;line-height:1;max-width:1440px;margin:0 auto}
+.topbar-in{padding:12px 4%;display:flex;align-items:center;gap:32px;flex-wrap:wrap}
+.topbar a{display:inline-flex;align-items:center;gap:9px;color:#cfd3d6;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;letter-spacing:-.01em}
+.topbar a:hover{color:#fff}
+.topbar svg{width:16px;height:16px;flex:0 0 auto;opacity:.8}
+.topbar-right{margin-left:auto;color:#8b9296;font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap}
 @media(max-width:760px){
 .topbar-in{padding:10px 5%;gap:14px}
 .topbar a{font-size:12px;gap:6px}
