@@ -424,3 +424,13 @@ footer{padding-top:46px}
 .topbar-right{display:none}
 }
 .pdp-info .fine{text-align:center;max-width:520px;margin-left:auto;margin-right:auto}
+
+/* pillar guide table of contents */
+.guide-toc{margin:0 0 34px;padding:20px 22px 14px;border:1px solid #efece9;border-radius:14px;background:#faf8f6}
+.guide-toc .eyebrow{font-size:11px;font-weight:700;letter-spacing:2.2px;color:#8a8580;margin:0 0 12px}
+.guide-toc ol{margin:0;padding-left:20px;columns:2;column-gap:30px}
+.guide-toc li{font-size:13.5px;line-height:1.6;margin:0 0 7px;break-inside:avoid}
+.guide-toc a{color:#151515;text-decoration:none;border-bottom:1px solid #e8e3dd}
+.guide-toc a:hover{color:#ff5909;border-color:#f3c9ad}
+.article h2[id]{scroll-margin-top:96px}
+@media(max-width:640px){.guide-toc ol{columns:1}}
