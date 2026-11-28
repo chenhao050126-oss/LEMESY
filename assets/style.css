@@ -400,3 +400,12 @@ footer{padding-top:46px}
 .footer-li{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:13px;font-weight:700;color:#7fb3e8;text-decoration:none}
 .footer-li svg{width:18px;height:18px;flex:0 0 auto}
 .footer-li:hover{color:#fff}
+
+/* WhatsApp ask button — product pages + contact page */
+.button-wa{background:#25d366;gap:9px;color:#fff}
+.button-wa:hover{background:#1da851}
+.button-wa svg{width:16px;height:16px;flex:0 0 auto}
+.inq-aside .inq-touch a.inq-wa{display:inline-flex;align-items:center;gap:8px;color:#128c4a}
+.inq-aside .inq-touch a.inq-wa:hover{color:#0b6435}
+.inq-aside .inq-touch a.inq-wa svg{width:17px;height:17px;flex:0 0 auto}
+@media(max-width:760px){.pdp-cta{gap:12px}.button-wa{width:100%;justify-content:center}}
