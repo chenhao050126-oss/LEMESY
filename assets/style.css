@@ -434,3 +434,8 @@ footer{padding-top:46px}
 .guide-toc a:hover{color:#ff5909;border-color:#f3c9ad}
 .article h2[id]{scroll-margin-top:96px}
 @media(max-width:640px){.guide-toc ol{columns:1}}
+
+/* homepage guides strip (batch: A) */
+.guides{padding:58px 5% 52px;background:#fff;border-top:1px solid #f1efec}
+.guides-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+@media(max-width:760px){.guides{padding:40px 5% 34px}.guides-grid{grid-template-columns:1fr}}
