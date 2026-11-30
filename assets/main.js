@@ -39,6 +39,7 @@ document.querySelector('#inquiry-form')?.addEventListener('submit',async e=>{
     let j={};try{j=await res.json()}catch(err){}
     if(!res.ok||!j.ok)throw new Error(j.error||'Unable to send.');
     if(status){status.textContent='Thank you — your inquiry has been sent. We reply within 1 business day.';status.className='ok'}
+    lemesyTrack('inquiry_submit',{product:data.product||'none',page:location.pathname});
     form.reset();
     if(fileInput)fileInput.value='';
   }catch(err){
@@ -314,4 +315,51 @@ if (oemVideo) {
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
+})();
+
+/* ---- interaction events: WhatsApp clicks + inquiry submits ----
+   Destinations: Microsoft Clarity (clarity('event')), GA4 (gtag) when enabled,
+   and always a beacon to /api/track for end-to-end verification.
+   Clarity has no event properties, so the placement is folded into the event
+   name (whatsapp_click_float / _footer / _card / _page) to keep counts split. */
+function lemesyTrack(name, props) {
+  props = props || {};
+  var clarityName = name + (props.location ? '_' + props.location : '');
+  try { if (typeof window.clarity === 'function') window.clarity('event', clarityName) } catch (e) {}
+  try { if (typeof window.gtag === 'function') window.gtag('event', name, props) } catch (e) {}
+  try {
+    var payload = JSON.stringify({ n: name, p: props, u: location.pathname, t: Date.now() });
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon('/api/track', new Blob([payload], { type: 'application/json' }));
+    } else if (window.fetch) {
+      fetch('/api/track', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload, keepalive: true }).catch(function () {});
+    }
+  } catch (e) {}
+}
+window.lemesyTrack = lemesyTrack;
+
+/* Delegated capture-phase click listener: catches every wa.me link, including
+   the floating button, the footer link, the OEM/ODM cards and inline links. */
+document.addEventListener('click', function (e) {
+  var t = e.target;
+  var a = t && t.closest ? t.closest('a[href*="wa.me"]') : null;
+  if (!a) return;
+  var where = 'page';
+  if (a.closest('.wa-float')) where = 'float';
+  else if (a.closest('.footer-wa')) where = 'footer';
+  else if (a.closest('.path-card')) where = 'card';
+  else if (a.closest('.inq-touch')) where = 'contact';
+  lemesyTrack('whatsapp_click', { location: where });
+}, true);
+
+/* Mark inquiry form engagement without sending anything personal. */
+(function () {
+  var f = document.querySelector('#inquiry-form');
+  if (!f) return;
+  var started = false;
+  f.addEventListener('input', function () {
+    if (started) return;
+    started = true;
+    lemesyTrack('inquiry_start', {});
+  }, { once: false });
 })();
