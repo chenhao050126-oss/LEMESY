@@ -1,249 +1,394 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lemesy.com/blog-cheap-massage-chairs.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lemesy.com/blog-massage-chair-ce-certification.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lemesy.com/blog-verify-massage-chair-factory.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lemesy.com/blog.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lemesy.com/chairs.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/8d-01.webp</image:loc>
+      <image:title>LEMESY 8D zero gravity SL track massage chair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/m1-01.webp</image:loc>
+      <image:title>LEMESY Zero Gravity Full Body Massage Chair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/m2-01.webp</image:loc>
+      <image:title>LEMESY 8D Full Body Massage Chair Zero Gravity Leather</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lemesy.com/compare-4d-vs-8d-massage-chair.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lemesy.com/compare-sl-track-vs-s-track.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lemesy.com/compare-zero-gravity-massage-chair.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lemesy.com/compression.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/acb-01.webp</image:loc>
+      <image:title>LEMESY eight chamber air compression wellness boot</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/contact.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lemesy.com/cushions.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/cus-01.webp</image:loc>
+      <image:title>LEMESY leather seat massage cushion</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lemesy.com/factory.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/factory.jpg</image:loc>
+      <image:title>Massage chair assembly floor</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/foot.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/foot-01.webp</image:loc>
+      <image:title>LEMESY foot and calf massager</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/factory-hero.webp</image:loc>
+      <image:title>LEMESY factory campus in Ningde, Fujian, with production buildings and grounds</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/factory-photo.webp</image:loc>
+      <image:title>LEMESY factory campus in Ningde, Fujian</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/workshop.webp</image:loc>
+      <image:title>Massage chair production line inside the LEMESY factory in Ningde, Fujian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lemesy.com/massage-chair-sourcing-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lemesy.com/mats.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/mat-01.webp</image:loc>
+      <image:title>LEMESY electric infrared massage mat with airbags and vibration</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lemesy.com/oem-odm.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/oem.webp</image:loc>
+      <image:title>Logo, color, material, packaging and function customization</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/pillows.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/pil-01.webp</image:loc>
+      <image:title>LEMESY shiatsu neck massage pillow P3</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/privacy.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://lemesy.com/product-4d-full-body-chair.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/n5-01.webp</image:loc>
+      <image:title>LEMESY Trending 4D Full Body Massage Chair</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-4d-robotic-chair.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/m2-01.webp</image:loc>
+      <image:title>LEMESY 8D Full Body Massage Chair Zero Gravity Leather</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-4d-shiatsu-thai-chair.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/m3-01.webp</image:loc>
+      <image:title>LEMESY 8D Zero Gravity Electric Full Body Massage Chair</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-4d-zero-gravity-chair.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/m1-01.webp</image:loc>
+      <image:title>LEMESY Zero Gravity Full Body Massage Chair</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-8d-massage-chair.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/8d-01.webp</image:loc>
+      <image:title>LEMESY 8D zero gravity SL track massage chair in black with rose gold trim and a tablet arm</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-air-compression-boots.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/acb-01.webp</image:loc>
+      <image:title>LEMESY eight chamber air compression wellness boot for legs</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-deluxe-shiatsu-chair.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/m4-01.webp</image:loc>
+      <image:title>LEMESY 8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-electric-full-body-chair.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/n4-01.webp</image:loc>
+      <image:title>LEMESY Electric Full Body Massage Chair</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-foot-calf-massager.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/foot-01.webp</image:loc>
+      <image:title>LEMESY foot and calf massager with roller kneading, vibration and hot compress</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-infrared-massage-mat.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/mat-01.webp</image:loc>
+      <image:title>LEMESY electric infrared massage mat with airbags, vibration and 16 massage heads</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-luxury-4d-leather-chair.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/m5-01.webp</image:loc>
+      <image:title>LEMESY Luxury 4D Leather Massage Chair</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-luxury-4d-shiatsu-chair.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/n6-01.webp</image:loc>
+      <image:title>LEMESY Luxury 4D Shiatsu Massage Chair</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-modern-4d-track-recliner.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/n2-01.webp</image:loc>
+      <image:title>LEMESY 8D Zero Gravity Shiatsu Roller Massage Chair</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-multifunctional-zero-gravity-chair.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/n3-01.webp</image:loc>
+      <image:title>LEMESY 4D Full Body Massage Chair Zero Gravity SL Track</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-neck-massage-pillow.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/pil-01.webp</image:loc>
+      <image:title>LEMESY shiatsu neck massage pillow P3</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-oem-multifunctional-chair.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/n7-01.webp</image:loc>
+      <image:title>LEMESY OEM Multifunctional Massage Chair</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-premium-zero-gravity-chair.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/m6-01.webp</image:loc>
+      <image:title>LEMESY Luxury 4D Zero Gravity Massage Chair with 180° Reclining</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-seat-massage-cushion.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/cus-01.webp</image:loc>
+      <image:title>LEMESY leather seat massage cushion with neck, back and waist massage</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/product-zero-gravity-shiatsu-chair.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/n1-01.webp</image:loc>
+      <image:title>LEMESY 8D Zero Gravity Foldable Shiatsu Massage Chair</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/products.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lemesy.com/terms.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://lemesy.com/factory.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lemesy.com/oem-odm.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/8d-01.webp</image:loc>
+      <image:title>LEMESY 8D zero gravity SL track massage chair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/cus-01.webp</image:loc>
+      <image:title>LEMESY seat massage cushion with vibration and rollers</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/pil-01.webp</image:loc>
+      <image:title>LEMESY shiatsu neck massage pillow P3</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lemesy.com/quality.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/certificates.webp</image:loc>
+      <image:title>LEMESY certifications</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://lemesy.com/compare-4d-vs-8d-massage-chair.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lemesy.com/compare-sl-track-vs-s-track.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lemesy.com/compare-zero-gravity-massage-chair.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lemesy.com/massage-chair-sourcing-guide.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://lemesy.com/terms.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
   </url>
 </urlset>

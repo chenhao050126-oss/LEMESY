@@ -48,7 +48,11 @@ module.exports = async function handler(req, res) {
     return;
   }
 
-  const required = ['name', 'email', 'product', 'quantity', 'requirements'];
+  // The form posts the free-text field as "message". Older revisions used
+  // "requirements"; accept both so a half-migrated page can never 400 silently.
+  if (!b.message && b.requirements) b.message = b.requirements;
+
+  const required = ['name', 'email', 'product', 'message'];
   const missing = required.filter(function (k) {
     return !String(b[k] || '').trim();
   });
@@ -84,7 +88,7 @@ module.exports = async function handler(req, res) {
     row('WhatsApp / Phone', b.phone) +
     row('Product type', product) +
     row('Estimated quantity', b.quantity) +
-    row('Requirements', b.requirements) +
+    row('Requirements', b.message) +
     '</table>' +
     '<p style="font-size:12px;color:#a09a94;margin:22px 0 0">Sent from the LEMESY website inquiry form.</p>' +
     '</div>';

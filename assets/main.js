@@ -54,7 +54,7 @@ document.querySelector('#inquiry-form')?.addEventListener('submit',async e=>{
         'Estimated quantity: '+(data.quantity||''),
         '',
         'Requirements:',
-        (data.requirements||'')
+        (data.message||data.requirements||'')
       ].join(String.fromCharCode(10));
       const subj='Website inquiry - '+(data.product||'')+' - '+(data.name||'');
       const href='mailto:cynthiasu@lemesy.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(lines);

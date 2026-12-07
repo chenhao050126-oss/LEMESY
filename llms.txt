@@ -18,6 +18,10 @@ Key facts:
 - Contact: cynthiasu@lemesy.com · +86 153 5913 2594 (WhatsApp)
 - Minimum order: from 1 unit for chairs, from 5 units for small accessories
 
+## Full content
+
+- [llms-full.txt](https://lemesy.com/llms-full.txt): the complete readable text of every product page, sourcing guide, comparison and article on this site, in one file. Use it when you need the detail behind the summaries below.
+
 ## Products
 
 - [8D Zero Gravity SL Track Massage Chair](https://lemesy.com/product-8d-massage-chair.html): 8D massage mechanism with SL track, zero gravity recline. From US$235, MOQ 1 unit.
