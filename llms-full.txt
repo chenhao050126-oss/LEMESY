@@ -1583,6 +1583,96 @@ Request certificates → See certification overview →
 - Ask for model-specific documents
 - All buying guides
 
+## Warranty and Spare Parts for Importers: Agree This Before the Container Ships
+
+URL: https://lemesy.com/blog-massage-chair-warranty-spare-parts.html
+
+Home / Blog / Warranty and spare parts for importers
+BUYER GUIDE · 12 MIN READ
+# Warranty and Spare Parts for Importers: Agree This Before the Container Ships
+Warranty is the last thing negotiated and the first thing that costs money. Once the container has sailed, the terms are fixed and your only remaining lever is a spare parts box you either ordered or did not. This article covers what a warranty clause has to say to mean anything, what our own position is, and how to price the risk when the cover is narrower than you would like.
+Updated 9 December 2026 · LEMESY engineering team
+## 1. A warranty has four dimensions, and buyers only negotiate one
+“One year warranty” on its own is close to meaningless. Four things have to be defined before the number means anything:
+Dimension | The question | If it is left vague
+Scope | Which components are covered? | Every claim becomes an argument about what “the chair” means
+Duration | From what date - invoice, shipment, or arrival? | Months disappear in transit and customs
+Remedy | Repair, replacement part, whole-unit replacement, or credit? | You get a part when you needed a chair
+Freight | Who pays to move the failed item? | A US$40 part can cost US$120 to return
+Most buyers spend the conversation on the second row and sign without the other three. The freight line is the one that quietly destroys the value of a warranty: air-freighting a mechanism back to China, or a replacement chair out to your customer, usually costs more than the part.
+## 2. Our position, stated plainly
+It is better to hear this before the deposit than to discover it at the first claim, so we state it directly:
+Component | Cover | Notes
+Electronic control and circuit design - the control board and the electronic design we supply | 1 year | The part of the chair we design and control ourselves. Component-level failure in that design is our responsibility.
+Mechanism, motors, frame, upholstery, airbags and other components | Not covered by a warranty | Wear items and bought-in components. Handled case by case, and priced through spare parts rather than warranty.
+That is a narrower warranty than many importers expect, and pretending otherwise would only move the disappointment to the first claim. The reasoning is worth setting out, because it is not arbitrary:
+- The electronics are the part a factory genuinely controls. The board is designed in-house, its failure modes are known, and a one-year commitment against them is a commitment the plant can actually keep.
+- Mechanism and upholstery life depends on use, load and environment. A chair in a humid coastal showroom and a chair in a dry inland apartment are not the same test, and a factory sees the difference at claim time, not at shipping time.
+- A blanket multi-year warranty is priced into the unit cost. A supplier offering three years on everything is either carrying that cost in the price you are already paying, or is unlikely to honour it. Both are worth knowing which.
+If your market needs broader cover than this, say so at quotation stage and it becomes a price and spares conversation - which is a conversation we can have. It is not a conversation to have after the goods arrive.
+## 3. The four questions that matter more than the length
+Whatever the duration, these decide whether the clause is usable:
+- What is the claim window? Ninety days from arrival is different from ninety days from invoice, and the gap is your transit time plus clearance.
+- What evidence do you need? A photo, a video, a serial number, a returned part, or a third-party report? Ask before the first claim, not during it.
+- What does the remedy actually deliver? A replacement board in the next shipment is normal. A replacement board by air next week is a concession. Get whichever one you were promised in writing.
+- What voids the cover? Water damage, unauthorised repair, removal of the serial label, use outside the rated voltage, commercial use of a domestic-rated chair. Every warranty has these; you want to read them before you sign, not after you are refused.
+## 4. What actually fails first
+Claim statistics are remarkably consistent across this category, and they justify a spare parts strategy on their own:
+- Upholstery at the flex points - the seat front edge and the inner armrest, where the material folds thousands of times
+- Airbags and their valves - the most common pneumatic failure, and cheap to stock
+- Handsets and control boards - the electronics again, which is exactly why that is the part covered for a year
+- Castors and the legrest mechanism - mechanical wear, accelerated by hard floors
+- Fuses and power leads - trivial cost, and the cause of a surprising share of “the chair is dead” calls
+Read that list against the coverage table above and the conclusion is unavoidable: almost everything that fails is outside the warranty. That is not a reason to avoid the product. It is a reason to budget for spares, which is what every experienced importer does anyway.
+## 5. Build the spare parts box with the first order
+This is the single most useful thing a buyer can do, and it costs very little because the parts ship inside the container you are already paying for. Ask for a spare parts list for each model, then agree a kit containing:
+Part | Why it belongs in the kit
+Control boards | The covered part, and the one that stops the chair entirely when it fails
+Handsets | High failure rate, plug-and-play replacement, no technician needed
+Airbags and valves | Cheap, and a single leak makes a whole zone feel broken
+Fuses and power leads | Resolves the most common “dead on arrival” call in minutes
+Castors | Mechanical wear item with no repair path
+A small upholstery patch kit in the matching colour | Turns a cosmetic complaint into a five-minute fix
+Two practical points. First, order the kit with the container, not later: parts sent separately travel at your cost and arrive when the problem has already become a refund. Second, ask for the part numbers and a photo of each part on the packing list, because a spare that arrives unlabelled is a spare nobody can identify in eighteen months.
+There is also a second-order benefit that buyers rarely plan for: a dealer who can fix a chair in a customer’s home does not file a claim, does not ship anything back, and does not write a one-star review. Spares are cheaper than warranty, and they protect the review score that sells the second container.
+## 6. What to write in the proforma invoice
+Clause | What it should say
+Scope | The covered components named explicitly - by part name and, where possible, part number
+Duration and start | “12 months from date of bill of lading” (or arrival), stated as one or the other
+Exclusions | The wear items and the void conditions, listed rather than implied
+Claim procedure | Who to contact, what evidence, and the response window the supplier commits to
+Remedy | Replacement part, credit, or repair - and the timeline for each
+Freight | Who pays inbound and outbound on a claim. Say it, even if the answer is “the buyer”.
+Spares | The kit, its contents and that it ships with the order
+Technical support | Whether wiring diagrams, fault codes and a repair guide are supplied - the cheapest warranty improvement available
+That last row is worth more than it looks. A dealer with a wiring diagram and a fault-code table resolves a large share of issues without any claim at all, which is why factories that take after-sales seriously publish them.
+## 7. Passing a narrow warranty through to your own customers
+This is where importers get caught, and it has nothing to do with what the factory promised. In the EU, the legal guarantee of conformity is owed by the seller to the consumer and runs for two years from delivery under the Sale of Goods Directive - a manufacturer’s or importer’s commercial warranty does not replace it, and it cannot be contracted away by pointing at the factory. Similar consumer guarantees exist in the UK, Australia and elsewhere; in the US, implied warranties are harder to disclaim for consumer sales than for business-to-business ones.
+The practical consequence: if you sell to consumers, the warranty you owe is yours, not ours. Your factory terms are a cost input, not a shield. Two things follow, and both are arithmetic rather than legal argument:
+- Price the risk into the unit economics. If your channel returns 2% of chairs and the average failure costs a replacement part plus a courier, that is a per-unit cost you should know before you set a shelf price.
+- Choose the remedy you can actually deliver. A dealer network that can swap a control board is a different business from one that must ship a whole chair back. The spares kit is what makes the first model possible.
+None of this is an argument for a longer factory warranty. It is an argument for knowing exactly which risk sits with whom, and for buying the parts that let you absorb the rest cheaply.
+## 8. Five red flags in a warranty conversation
+- “Three years warranty” with no scope, no exclusions and no claim procedure. Length is the easiest thing to promise and the hardest to enforce.
+- A warranty that starts at the invoice date on a slow sea route. You may lose six weeks of cover before the goods clear customs.
+- No spare parts list available. If parts cannot be bought, a warranty on them is decorative.
+- Claims handled only by email, with no response commitment. Ask for a named contact and a stated response window.
+- Refusal to supply wiring diagrams or fault codes. It usually means after-sales is improvised rather than designed.
+## 9. The honest summary
+A one-year warranty on the electronics and none on the mechanism is a defensible position for a factory, and a demanding one for an importer. It is defensible because the electronics are the part the plant designs and controls, and because the alternative - a broad promise with no enforcement path - is worth less than it sounds. It is demanding because the wear items are exactly what fails, and you will be paying for them.
+So the order of work is: settle the scope in the PI, buy the spares kit with the first container, get the diagrams, and price the residual risk into your margin. Do that and a narrow warranty becomes a manageable cost. Skip it and the same warranty becomes the argument you have with your customer in month fourteen.
+### Want the spare parts list and warranty terms for a specific model?
+We manufacture massage chairs, cushions, pillows and compression products in Ningde, Fujian. Ask for the spare parts list, the warranty scope in writing and the technical documents for any model you are shortlisting - we would rather send them before you order than discuss them after a failure.
+Request parts list and terms → See our quality process →
+## Related reading
+- Payment terms for a first order from a Chinese factory
+- How to verify a massage chair factory before you order
+- How minimum order quantity really works (and what a first order actually costs)
+- Why cheap massage chairs feel bad (and what to check instead)
+- How many massage chairs fit in a 40HQ
+- Quality control and certification documentation
+- All buying guides
+
 ## How Minimum Order Quantity Really Works (And What a First Order Actually Costs)
 
 URL: https://lemesy.com/blog-minimum-order-quantity.html
