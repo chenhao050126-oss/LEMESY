@@ -1793,6 +1793,104 @@ Request terms and a PI sample → See our inspection process →
 - OEM and ODM services
 - All buying guides
 
+## Private Label, OEM or ODM: What the Three Words Actually Mean Before You Choose
+
+URL: https://lemesy.com/blog-private-label-oem-odm.html
+
+Home / Blog / Private label, OEM or ODM
+BUYER GUIDE · 12 MIN READ
+# Private Label, OEM or ODM: What the Three Words Actually Mean Before You Choose
+These three terms are the most reliably misunderstood words in the trade, and the misunderstanding is expensive: it decides who owns the design, who owns the tooling, and whether a competitor can buy the same product next month with a different logo. This article sets out what each route really involves, and where our own usage differs from the one you may have arrived with.
+Updated 9 December 2026 · LEMESY engineering team
+## 1. The three words do not mean the same thing in China and in Europe
+Start here, because it explains most of the confusion that follows. The definitions you learned in a business course are not the definitions used by the factory you are emailing.
+Term | What it usually means to a Western buyer | What it usually means from a Chinese manufacturer
+Private label | An existing product with your brand on it; no design work | Often used loosely for the same thing - sometimes for any order carrying a buyer’s logo
+OEM | You own the design and the drawings; the factory builds to them | The factory manufactures its existing design to your specification and applies your branding
+ODM | The factory’s design, adjusted or badged for you | The factory develops the concept, appearance and function with you, and opens a private mould
+So a European brand manager asking for “OEM” and a Fujian export desk answering “yes, we do OEM” can be describing two different jobs, and neither party notices until the drawings are requested and nobody has them.
+We are explicit about our own usage, because it is better to be corrected now than at the sample stage: at LEMESY, OEM means we manufacture an existing LEMESY design to your specification and apply your branding - logo, colour, material and packaging. What a European buyer usually calls OEM, where the buyer owns the drawings and the factory only builds, is closer to the tooling end of what we quote under ODM. If you arrive with the Western definition, our OEM will sound like less than you asked for. It is not less; it is a different job with a different cost structure.
+## 2. The distinction that actually matters: who owns what
+Ignore the labels for a moment. Every project answers four ownership questions, and those answers decide the commercial reality:
+Question | Existing design + your brand | Private mould / ODM
+Who owns the design? | The factory | Negotiable - and it must be negotiated in writing
+Who owns the tooling? | Nobody needs to - there is none | The party who paid for it, if the contract says so
+Can a competitor buy the same chair? | Yes, with a different logo | Not if the exclusivity clause holds
+What does your money buy? | Your brand on a proven product | Exclusivity, and a one-off bill for it
+That third row is the one buyers underweight. Branding an existing model gives you a product with your name on it and no protection at all: another importer can order the same chair next week and put a different logo on the armrest. If your channel needs a product that nobody else in your market can list, an existing design cannot deliver that, no matter what the logo says.
+## 3. Route one: your brand on an existing design
+This is what most first orders actually are, whatever the supplier calls it. You pick a model from the range, and the changes are surface-level:
+- Logo - applied to the product, the controls and the carton
+- Colour and material - upholstery colour and finish options
+- Packaging - retail carton, printing and inserts
+- Documents - manual language, rating label, barcode
+What you get: a proven product, a shorter timeline, no tooling invoice, and a minimum order that stays low. On our own range, branding does not raise the minimum - a logo on an existing chair is quoted at the same MOQ as the unbranded chair.
+What you do not get: exclusivity, a unique silhouette, or a specification that a competitor cannot copy.
+The parts that do move the minimum are the ones that reach the materials. A non-stock upholstery colour commits you to a roll of it, and a printed carton commits you to a print run. That is not a negotiating tactic; it is what the material suppliers charge the factory. If the first order has to be small, take stock colour and stock packaging, and put the branding on the part that is cheap to change - the label, the manual, the insert.
+## 4. Route two: ODM and the private mould
+ODM is where design work happens, and it covers more than most buyers expect: product appearance, exterior form and detailing, function and programme development (massage programmes, controls, motor behaviour), and private mould development.
+A private mould is the only route that produces a shape belonging to you alone. It is also the only route with a one-off invoice, and the reason our own OEM/ODM page says plainly that a logo on an existing chair and a new private mould are quoted separately and should never be compared as though they were the same job. They are not: one is a change to the surface, the other is a change to the tooling, the qualification and the certification.
+Three consequences that surprise first-time buyers:
+- Tooling is a one-off, and it is amortised across the order. The cost per unit depends entirely on how many units you commit to. A mould spread over 200 units and the same mould spread over 2,000 are two very different unit prices, which is why a supplier asks for a volume forecast before quoting tooling.
+- A new model is a new certification. CE and RoHS testing is done per product line, so a private mould carries a test cost that an existing design does not. Budget for it as its own line, not as part of the tooling.
+- Timing is a project, not a lead time. Our standard orders ship 15-20 days after deposit and customised orders take 25-35 days. A private mould sits outside that: it has its own design, tooling and approval stages, and it needs a project plan rather than a lead-time figure. Ask for the plan with dates, and be suspicious of a single number.
+## 5. The four clauses that decide whether the mould is yours
+Paying for tooling and owning the tooling are different things, especially when the tool sits in someone else’s factory. Settle these in the contract, before the first invoice:
+Clause | What it should say
+Ownership | Who owns the mould, stated explicitly. “The buyer has paid for the tooling” is not the same sentence as “the buyer owns the tooling”.
+Exclusivity | Which models, which markets, for how long. A worldwide-forever clause is unrealistic; a named territory for a named period is achievable.
+Design files | Whether you receive the 3D files and drawings, or only the physical product. Files matter if you ever move production.
+End of relationship | What happens to the mould if you stop ordering: does it transfer, is it scrapped, is there a buy-out figure?
+None of this is adversarial. A factory that expects to keep your business has no reason to resist a clear ownership clause - and the conversation tells you something about the next five years either way.
+## 6. What actually drives the cost of each route
+No two projects are priced alike, so treat any per-unit figure without a quantity as meaningless. What does generalise is where the money goes:
+Cost driver | Existing design + your brand | Private mould / ODM
+Tooling | None | One-off, amortised over your volume
+Packaging | Print run applies once you go custom | Same, plus dieline work
+Certification | Existing model may already be covered | New test per model and per market
+Unit price | Moves on volume tier | Moves on volume tier and on tooling amortisation
+Design resource | Yours, or none | Shared with the factory, and needs managing
+The practical consequence: a private mould is worth it when the volume is high enough to absorb the tooling and the exclusivity is worth something in your market. Below that threshold, the same money spent on packaging, photography and a better specification will usually sell more chairs.
+## 7. Which route fits which buyer
+Your situation | Route | Why
+First container, testing whether the category sells | Existing design + your brand | No tooling, fastest to market, and you learn the real return rate before committing
+Established brand needing its own look | ODM with a private mould | Exclusivity is the point; the volume already exists to absorb tooling
+Distributor with six price points | Existing designs across tiers | A range wins shelf space faster than one bespoke hero product
+Buyer with drawings and tolerances already | Build-to-print, quoted as tooling work | Bring the files in the first email; expect a qualification process, not a lead time
+Retailer private-brand programme | Existing design + branding, specified tightly | The spec and the packaging do the differentiating; the mould is not the value
+## 8. What to send, to get a useful answer
+Most OEM and ODM enquiries die in the first exchange because the brief is one line. Three items change that:
+- The model or product type you are interested in, or the reference product you are measuring against
+- Target market and the certification it requires - the EU and the US do not ask for the same documents, and a 110 V build does not automatically cover a 220 V one
+- Estimated quantity and your delivery window - the quantity is what makes a tooling quote possible at all
+If you already have artwork, a logo file or a reference photo, send it with the first message. It removes a round of questions, and it removes the most common failure mode: a project that is quoted on one assumption and sampled on another.
+## 9. Seven questions for the first call
+- Which definition of OEM are you using - do you mean my drawings, or your existing design with my brand?
+- If I pay for tooling, who owns the mould, and what does the contract say?
+- What exclusivity comes with it - which models, which markets, how long?
+- What volume does the tooling quote assume, and what happens to the unit price at half that volume?
+- Is the model I am branding already covered by CE and RoHS documentation, or is testing a separate cost?
+- What is the project plan for a private mould, with dates for design, tooling, sample approval and production?
+- What can I change after the sample is approved, and what triggers a re-quote?
+## 10. Five red flags
+- “Yes, full OEM” with no follow-up question about who holds the drawings. It usually means logo printing.
+- Tooling quoted without a volume. A price with no quantity attached cannot be compared with anything.
+- Exclusivity promised in an email and absent from the contract. The email is not the agreement.
+- A private-mould project quoted on a standard lead time. Tooling, sampling and approval do not fit inside a production window.
+- Your brand on the product but the factory’s name on the certification. Ask whose name appears on the test report, because that is who a customs officer will ask about.
+### Not sure which route your project is?
+Send the product type and the target retail price. In most cases the answer is obvious from those two numbers - and if a private mould is the wrong call for your volume, we will say so. We manufacture in Fu’an, Fujian, with our own production site, ISO 9001:2015 certification and CE and RoHS documentation per product line.
+See OEM and ODM scope → Start a project brief →
+## Related reading
+- OEM and ODM services: what can be customised
+- How minimum order quantity really works (and what a first order actually costs)
+- Payment terms for a first order from a Chinese factory
+- How many massage chairs fit in a 40HQ
+- How to verify a massage chair factory before you order
+- What CE certifications does a massage chair need for the EU?
+- Inside the LEMESY factory
+- All buying guides
+
 ## How to Verify a Massage Chair Factory Before You Order
 
 URL: https://lemesy.com/blog-verify-massage-chair-factory.html
