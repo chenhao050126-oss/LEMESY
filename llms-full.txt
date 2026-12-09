@@ -1411,6 +1411,111 @@ See massage chairs → Request specifications →
 - Inside the LEMESY factory
 - All buying guides
 
+## How Many Massage Chairs Fit in a 40HQ (And How to Work Out Freight per Unit)
+
+URL: https://lemesy.com/blog-container-loading-freight.html
+
+Home / Blog / How many chairs fit in a 40HQ
+BUYER GUIDE · 12 MIN READ
+# How Many Massage Chairs Fit in a 40HQ (And How to Work Out Freight per Unit)
+Buyers ask this expecting a number and get a range from 50 to 130, from suppliers who are all telling the truth about different chairs. The count is not a property of the container. It is a property of the carton, and the carton is where the money is. This is the arithmetic, with the assumptions written down so you can substitute your own.
+Updated 9 December 2026 · LEMESY engineering and export team
+## 1. There is no single number, and any supplier who gives you one is guessing
+A 40HQ is about 76 cubic metres inside. A full-size massage chair might ship in a carton of 0.75 m³ or 1.05 m³ - and that 0.30 m³ difference, which is invisible in a product photo, moves the count from roughly 90 chairs to roughly 64. Same container, same freight invoice, 40% more units in one case.
+That is why “how many fit” has no answer until you have a carton dimension. What does have an answer is the method, and the method takes about five minutes.
+## 2. The three container figures you need
+Container capacity is quoted three ways and they are not interchangeable. Nominal internal volume is what the box measures. Usable volume is what you can actually load. Payload is how much weight you can put in before the box or the road becomes the limit.
+Container | Internal dimensions (approx.) | Nominal volume | Realistically usable | Typical payload
+20GP | 5.90 × 2.35 × 2.39 m | 33 m³ | ~29 m³ | ~28 t
+40GP | 12.03 × 2.35 × 2.39 m | 68 m³ | ~60 m³ | ~26 t
+40HQ | 12.03 × 2.35 × 2.69 m | 76 m³ | ~68 m³ | ~26 t
+The high cube is 30 cm taller than the standard 40ft, which is about 8 m³ - often one more row of stacked cartons, and on a bulky product that is worth more than the freight difference. Confirm the exact internal figures and the payload with your forwarder, because they vary by carrier and by the road rules between the port and your warehouse.
+## 3. The formula, in both directions
+If you have the carton: units = usable volume ÷ carton volume , rounded down.
+If you have the order: carton volume = length × width × height (in metres) , and the total your order occupies is that multiplied by the number of cartons.
+Two worked examples on a 40HQ, taking 68 m³ as usable:
+- carton 120 × 78 × 112 cm = 1.05 m³ → 68 ÷ 1.05 = 64 units
+- carton 110 × 70 × 97 cm = 0.75 m³ → 68 ÷ 0.75 = 90 units
+Those two cartons could belong to two chairs that look almost identical on a spec sheet. That is the whole argument of this article in two lines.
+## 4. Why dividing by volume overstates the count
+68 ÷ 1.05 is an ideal, and no loader achieves the ideal. Four things eat the difference, and they are worth about 10-15% between them:
+- Cartons do not tessellate. Any carton that is not a neat divisor of the container’s internal dimensions leaves gaps along the walls and above the last row.
+- The door head is lower than the roof. The last row sometimes cannot be pushed through the opening, so the top 10-20 cm of the box is often unusable.
+- Stacking limits. A chair carton may be rated for three high and no more, even if the height allows four. Crushed cartons are a claim, and the loader knows it.
+- Pallets and mixed items. If the load is palletised, you lose the gaps between pallets and the pallet height. Accessories loaded alongside chairs rarely fill the leftover space perfectly.
+So treat a clean division as a ceiling. Ask the factory what it has actually loaded before - a plant that ships regularly knows its own real count per model, which is a better number than any calculation.
+## 5. The weight check: which limit binds first
+Volume is only half the test. The other half is payload, and which one binds depends on the product:
+- Full-size chairs are volume-limited. A robust massage chair weighs roughly 70-100 kg. At 100 kg gross, a 26 t payload allows 260 units - but a 1.05 m³ carton only allows 64. Volume binds by a factor of four.
+- Dense accessories can be weight-limited. Small items with heavy components - compression boots with pumps, mats with motors - can hit the payload ceiling while the box is still half empty.
+Run both, take the smaller number, and you have your real ceiling. Note that in the EU and the US the road limit between the port and your warehouse can bind before the container does, which is your forwarder’s problem to flag and yours to plan for.
+## 6. Carton volume → units → freight per unit
+This is the table buyers actually want. The two right-hand columns assume an ocean freight of US$2,000 and US$3,000 per 40HQ - substitute whatever your forwarder quotes, the shape of the answer does not change:
+Carton volume | Units in 68 m³ | Freight per unit at US$2,000 | At US$3,000
+0.35 m³ | 194 | US$10.31 | US$15.46
+0.45 m³ | 151 | US$13.25 | US$19.87
+0.60 m³ | 113 | US$17.70 | US$26.55
+0.75 m³ | 90 | US$22.22 | US$33.33
+0.90 m³ | 75 | US$26.67 | US$40.00
+1.05 m³ | 64 | US$31.25 | US$46.88
+Read the 0.75 and 1.05 rows against each other. The carton difference alone is US$9.03 per unit at a US$2,000 freight - on a chair sold at US$250 that is 3.6% of the price, gone, for packaging the buyer never sees.
+## 7. The charges that do not scale with quantity
+Ocean freight is the visible number, but a container also carries charges that are the same whether it holds 40 units or 90: export documentation, terminal handling at both ends, customs clearance, trucking to and from the port, and the fixed part of an inspection. Using US$900 of fixed charges as an illustration:
+Units in the container | Ocean freight per unit | Freight plus fixed charges per unit
+60 | US$33.33 | US$48.33
+70 | US$28.57 | US$41.43
+75 | US$26.67 | US$38.67
+80 | US$25.00 | US$36.25
+90 | US$22.22 | US$32.22
+This is why the same chair can land at very different costs for two importers who paid the same FOB price. The buyer at 60 units is paying US$16 per chair more than the buyer at 90, and none of it appears in the quotation.
+## 8. The cheapest freight you will ever buy
+Once the container is booked, the ocean freight is fixed. Anything you add inside that box before it closes carries no ocean freight at all - it carries its own goods cost, its duty and its share of the fixed charges, and nothing else.
+Concretely, on a booked 40HQ at US$2,000: filling from 72 to 80 units drops the per-unit freight from US$27.78 to US$25.00. The eight extra chairs add US$0 each to the freight line. There is no other moment in the order where a chair travels to your market for free.
+Two practical consequences. First, if you are within a few units of filling the box, the arithmetic of adding them is unusually favourable - run it before you decide. Second, an order that is deliberately trimmed to a round number of units and leaves a third of the container empty is paying twice: once for the empty space, and again at the higher per-unit rate.
+## 9. Two chairs, one container: the comparison that decides
+Here is the calculation that changes buying decisions, and it is not the one buyers usually run. Chair A is US$300 with a 1.05 m³ carton. Chair B is US$305 - five dollars dearer - with a 0.75 m³ carton. Same freight invoice, US$2,000:
+Chair A | Chair B
+FOB price | US$300 | US$305
+Carton volume | 1.05 m³ | 0.75 m³
+Units per 40HQ | 64 | 90
+Freight per unit | US$31.25 | US$22.22
+Landed per unit, before duty | US$331.25 | US$327.22
+Chair B is US$5 more expensive and lands US$4 cheaper. Across a full container of 90 units that is about US$360 on the shipment, and the gap widens the moment freight rates rise, because chair A is paying to move 40% more air per chair.
+A useful shortcut before you do the full calculation: divide the unit price by the carton volume. Chair A is US$285.71 per cubic metre and chair B is US$406.67 - which looks as though A is the better buy, and is exactly why the shortcut is only a first pass. What it measures is goods value per cubic metre; what you spend is goods value plus freight, spread over whatever the box will hold. Run the landed number on any chair whose carton differs from the one you are comparing it to.
+## 10. LCL, a 20GP, or the full 40HQ
+Not every first order should be a container. Three options, and the crossover is arithmetic rather than preference:
+- LCL is charged per cubic metre, with a minimum. At an illustrative US$120 per m³ and a 1.05 m³ carton, five chairs cost US$630 to move and twenty cost US$2,520 - the same per-chair rate, because nothing is shared. A full 40HQ at US$2,000 moving 64 chairs is about US$31 per chair. On those figures LCL wins in absolute cost up to roughly 16 chairs, and loses above it.
+- A 20GP holds about 29 m³ - 27 or 28 of the same chairs. Useful when your volume is between a third and a half of a 40HQ. Do not assume the 20GP rate is half the 40HQ rate; ask for both and compare per unit, because it usually is not.
+- A 40HQ, part-filled, is the worst of the three in cost per unit and the best in speed and handling. If the alternative is waiting eight weeks to gather more stock, part-filling is a legitimate choice - just make it knowingly.
+Mixed loads change the arithmetic again: chairs, cushions and pillows in one container is normal for a first order, and the accessories usually fill the space above and beside the chairs. The catch is that the mix has to be planned before the container is booked. Orders re-cut at the loading bay are how buyers end up shipping half a container of air.
+## 11. What to ask for, and from whom
+Ask the factory | Ask the forwarder
+Carton dimensions in cm, and units per carton | Internal volume and payload for the container type offered
+Gross weight per carton | Ocean freight per container to your actual port, FCL and LCL
+Stacking limit - how many high | The fixed charges that do not scale with quantity
+How many units per 40HQ they have actually loaded for this model | Transit days door to door, and the free time at destination
+The packing list for the exact configuration you are buying | Whether the road leg is weight-limited before the container is
+Carton dimensions belong on the proforma invoice, not only in an email. Packaging changes with configuration - a retail carton, an extra inner bag, a different manual - and the volume changes with it. We confirm master carton quantity and dimensions per model in the quotation for exactly this reason, because a container plan built on last year’s carton is a plan that gets re-cut.
+Duty is the one line nobody in this chain should quote you. HS codes and rates change, and they depend on your market and the product’s construction. Confirm the rate and the documentary requirements with your own customs broker, then apply it to the landed figure above.
+## 12. Five red flags in a container quote
+- A units-per-container figure offered without a carton dimension. It is either a guess or copied from a different model.
+- Carton dimensions that only appear after the deposit. If the volume is a surprise at loading, the freight is a surprise too.
+- A per-unit freight quoted with no container rate and no fixed charges behind it. You cannot check it, which is the point.
+- A 20GP recommended for an order that clearly needs a 40HQ , or the reverse. Ask for both rates per unit rather than accepting the recommendation.
+- An assumption that the container will be exactly full. Plan to 90-95% and treat the remainder as margin, not as a shortfall to argue about at the port.
+### Want the carton dimensions and units per container for a specific model?
+We manufacture massage chairs, cushions, pillows and compression products in Ningde, Fujian. Send the models you are shortlisting and we will send the carton size, gross weight, units per 40HQ and the tier price at your volume - FOB, CIF or EXW.
+Request carton data → Read the sourcing guide →
+## Related reading
+- Massage chair sourcing guide: from price band to container
+- How minimum order quantity really works (and what a first order actually costs)
+- Payment terms for a first order from a Chinese factory
+- How to verify a massage chair factory before you order
+- Why cheap massage chairs feel bad (and what to check instead)
+- SL track vs S track: what the difference means for buyers
+- Massage chairs: full range
+- All buying guides
+
 ## What CE Certifications Does a Massage Chair Need for the EU?
 
 URL: https://lemesy.com/blog-massage-chair-ce-certification.html
