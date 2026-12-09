@@ -1594,6 +1594,100 @@ See massage chairs → Request a tier ladder →
 - OEM and ODM services
 - All buying guides
 
+## Payment Terms for a First Order from a Chinese Factory: T/T, L/C and Escrow
+
+URL: https://lemesy.com/blog-payment-terms.html
+
+Home / Blog / Payment terms for a first order
+BUYER GUIDE · 12 MIN READ
+# Payment Terms for a First Order from a Chinese Factory: T/T, L/C and Escrow
+The payment terms on a first order decide who carries the risk, and for how long. Most buyers negotiate the unit price hard and then accept whatever payment structure the supplier proposes - which is backwards, because a 3% price difference is small next to a deposit that cannot be recovered. This is what each method actually does, what it costs, and how to tie every payment to a document.
+Updated 9 December 2026 · LEMESY engineering team
+## 1. The four ways money leaves your account
+There is no payment method that removes risk. There is only a choice about who is exposed while the goods are being made and moved:
+Method | Who carries the risk | Cost | When it makes sense
+Telegraphic transfer (T/T), split deposit and balance | Mostly the buyer | Bank charges only | Once you have inspected before releasing the balance
+Letter of credit (L/C) | Shared - the banks hold the money until documents match | Bank fees on both sides, plus amendment fees | Large orders with a supplier you do not know yet
+Platform escrow, such as Alibaba.com Trade Assurance | Shared | A percentage, or nothing | A first order with a supplier you have not verified
+100% T/T before production | The buyer entirely | Bank charges only | An existing relationship, or a bank guarantee
+Our own standard on a first order is the first row: 30% deposit to start production, 70% before shipment, by T/T . That is a normal structure in this industry, and it is also a structure where the buyer carries most of the risk - which is why the rest of this article is about the documents and inspections that make it survivable rather than about the percentage itself.
+## 2. What 30/70 actually means, day by day
+A percentage is meaningless until it is attached to a date and a document. On a standard massage chair order, our lead time is 15-20 days after deposit (25-35 days for customised orders). Laid out against that:
+Day | What happens | What you should hold
+0 | Proforma invoice agreed and signed | PI with full specification, Incoterm, lead time, deposit %, balance trigger
+0-3 | 30% deposit sent | Bank receipt from your side; supplier’s written confirmation that materials are ordered
+3-15 | Materials purchased, frames and mechanisms assembled | Progress photos at the milestones you agreed
+15-20 | Production complete, goods packed | Packing list; notice that goods are ready for inspection
+20-23 | Third-party inspection | Inspection report with photos and defect counts
+23-25 | Balance of 70% released | Booking confirmation, then the bill of lading copy
+25+ | Goods leave the factory, then the port | B/L, invoice, packing list, certificate of origin, test reports
+The column that matters is the third one. Every payment should buy you a document, and every document should be something you can act on if the next step does not happen.
+## 3. T/T: the details that decide whether your money arrives safely
+T/T is a bank transfer. It is fast, cheap and irreversible, which is exactly why the details matter more than the method.
+- The beneficiary name must match everything. The account name on the PI, the name on the business licence, and the name on the invoice should be the same legal entity. If they differ, ask why in writing and keep the answer. A mismatch is not automatically fraud, but it is the single most common warning sign.
+- Decide who pays the bank charges before you send. Transfers are marked OUR, SHA or BEN - your costs, shared, or theirs. On a small first order the charges can be a visible percentage of the total, so agree it rather than discovering it.
+- Send from a company account, and describe the payment. Put the PI number in the reference field. A payment described as “goods” from a personal account is harder to trace and harder to dispute.
+- A SWIFT copy is not proof of receipt. It proves you instructed your bank. Ask the supplier to confirm receipt against the PI number.
+- Treat a change of bank details as a fraud attempt until proven otherwise. This is the most common way buyers lose money on a Chinese order: an email that appears to come from the supplier, at the right moment, explaining that the company has changed banks. Verify by calling a number you already had - not a number in the email - and ask for a signed letter on company paper. A real supplier will not be offended.
+- Currency matters for the balance. If the PI is in US dollars and you pay in another currency, the amount that arrives can be short after conversion. Agree which currency settles the obligation.
+## 4. L/C: what it solves, and why it often fails on documents
+A letter of credit moves the risk to the banks. You pay your bank, your bank promises the supplier’s bank that payment will be made when a specific set of documents is presented, and the supplier ships against that promise. The rules that govern this are usually UCP 600.
+It works when the documents describe what you actually care about. It fails when they do not, and that failure is the norm rather than the exception. Banks check documents against the credit, not against your expectations. A description that reads “massage chair, 50 cartons” on the credit and “massage chair, 50 cartons, model LM-8D” on the invoice is a discrepancy, and a discrepancy means the supplier is not paid until it is waived or amended.
+Practical points before you open one:
+- Cost scales badly for small orders. Issuing fees, advising fees, confirmation fees and amendment fees are charged on both sides. Ask your bank for the all-in cost at your order value, and compare it to the margin you are protecting.
+- At sight versus usance. At sight pays on compliant documents. Usance pays weeks later, which is cheaper for the buyer and more expensive for the supplier - expect the price to reflect it.
+- List the documents you want, precisely: commercial invoice, packing list, full set of ocean bills of lading, certificate of origin, and the test reports you need for your market. If you want an inspection certificate as a payment condition, put it in the credit, and name the inspection company.
+- Check the draft credit before it is issued. Every field is cheaper to fix before issuance than as an amendment.
+- It does not check quality. No bank inspects a chair. An L/C protects you against non-shipment, not against a bad shipment.
+## 5. Escrow and platform trade assurance
+Platform escrow is the middle path, and for a first order with a supplier you have not verified it is usually the right one. The money is held by the platform and released when the conditions you agreed are met - typically shipment with tracking, or your confirmation of receipt.
+What it genuinely buys you:
+- the supplier is paid through a channel with a dispute process, which changes behaviour before a problem rather than after
+- your payment is traceable, and the order record exists outside email
+- for a supplier with no history with you, it substitutes for the reputation they do not have yet
+What it does not buy you: an inspection. Escrow releases money on the agreed trigger, and the trigger is usually shipment or receipt, not quality. If the goods arrive wrong, you are in a dispute process with evidence you collected - photos, the inspection report, the agreed specification. The platform is not going to measure a roller stroke. So escrow and third-party inspection are complements, not substitutes.
+One practical note: a supplier who asks you to pay outside the platform “to save the fee” has removed the only protection you had. Decline, and treat the request as information about how the rest of the order will go.
+## 6. Our terms, stated plainly
+So that there is no ambiguity in a first conversation: 30% deposit, 70% before shipment, T/T, with the balance released against a bill of lading copy and a pre-shipment inspection report. We quote FOB, CIF or EXW depending on what you can handle at your end, with courier, air or sea freight, FCL or LCL.
+We are direct about two things that a buyer should hear before signing rather than after:
+- The balance falls due before the goods leave China. That is standard here, and it means your protection is the inspection, not the payment schedule. Book the inspection before production finishes, and do not release the balance until you have the report.
+- The deposit is committed the day we buy materials. Leather, motors, foam and printed cartons are purchased against your order and cannot go back into stock. That is why the deposit is not refundable on a change of mind - and why we put the specification in writing before it is paid.
+If your process requires an L/C or a platform escrow for a first order, say so at quotation stage rather than at the balance. Terms that are agreed late become price changes.
+## 7. The seven clauses to settle in the proforma invoice
+A PI is a contract in most of the situations you will actually face. These are the lines worth arguing about:
+Clause | What to write
+Specification | Model, mechanism type, track length, roller and airbag count, colour, voltage, plug type - the same list you approved on the sample
+Quantity and unit price | With the Incoterm, and the tier the price comes from
+Deposit | Percentage, amount, currency, and the date production starts
+Balance trigger | “Before shipment, against a copy of the bill of lading and a satisfactory pre-shipment inspection report” - not “before shipment” on its own
+Inspection | Third-party, at your cost, before the balance; state the sampling level (AQL 2.5 is the usual starting point) and the critical defects
+Sample match | “Production goods to match the approved sample dated ___, serial ___”
+Late delivery | A per-week percentage with a cap. If the supplier has no standard, propose 0.5% per week capped at 5% and read the reaction.
+Bank details belong in the PI too - and they should be confirmed once, at the start, through a second channel.
+## 8. Five red flags around payment
+- “Our bank account has changed” arriving by email mid-order. Call a number you already had. This is the most expensive email in the trade.
+- A personal account, or an account in a third country that does not match the company on the licence.
+- A discount offered for 100% prepayment. The discount is the price of the risk you are taking on; value it that way.
+- Refusal to accept any inspection before the balance. The deposit is already committed; this is the one lever you still hold.
+- Payment requested outside the platform you agreed to use. Decline, and note it.
+## 9. Short answers to the questions buyers actually ask
+Is 30/70 normal? Yes, on a first order in this industry. 30/70 with an inspection before the balance is a materially better deal than 30/70 without one.
+Should I ask for 20/80 or 50/50? Ask, but expect the unit price to move. A lower deposit is the supplier funding your order; someone pays for that.
+What if the goods fail inspection? That is the moment the balance is your leverage. Do not release it; ask for rework or replacement with a dated plan. This is also why the PI needs a written remedy, not a verbal promise.
+Can I pay the deposit by card? Sometimes, at a fee, and usually with a lower ceiling. For a first order of any size, a bank transfer from a company account is easier to document.
+Does the payment method change the price? It can. Escrow and L/C both cost the supplier something, and it either appears as a line item or inside the unit price. Ask which.
+### Want our payment terms and PI template for a first order?
+We manufacture massage chairs, cushions, pillows and compression products in Ningde, Fujian - 30% deposit and 70% before shipment by T/T, 15-20 day lead time, FOB, CIF or EXW, OEM and ODM, CE and RoHS documentation per product line.
+Request terms and a PI sample → See our inspection process →
+## Related reading
+- How minimum order quantity really works (and what a first order actually costs)
+- How to verify a massage chair factory before you order
+- Massage chair sourcing guide: from price band to container
+- What CE certifications does a massage chair need for the EU?
+- Quality control and certification documentation
+- OEM and ODM services
+- All buying guides
+
 ## How to Verify a Massage Chair Factory Before You Order
 
 URL: https://lemesy.com/blog-verify-massage-chair-factory.html
