@@ -26,7 +26,7 @@ Key facts:
 
 # Full site content
 
-> This file is the complete readable content of lemesy.com, generated 2026-12-07. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
+> This file is the complete readable content of lemesy.com, generated 2026-12-09. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
 
 # Products
 
@@ -39,7 +39,7 @@ MASSAGE CHAIR · 4D FULL BODY
 # Trending 4D Full Body Massage Chair
 Zero Gravity, Foldable and Vibration.
 From US$235 / unit
-MOQ 1 units · sample available Wholesale price by quantity | 1-49 units | US$260
+MOQ 1 unit · sample available Wholesale price by quantity | 1-49 units | US$260
 50-99 units | US$250
 100-499 units | US$245
 500+ units | US$235
@@ -465,7 +465,7 @@ MASSAGE CHAIR · 8D ZERO GRAVITY
 # 8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress
 8D zero gravity with waist heating, airbag massage and 110-240 V plug-in operation.
 From US$200 / unit
-MOQ 1 units · sample available Wholesale price by quantity | 1-349 units | US$273
+MOQ 1 unit · sample available Wholesale price by quantity | 1-349 units | US$273
 350-699 units | US$255
 700-1299 units | US$235
 1300+ units | US$200
@@ -797,7 +797,7 @@ MASSAGE CHAIR · LUXURY 4D SHIATSU
 # Luxury 4D Shiatsu Massage Chair
 Zero Gravity, Foldable and Foot Massage.
 From US$488 / unit
-MOQ 1 units · sample available Wholesale price by quantity | 1-44 units | US$539
+MOQ 1 unit · sample available Wholesale price by quantity | 1-44 units | US$539
 45-326 units | US$528
 327+ units | US$488
 - Full body airbags
@@ -868,7 +868,7 @@ MASSAGE CHAIR · 8D ZERO GRAVITY
 # 8D Zero Gravity Shiatsu Roller Massage Chair
 8D shiatsu roller mechanism with electric kneading, back vibration and full body coverage.
 From US$178 / unit
-MOQ 1 units · sample available Wholesale price by quantity | 1-19 units | US$252
+MOQ 1 unit · sample available Wholesale price by quantity | 1-19 units | US$252
 20-49 units | US$198
 50-99 units | US$188
 100+ units | US$178
@@ -936,7 +936,7 @@ MASSAGE CHAIR · MULTIFUNCTIONAL
 # 4D Full Body Massage Chair Zero Gravity SL Track
 Zero Gravity, Foldable and Vibration.
 From US$379 / unit
-MOQ 1 units · sample available Wholesale price by quantity | 1-29 units | US$430
+MOQ 1 unit · sample available Wholesale price by quantity | 1-29 units | US$430
 30-99 units | US$410
 100+ units | US$379
 - Zero gravity
@@ -1067,7 +1067,7 @@ MASSAGE CHAIR · OEM / ODM
 # OEM Multifunctional Massage Chair
 Zero Gravity, Foot Massage and Eco-Friendly.
 From US$138 / unit
-MOQ 1 units · sample available Wholesale price by quantity | 1-99 units | US$170
+MOQ 1 unit · sample available Wholesale price by quantity | 1-99 units | US$170
 100-199 units | US$143
 200+ units | US$138
 - Zero Gravity
@@ -1129,7 +1129,7 @@ MASSAGE CHAIR · LUXURY 4D
 # Luxury 4D Zero Gravity Massage Chair with 180° Reclining
 180° reclining 4D chair with extended SL track, AI body detection, wave airbags and waist and leg heat.
 From US$420 / unit
-MOQ 1 units · sample available Wholesale price by quantity | 1-59 units | US$450
+MOQ 1 unit · sample available Wholesale price by quantity | 1-59 units | US$450
 60-119 units | US$440
 120-499 units | US$430
 500+ units | US$420
@@ -1268,7 +1268,7 @@ MASSAGE CHAIR · 8D ZERO GRAVITY
 # 8D Zero Gravity Foldable Shiatsu Massage Chair
 Zero gravity with 8D roller massage, heating and AI voice control.
 From US$176 / unit
-MOQ 1 units · sample available Wholesale price by quantity | 1-99 units | US$199
+MOQ 1 unit · sample available Wholesale price by quantity | 1-99 units | US$199
 100-199 units | US$189
 200-499 units | US$179
 500+ units | US$176
@@ -1476,6 +1476,122 @@ Request certificates → See certification overview →
 - Quality and certification documentation
 - Massage chairs: full range
 - Ask for model-specific documents
+- All buying guides
+
+## How Minimum Order Quantity Really Works (And What a First Order Actually Costs)
+
+URL: https://lemesy.com/blog-minimum-order-quantity.html
+
+Home / Blog / How minimum order quantity really works
+BUYER GUIDE · 11 MIN READ
+# How Minimum Order Quantity Really Works (And What a First Order Actually Costs)
+Most MOQ conversations start in the wrong place. Buyers ask “what is your MOQ” as if it were one number, and suppliers answer “1 unit” or “50 units” as if that settled it. It does not. MOQ is at least three different numbers, and the one that decides what your first order costs is usually not the one printed in the listing.
+Updated 9 December 2026 · LEMESY engineering team
+## 1. MOQ is three numbers, not one
+When a supplier quotes an MOQ, ask which of these three they mean - the answers are often very different:
+- Per model - the smallest quantity of one SKU the line will run.
+- Per configuration - the smallest quantity once colour, voltage, logo or packaging changes.
+- Per purchase order - the smallest total value the order desk will accept, which may allow several models added together.
+A factory can honestly say “MOQ 1 unit” for a stock chair and still require 50 units once you add your own logo, because the constraint has moved from the assembly line to the printed carton. This is the single most common misunderstanding in a first order, and it surfaces late - usually after the buyer has already promised stock to a customer.
+Here is how that plays out across our own range. These are the MOQ and entry prices published on our product pages this month, not rounded examples:
+Product | MOQ | Price at that MOQ
+8D Zero Gravity SL Track massage chair | 1 unit | US$260
+4D Full Body massage chair | 1 unit | US$260
+Luxury 4D Shiatsu massage chair | 1 unit | US$539
+Seat massage cushion | 5 units | US$38
+Shiatsu neck massage pillow P3 | 5 units | US$14
+Air compression wellness boot | 5 units | US$51
+Notice the pattern: small goods carry a higher unit MOQ than chairs do. That looks backwards until you look at what sets the number.
+## 2. Where the number actually comes from
+An MOQ is not a negotiating position. It is the smallest batch that the purchased materials allow. In a massage product factory the constraint usually sits in one of five places:
+- Upholstery - PU leather is bought by the roll. One roll yields a fixed number of covers in one colour, so a non-stock colour commits you to a whole roll.
+- Foam - bought by the block and cut per model. A block that serves 40 seats creates a floor of 40 seats.
+- Motors and gearboxes - ordered from the component maker in production batches, not one at a time.
+- Printed cartons - a print run has a minimum. This is usually the real reason a custom-packaging order cannot be small, and it is why a cushion has MOQ 5 while a chair has MOQ 1.
+- Certification - CE and RoHS testing is done per product line, so a new model carries a fixed test cost whether you order 1 unit or 1,000.
+The practical rule that follows: stock colour plus stock packaging gives you the lowest MOQ. Change anything and the material minimum takes over. If your first order has to be small, take stock specification; put your brand on it in the second order, when the print-run minimum is no longer an obstacle.
+## 3. The number that actually costs you money: the tier you land in
+Listings advertise a price “from”. That word is doing a lot of work. On our 8D zero gravity SL track chair, the published ladder is:
+Quantity | Unit price (FOB, indicative)
+1-49 units | US$260
+50-99 units | US$250
+100-499 units | US$245
+500+ units | US$235
+The headline “from US$235” is the 500+ price. If you order 10 units you pay US$260 - about 10.6% more for the same chair . That is not a trick, but it is a number you should know before you build a retail price on the “from” figure. Many buyers discover this only when the PI arrives, after they have already priced the product to their own customers.
+The more useful consequence is the tier cliff. Because the discount applies to the whole order, not just the units that cross the line, buying one more unit can cost you less in total:
+Order | Calculation | Order total
+49 units of the 8D chair | 49 × US$260 | US$12,740
+50 units of the 8D chair | 50 × US$250 | US$12,500
+Ordering 50 units costs US$240 less than ordering 49. The 50th chair is effectively free, and you are paid US$240 to take it. The same arithmetic holds on accessories - on the seat cushion ladder of US$38 up to 498 units and US$36 from 499:
+Order | Calculation | Order total
+498 cushions | 498 × US$38 | US$18,924
+499 cushions | 499 × US$36 | US$17,964
+Here the cliff is worth US$960. Before you finalise any quantity, ask the supplier: “where does the next tier start, and what does the order total become there?” Then run both numbers. On a first order this question regularly pays for the sample.
+## 4. Sample orders: what a sample proves, and what it does not
+A single unit sits in the top tier of the ladder by definition, so that is what a sample costs: on the 8D chair, US$260 for the unit. Freight is separate and is charged on the greater of actual and volumetric weight - a full-size chair carton is bulky, so on long-haul air the courier cost frequently exceeds the unit price. Ask for the courier quote as its own line before you decide a sample is expensive. It is usually the cheapest information in the whole project.
+What a sample genuinely proves:
+- mechanism feel - whether the depth adjustment is real or decorative
+- upholstery quality, seam position, and how the cover behaves where the body flexes
+- noise from the motor and gearbox, which no specification sheet conveys
+- build and finish: frame flex, rattle, alignment of moving parts
+- the carton itself, which is what protects the unit on the water
+What a sample does not prove: that production units will match it. Close that gap in writing, not by hoping. Ask for the sample to be drawn from a production lot rather than a hand-built pilot unit, record the serial or build date, and put one clause in the proforma invoice: “production goods to match the approved sample dated ___.” A supplier who resists that clause is telling you something useful.
+The order of operations that protects you:
+sample → written approval → deposit → production → inspection → balance → shipment. Any supplier who wants to compress that sequence on a first order is asking you to carry their risk.
+## 5. The full cost stack of a first order
+The invoice is not the cost. A first order carries lines that never appear on a price list, and each one is somebody else’s quote:
+Cost line | Who quotes it | When it is paid
+Goods, FOB | the factory | 30% deposit, 70% before shipment
+Sample unit and courier | factory / courier | before production
+Tooling and setup (logo plate, packaging die) | the factory, one-off | with the deposit
+Certification for your market | test lab, sometimes via the factory | before production
+Pre-shipment inspection | third-party inspection company | after production, before balance
+Ocean freight and cargo insurance | your forwarder | before booking
+Import duty and VAT / GST | your customs broker | on import
+Bank charges and FX spread | your bank | per transfer
+Only the first line is on the price list. The rest is why a first order so often costs more than the invoice suggested - and why a buyer who budgets from the quote alone ends up renegotiating freight at the worst possible moment.
+Two rules that keep this under control. First, collect every line as a number before you approve the deposit , even when the number is zero: “duty is 0% because the HS code is ___” is a number, and you can check it. Second, ask for the freight quote on the same day as the goods quote, and in the same Incoterm, so the two are comparable. We quote FOB, CIF or EXW depending on what the buyer can handle at their end.
+## 6. Payment terms: 30% deposit, 70% before shipment
+Our standard on a first order is 30% deposit to start production, 70% balance before shipment . The split is not arbitrary. The deposit is what buys the materials - leather, motors, foam, cartons - and those are purchased against your specific order and cannot go back into stock. The balance is released once the goods exist and the shipping documents exist.
+Match each payment to a document, or do not send it:
+- Before the deposit - a proforma invoice with the full specification: model, quantity, unit price, Incoterm, lead time, deposit percentage, and the sample-match clause.
+- During production - progress photos at the milestones you agreed, on the date you agreed.
+- Before the balance - the pre-shipment inspection report, and a copy of the bill of lading showing the goods actually left.
+Two red flags around terms. A supplier demanding 100% up front on a first order has moved all the risk onto you for no discount worth taking. A supplier accepting 0% deposit is funding your order from someone else’s - worth understanding before you rely on it.
+## 7. Timeline: count backwards, not forwards
+Our standard lead time is 15-20 days after deposit for a stock specification, and 25-35 days for a customised order . That covers production only. The rest of the chain does not appear in a lead-time figure and is where first orders go wrong:
+- inspection: 1-3 days, and it must be booked before production finishes, not after
+- booking, trucking to port, export clearance: about a week
+- ocean transit: depends entirely on the lane - ask your forwarder for door-to-door days to your actual port, not a generic number
+- destination clearance and delivery: usually about a week, longer if documents are queried
+Add these up and set the order date by counting backwards from the day you need stock on a shelf. A first order placed 30 days before a launch date is a first order that misses the launch, almost every time.
+## 8. Seven questions to settle MOQ before you commit
+Question | Why it matters
+Is that MOQ per model, per colour, or per order? | Determines whether you can mix models in one container
+What is the MOQ on stock colour and stock packaging? | This is your true floor, and it is usually the lowest
+What is the MOQ once my logo is added? | The print run, not the assembly line, sets this
+What is the unit price at exactly my quantity? | Not the “from” price - the price on your PI
+Where does the next tier start, and what does the total become there? | The tier cliff can make a larger order cheaper
+Is the sample from a production lot, and will you write the sample-match clause? | The only real protection between sample and shipment
+What deposit percentage, and what document releases the balance? | Ties each payment to evidence
+## 9. Four red flags
+- An MOQ quoted per colour you never asked about - a sign the number is padding, not a material constraint.
+- “MOQ 1” with a sample priced at three times bulk - the low MOQ is marketing; the sample price is the real message.
+- A price that does not move between 10 and 1,000 units - either the tiers are decorative or the cheap end is not actually available.
+- An MOQ that changes after the deposit is paid - the clearest possible signal about how the rest of the order will go.
+None of these are fatal on their own. Together they describe a supplier whose quoted numbers are not derived from their own material costs - and a first order is the worst place to find that out.
+### Want the ladder and lead time for a specific model?
+We manufacture massage chairs, cushions, pillows and compression products in Ningde, Fujian - MOQ from 1 unit on chairs, 30% deposit, 15-20 day lead time, OEM and ODM, CE and RoHS documentation per product line.
+See massage chairs → Request a tier ladder →
+## Related reading
+- Massage chair sourcing guide: from price band to container
+- Why cheap massage chairs feel bad (and what to check instead)
+- How to verify a massage chair factory before you order
+- What CE certifications does a massage chair need for the EU?
+- 4D vs 8D massage chair: what the numbers actually mean
+- 8D Zero Gravity SL Track massage chair
+- Seat massage cushion
+- OEM and ODM services
 - All buying guides
 
 ## How to Verify a Massage Chair Factory Before You Order
