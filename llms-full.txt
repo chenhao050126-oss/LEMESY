@@ -26,7 +26,7 @@ Key facts:
 
 # Full site content
 
-> This file is the complete readable content of lemesy.com, generated 2026-12-09. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
+> This file is the complete readable content of lemesy.com, generated 2026-12-10. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
 
 # Products
 
@@ -1588,7 +1588,7 @@ Request certificates → See certification overview →
 URL: https://lemesy.com/blog-massage-chair-warranty-spare-parts.html
 
 Home / Blog / Warranty and spare parts for importers
-BUYER GUIDE · 12 MIN READ
+BUYER GUIDE · 11 MIN READ
 # Warranty and Spare Parts for Importers: Agree This Before the Container Ships
 Warranty is the last thing negotiated and the first thing that costs money. Once the container has sailed, the terms are fixed and your only remaining lever is a spare parts box you either ordered or did not. This article covers what a warranty clause has to say to mean anything, what our own position is, and how to price the risk when the cover is narrower than you would like.
 Updated 9 December 2026 · LEMESY engineering team
@@ -2227,6 +2227,119 @@ See massage chairs → Request specifications →
 - SL track vs S track vs L track
 - Massage chairs: full range
 - What CE certifications a massage chair needs
+- All buying guides
+
+## All 14 massage chairs, compared on specification
+
+URL: https://lemesy.com/massage-chair-comparison.html
+
+COMPARISON · MODEL DATA
+# All 14 massage chairs, compared on specification
+One table for the whole range: what each model carries, what it does not state, and how to shortlist it in four filters. Prices are quoted per order, so they are not on this page.
+Updated 10 December 2026 · 12 min read · LEMESY engineering team
+Fourteen chairs, one table, and not a single price on it. Price is the one number that cannot be published honestly: it moves with quantity, carton, destination and payment terms, so a list figure is either wrong or worse than wrong. Everything that does not move is here - the model number, the mechanism label each model carries, rated power, track, heat, folding, voice control, cabinet size and minimum order. Where a model does not state a value, the cell shows a dash rather than a guess.
+## The table
+Rows are in the order they appear on the chairs listing. Each model name links to that model’s own page, which carries its full specification and a quotation form.
+Model | Model no. | Label | Rated power | Track | Heat | Folding | Voice | Product size | MOQ
+8D Zero Gravity SL Track Massage Chair | - | 8D | 90 W | SL track | Yes | - | - | 117 × 74 × 107 cm | 1 unit
+8D Full Body Massage Chair Zero Gravity Leather | - | 8D | - | SL track | Yes | - | Yes | - | 2 units
+Zero Gravity Full Body Massage Chair | Q3 | - | 150 W | - | Yes | - | - | - | 2 units
+Luxury 4D Zero Gravity Massage Chair with 180° Reclining | K9 | 4D | 120 W | SL track | Yes | - | Yes | 117 × 74 × 108 cm | 1 unit
+Luxury 4D Shiatsu Massage Chair | F8 | 4D | 120 W | SL track | Yes | Yes | Yes | - | 1 unit
+Luxury 4D Leather Massage Chair | A4 | 4D | 90 W | - | Yes | - | - | - | 2 units
+8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress | - | 8D | 90 W | - | Yes | - | - | 119 × 74 × 104.5 cm | 1 unit
+8D Zero Gravity Electric Full Body Massage Chair | Q8 | 8D | 90 W | - | Yes | Yes | - | - | 2 units
+8D Zero Gravity Shiatsu Roller Massage Chair | A5 | 8D | 90 W | SL track | Yes | Yes | Yes | - | 1 unit
+4D Full Body Massage Chair Zero Gravity SL Track | Q6 | - | 120 W | SL track | - | Yes | - | - | 1 unit
+Trending 4D Full Body Massage Chair | A171 | 4D | 120 W | SL track | Yes | Yes | Yes | 116 × 73 × 109.5 cm | 1 unit
+Electric Full Body Massage Chair | A174 | - | 120 W | SL track | Yes | Yes | Yes | - | 1 unit
+8D Zero Gravity Foldable Shiatsu Massage Chair | Q1 | 8D | 90 W | - | Yes | Yes | Yes | 117 × 72 × 77 cm | 1 unit
+OEM Multifunctional Massage Chair | - | - | 90 W | - | Yes | Yes | - | 113 × 76 × 69 cm | 1 unit
+## How to read this table
+A dash means the model’s own listing does not state it . It does not mean the chair lacks the feature. Our listings came from marketplace data with uneven fields, and we would rather show a gap than invent a number to fill it. If a dash sits on a value your decision depends on, ask and we will confirm it in writing for that model.
+Two more cautions about reading a specification table at all:
+- The label column is a label, not a ranking. 2D, 3D and 4D describe measurable differences in roller movement. Above 4D the vocabulary stops being technical, and two factories can both say 8D and mean different things. See 4D vs 8D: what the numbers actually mean .
+- Rated power is a size signal, not a quality signal. It tells you how much motor and mechanism the chair is built around. Higher is not automatically better; it also means more heat to dissipate and a heavier cabinet.
+## What is identical across all fourteen
+These terms do not vary by model, so they are stated once instead of repeated in every row:
+Term | What applies to all 14 chairs
+Lead time | 15-20 days after deposit · 25-35 days for customised orders
+Certification | CE and RoHS test documentation for the product line
+Quality system | ISO 9001:2015 - certificate GXLH41025Q11354R0M
+Manufacturing | Own production site in Fu’an, Fujian, China - not a trading company
+Customisation | OEM and ODM - logo, colour, material, packaging, private mould
+Minimum order | 1 unit on most chairs, 2 units on four models; 5 units on accessories
+Sample | A single sample can be ordered before a bulk order on every model
+## What this page deliberately leaves out
+Three things are missing, and each is missing for a reason:
+- Prices. They are quoted per order. The same chair can carry three different FOB figures depending on quantity band, carton specification and whether the shipment is LCL or a full container. A published list price would be a number you could hold us to and we could not honour.
+- Airbag chamber count. This is not a fixed property of the cabinet. It is set by the programme and by the option package, and the honest figure differs between the standard build and a configured one. We confirm it per model in writing rather than averaging it into a table cell.
+- Track length in centimetres. Only some listings state it. Where the label column says SL track, the rail runs from neck to the back of the thigh; where it says nothing, we would have to measure the mechanism to answer, and we will do that for a model you are seriously considering.
+## How to shortlist from this table in four filters
+- Filter by cabinet size. Only six models publish dimensions, and that is already enough to eliminate. A chair 119 cm deep reclined needs roughly a metre of wall clearance behind it; a folding model at 69 cm packed is aimed at apartments and small showrooms. If your market sells into flats, this filter comes first, before any feature.
+- Filter by power draw. 90 W, 120 W and 150 W divide the range into three weight classes. For an entry-level retail price point the 90 W group is the realistic band; the 120 W and 150 W models carry the heavier mechanism and the larger cabinet.
+- Filter by folding. Eight models state it. A folding chair is the difference between a container of assembled units and a container of flat-packed ones - and it decides whether your customer can get it through a stairwell.
+- Filter by MOQ and sample. Ten models start at one unit, four at two. If you are validating a market before committing, the one-unit models let you place a mixed sample order across several designs without negotiating a private mould.
+What the table cannot do is tell you how a chair feels. Mechanism type, roller material and upholstery decide that, and none of the three survives a data sheet. That is what a sample order is for.
+## Model by model
+The functions below are quoted as each model’s listing states them, not summarised - so the wording is the vendor wording.
+### 8D Zero Gravity SL Track Massage Chair
+90 W · 8D label · SL track · heat · MOQ 1 unit
+Listed functions: Zero Gravity.
+### 8D Full Body Massage Chair Zero Gravity Leather
+8D label · SL track · heat · MOQ 2 units
+### Zero Gravity Full Body Massage Chair
+Model Q3 · 150 W · heat · MOQ 2 units
+Listed functions: Zero Gravity, Vibration, Foot Massage, hot compress.
+### Luxury 4D Zero Gravity Massage Chair with 180° Reclining
+Model K9 · 120 W · 4D label · SL track · heat · MOQ 1 unit
+Listed functions: Foot Massage, Zero Gravity, hot compress, 4d manipulator, sl tracking massage, intelligent voice control.
+### Luxury 4D Shiatsu Massage Chair
+Model F8 · 120 W · 4D label · SL track · folding · heat · MOQ 1 unit
+Listed functions: Zero Gravity, Foldable, Foot Massage, Healthcare, 4d manipulator, hot compress, sl tracking massage, intelligent voice control.
+### Luxury 4D Leather Massage Chair
+Model A4 · 90 W · 4D label · heat · MOQ 2 units
+Listed functions: Zero Gravity, Vibration, Foot Massage.
+### 8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress
+90 W · 8D label · heat · MOQ 1 unit
+Listed functions: Zero Gravity, Vibration, Foot Massage, hot compress.
+### 8D Zero Gravity Electric Full Body Massage Chair
+Model Q8 · 90 W · 8D label · folding · heat · MOQ 2 units
+Listed functions: Zero Gravity, Foldable, Vibration, Foot Massage, hot compress.
+### 8D Zero Gravity Shiatsu Roller Massage Chair
+Model A5 · 90 W · 8D label · SL track · folding · heat · MOQ 1 unit
+Listed functions: Zero Gravity, Vibration, Foot Massage, Healthcare, Eco-Friendly, Foldable, hot compress, sl tracking massage, intelligent voice control, computer remote management.
+### 4D Full Body Massage Chair Zero Gravity SL Track
+Model Q6 · 120 W · SL track · folding · MOQ 1 unit
+Listed functions: Zero Gravity, Foldable, Vibration, Foot Massage.
+### Trending 4D Full Body Massage Chair
+Model A171 · 120 W · 4D label · SL track · folding · heat · MOQ 1 unit
+Listed functions: Zero Gravity, Foldable, Vibration, Eco-Friendly, Foot Massage, hot compress, intelligent voice control.
+### Electric Full Body Massage Chair
+Model A174 · 120 W · SL track · folding · heat · MOQ 1 unit
+Listed functions: Zero Gravity, Foldable, Vibration, Foot Massage, Eco-Friendly, hot compress, sl tracking massage, intelligent voice control, 4d manipulator.
+### 8D Zero Gravity Foldable Shiatsu Massage Chair
+Model Q1 · 90 W · 8D label · folding · heat · MOQ 1 unit
+Listed functions: Zero Gravity, Foldable, Vibration, Foot Massage, Healthcare.
+### OEM Multifunctional Massage Chair
+90 W · folding · heat · MOQ 1 unit
+Listed functions: Zero Gravity, Foot Massage, Eco-Friendly, Foldable.
+## Questions this table usually raises
+Why is there no price column? Because a single FOB figure would be misleading in both directions. A 40HQ order at the top quantity tier and a five-unit sample order for the same chair do not share a price, and neither does the same chair shipped to Rotterdam versus Lagos. Send the model and volume and you get a real number for your case.
+Which model is the best seller? The four with the lowest minimum order and the 90 W builds see the most sample orders, because they let a new brand test a market cheaply. That is a statement about who buys them, not about which is better built.
+Can I mix models in one order? Yes. Mixed containers are normal on this range, and the lead time is driven by the slowest model in the mix rather than by the quantity. Customised mixed orders run to the 25-35 day band.
+What is not on this page that I should ask for? Carton dimensions and gross weight per model, airbag chamber count and placement for the configuration you want, recline angle and required wall clearance, and the spare-parts kit for the model. All four are confirmed per model in writing.
+### Want the specification sheet for a shortlist?
+Name two or three models from the table and we will send the full specification sheet, carton data and a quotation for your volume and destination.
+Request specifications → See the 14 chairs →
+## Related reading
+- Massage chair sourcing guide: from price band to container
+- 4D vs 8D massage chair: what the numbers actually mean
+- SL track vs S track vs L track
+- Is zero gravity worth it?
+- How minimum order quantity really works
+- How many massage chairs fit in a 40HQ
+- Massage chairs: full range
 - All buying guides
 
 ## Massage chair sourcing guide: from price band to container

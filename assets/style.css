@@ -451,3 +451,16 @@ footer{padding-top:46px}
 .guides{padding:58px 5% 52px;background:#fff;border-top:1px solid #f1efec}
 .guides-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 @media(max-width:760px){.guides{padding:40px 5% 34px}.guides-grid{grid-template-columns:1fr}}
+
+/* 14-model comparison table (2026-12-10) */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 22px;border:1px solid #efece9;border-radius:12px}
+.table-scroll .article-table{margin:0;min-width:940px}
+.table-scroll::-webkit-scrollbar{height:8px}
+.table-scroll::-webkit-scrollbar-thumb{background:#e2d9d1;border-radius:4px}
+.matrix th,.matrix td{white-space:nowrap}
+.matrix td.m-name{white-space:normal;min-width:230px}
+.mcards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:18px 0 26px}
+.mcard{padding:16px 18px;border:1px solid #efece9;border-radius:12px;background:#fff}
+.mcard h3{margin:0 0 6px;font-size:15px;line-height:1.35}
+.mcard p{margin:0;font-size:13px;line-height:1.65;color:#33302d}
+@media(max-width:760px){.mcards{grid-template-columns:1fr}}
