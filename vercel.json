@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/exhibitions.html",
+      "destination": "/contact.html",
+      "permanent": true
+    }
+  ]
+}
