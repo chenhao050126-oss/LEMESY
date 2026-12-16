@@ -1,0 +1,8 @@
+# 内部文件不进线上：进度记录、运营系统、临时脚本
+*.md
+*.py
+__pycache__/
+.venv/
+*.log
+.DS_Store
+Thumbs.db

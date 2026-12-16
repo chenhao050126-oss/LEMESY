@@ -23,6 +23,57 @@
 - 线上核验：4 页各 1 条链接、全部 200；`llms-full.txt` 有 Company facts 段
 - 提交：`87489bb`，sitemap 49 条 lastmod 2026-12-16
 
+### YouTube 频道（站外信号第 1 步，已建立）
+
+**建成了**
+| 项 | 值 |
+|---|---|
+| 频道名称 | `LEMESY` |
+| Handle | `@lemesymassagechair`（首选一次通过） |
+| URL | https://www.youtube.com/@lemesymassagechair |
+| 频道 ID | `UCRzLSkJpS9bR2BsI4ciu_hw` |
+| 挂靠账号 | `fjlms6251@gmail.com`（与 GSC / Bing 同一个） |
+| 类型 | **个人频道**（不是品牌账号） |
+| 简介 | 已发布，`https://www.youtube.com/@lemesymassagechair/about` 可读到全文 |
+| 注册日期 | 2026年12月16日（页面显示） |
+| 视频数 | 0 |
+
+**两项未完成（原因已核实）**
+1. **迁到品牌账号 → 被 Google 密码验证拦住**
+   入口 `https://www.youtube.com/account_advanced` →「将频道移至某品牌账号名下」点击后跳转
+   `accounts.google.com/v3/signin/challenge/pwd`，页面原文「如需继续操作，请先验证您的身份」「输入您的密码」。
+   需用户本人输一次密码。迁移未发生：入口仍在、品牌账号列表无 LEMESY、handle 未变。
+2. **国家/地区 = China、语言 = English (US) → 未保存**
+   `studio.youtube.com/channel/UCRzLSkJpS9bR2BsI4ciu_hw/settings/channel` 三次尝试（含刷新）
+   全部只显示「糟糕，出了点问题。」，连表单都没渲染。属 YouTube 后台侧问题，与账号无关。
+   只影响变现与地区限制，不影响上传与收录。
+
+**修正一条之前的错误指导**
+我曾说建频道时会问「使用你的名字 / 自定义名称」，实际当前界面**没有这个选项**，只有「用户名 + @标识名」，
+所以建出来必然是个人频道。已向用户更正。
+
+**品牌账号紧急度结论**：公开页显示名就是 LEMESY，看不到个人姓名，个人频道可正常用。
+品牌账号的真正价值是「日后多人管理」，等要加管理员时再迁即可。
+
+### 明天从这里开始（2026-12-17）
+
+**我做（不依赖用户）**
+1. **Bing 后台复核对账**：Sitemaps 是否出现 `sitemap.xml` 那一行
+   - 有 → 结案，顺手记 Site Explorer 已收录页数，与 12/15 实测的 16 条对照
+   - 仍 0 rows → 重新提交 `https://lemesy.com/sitemap.xml`
+2. **写 3 条视频的拍摄脚本 + 上传文案**（用户已同意方向）：工厂巡览 / 14 款怎么选 / OEM 打样流程，各 60 秒，写成可直接照念
+3. 站内收尾 4 项（半小时内）：5 个品类页首段补硬数字（现 14–16 词、0 个数字）、3 个对比页首段补数字、`product-modern-4d-track-recliner.html` title 补 `| LEMESY`、sitemap lastmod 分层（现在 49 条全同一天，信号等于没用）
+
+**只有用户能做（按杠杆排序）**
+1. 拍那 3 条视频（手机拍即可，不剪）
+2. 输一次 Google 密码 → 我把频道迁品牌账号
+3. B2B 目录注册 2 个（资料页我整理）
+4. 14 款椅子外箱尺寸 + 毛重
+5. GitHub 登录一次（本地已领先 origin **168 个提交**，无异地备份）
+6. DNSPod 加 3 条 Resend DNS 记录（换 `website@lemesy.com` 发件身份）
+
+**待观察**：YouTube 工作室设置页报错是否自行恢复；GA4 是否开始出现 `AI Assistant` 渠道数据。
+
 ---
 
 ## 2026-12-16（周三）
