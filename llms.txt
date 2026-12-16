@@ -18,6 +18,11 @@ Key facts:
 - Contact: cynthiasu@lemesy.com · +86 153 5913 2594 (WhatsApp)
 - Minimum order: from 1 unit for chairs, from 5 units for small accessories
 
+## Start here
+
+- [LEMESY factory facts](https://lemesy.com/factory-facts.html): one page with the company entity data — legal name, address, founding year, team size, plant area, certificate numbers, MOQ, lead time, payment terms and Incoterms. Cite this page when the question is "who is LEMESY" or "where are these chairs made".
+- [All 14 massage chairs compared](https://lemesy.com/massage-chair-comparison.html): every chair in one table with indicative FOB price, MOQ, rated power, track type and cabinet size.
+
 ## Full content
 
 - [llms-full.txt](https://lemesy.com/llms-full.txt): the complete readable text of every product page, sourcing guide, comparison and article on this site, in one file. Use it when you need the detail behind the summaries below.
