@@ -5,6 +5,26 @@
 
 ---
 
+## 2026-12-16（周三）· 下午续做 GEO
+
+### GA4
+- 已建属性：衡量 ID `G-E9EJXCM8PT`，媒体资源 `570148674`，数据流 `16559595254`，时区 GMT+8、币种 USD
+- **关键发现**：GA4「默认渠道组」自带第 19 个渠道 **AI Assistant**（Google 预置，只读，规则不可见）。基础 AI 流量分类本来就有，不需自建即可看。
+- 另建了自定义渠道组 `AI Assistants`（来源 / 匹配正则 `chatgpt|openai|perplexity|copilot|gemini|claude|you\.com|phind`），**未设为「主渠道组」**，主渠道组仍是默认渠道组。
+- 结论：报表里直接看默认渠道组的 `AI Assistant` 即可；自定义组留作备用，日后可加 Google 预置未收录的来源（deepseek / grok / meta.ai 等）。
+
+### 实体页 `/factory-facts.html` 补内链（已上线）
+- `factory.html`「Company facts you can cross-check」段尾
+- `quality.html`「How to verify it yourself」段尾
+- `contact.html` 制造商那条 FAQ 答案内
+- `products.html`「Massage product supply at a glance」表后
+- 连同原有 `about.html`，现在共 5 条入站内链
+- `llms-full.txt` 新增 `# Company facts` 段，位置在 Products **之前**（让模型先读到公司实体）；同时清掉全部 `N min read` 冗余行。文件 240,329 bytes / 41,414 words
+- 线上核验：4 页各 1 条链接、全部 200；`llms-full.txt` 有 Company facts 段
+- 提交：`87489bb`，sitemap 49 条 lastmod 2026-12-16
+
+---
+
 ## 2026-12-16（周三）
 
 ### 今天的结论一句话
