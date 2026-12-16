@@ -47,6 +47,28 @@ robots.txt、IndexNow key、sitemap.xml、48 页逐页可索引性、首页专�
 - **端到端已确认收数**：GA4 首页显示「过去 30 分钟活跃用户 1」，说明事件真的进库了
 - 待办：GA4 里建「AI 助手」渠道组（chatgpt.com / perplexity.ai / copilot.microsoft.com / gemini.google.com / claude.ai）——**被「我的电子邮件接收偏好」弹窗挡住，需用户本人关掉弹窗**
 
+### 对比页改造（2026-12-16，已上线）
+- 页面：`massage-chair-comparison.html`（GSC 里「已抓取·尚未编入索引」的那一页）
+- 改动：14 款矩阵表新增 **Price from（USD, FOB, indicative）** 列 + 每行型号链到对应产品页；列数 10 → 11
+- 合并方式：矩阵里的 14 个型号名与 14 个产品页 H1 **一一对应（14/14 精确匹配）**，据此并联；价格取各产品页 KEY FACTS 的区间原值，MOQ 双向核对一致，无一处需要推断
+- 口径统一：原来页面写着「不列价格」，但 14 个产品页都在列「US\$235–260」这类区间 → 同站两套说法。已统一为「指示性 FOB 区间 + 按订单确认」，并删掉「Prices」那条 bullet，「Three things」改「Two things」
+- 校验：本地 10 项结构检查全 PASS、JSON-LD 4 段均可解析；线上 8 项检查全 PASS（14 个价格格、14 条产品链接、新文案、GA4 完好、日期 2026-12-16）
+- 提交 `e6363dd` + `ed19f31`（sitemap 重建），Vercel 部署 Ready in 12s，已 301 别名到 lemesy.com
+- IndexNow 已推送该页：200 OK
+- 脚本：`extract_chair_facts.py`、`build_compare_table.py`、`gen_compare_price.py`、`check_page_html.py`、`verify_compare_live.py`
+
+### ⚠️ 待用户决策：4 个产品页「网址与产品名不符」
+| 网址（slug） | 页面实际卖的产品 |
+|---|---|
+| `product-4d-robotic-chair.html` | 8D Full Body Massage Chair Zero Gravity Leather |
+| `product-4d-shiatsu-thai-chair.html` | 8D Zero Gravity Electric Full Body Massage Chair |
+| `product-deluxe-shiatsu-chair.html` | 8D Zero Gravity Full Body … Vibration and Hot Compress |
+| `product-modern-4d-track-recliner.html` | 8D Zero Gravity Shiatsu Roller Massage Chair |
+
+- 另：`product-modern-4d-track-recliner.html` 的 title 缺品牌后缀「| LEMESY」（其余 13 页都有）
+- 未动手，因为改网址等于改结构，需要 301 + sitemap + GSC 重新确认，属结构决策
+- 建议方案：网址不动，只把 title/H1 与 slug 对齐（或反向改 slug 并加 301）；两种都要用户拍板
+
 ### 方向调整（2026-12-16 用户决定）
 - **不做波兰市场**：波兰语 B2B 落地页 `/fotele-masujace-producent.html` 取消，从待办中移除。
 - **新目标：AI 推荐流量（GEO）** —— 争取在 ChatGPT / Perplexity / Google AI 概览 / Copilot 回答「按摩椅工厂推荐」类问题时被引用。
