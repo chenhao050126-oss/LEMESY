@@ -1,0 +1,191 @@
+# lemesy.com SEO 进度记录
+
+> 用法：每次收工前在顶部追加一节「YYYY-MM-DD」，并更新「明天从这里开始」。
+> 最新在最上面。
+
+---
+
+## 2026-12-16（周三）
+
+### 今天的结论一句话
+技术层 40 项全 PASS、GSC 结案；唯一未结项是 **Bing 后台 Sitemaps 显示「0 rows」**，按 48 小时回填窗口，定在 12/17 复核。
+
+### 1. 全站技术审计：40 项 PASS / 0 FAIL
+脚本 `full_index_audit.py`（工作区根目录），输出 `_full_index_audit.json`。八节覆盖：
+robots.txt、IndexNow key、sitemap.xml、48 页逐页可索引性、首页专项、Googlebot+bingbot UA 实测、
+跳转链（www/http/http+www/exhibitions）、404 与 GSC 验证文件。
+
+要点：
+- robots.txt 5 行，`Allow: /`，仅 `Disallow: /api/`，未对 googlebot/bingbot 单独设限
+- sitemap.xml：48 条、lastmod 全为 2026-12-15、无重复、全 https 主域名、不含 exhibitions/404
+- 48 页逐页：状态码 / noindex / canonical 自引用 / title / description **0 处问题**；title、description 均无重复
+- Googlebot 与 bingbot 分别抓 `/`、`/chairs.html`、`/about.html`、`/massage-chair-comparison.html`、`/blog-massage-chair-ce-certification.html` → 全部 200
+- 跳转：www→主域名 308、http→https 308、exhibitions.html→contact.html 308
+
+### 2. GSC：43 已收录 / 5 未收录，需要处理的 = 0
+数据日期 2026/12/11（GSC 滞后 2–3 天），与 12/15 读数一致，无新增异常。
+
+### 3. Bing：一处数据矛盾，待 12/17 复核
+- 12/15 读：sitemap `https://lemesy.com/sitemap.xml`，Status **Success**，URLs discovered **48**
+- 12/16 读：Sitemaps 页 **「0 rows」**，Site Explorer **「No data available」**，首页仍提示 48 小时内回填
+- 两次读数不可能同时为真，**标为待核实，不猜**
+- 已确定的事实：Bing 12/15 实测 `site:lemesy.com` 有 16 条结果；bingbot 今日抓取全部 200 → **抓取链路是通的，后台不显示数据 ≠ 没收录**
+
+### 明天从这里开始（2026-12-17）
+1. **只做一件事**：Bing 后台 → Sitemaps，看有没有 `sitemap.xml` 这一行
+   - 有 → Bing 侧结案
+   - 还是 0 rows → 重新提交 `https://lemesy.com/sitemap.xml`（主 Agent 可代做）
+2. Bing 后台数据若已回填，顺手记下 Site Explorer 的已收录页数，与 16 条做对照
+3. 其余优先级不变：14 款椅子外箱尺寸+毛重（用户提供）→ 站外信号（YouTube 优先）
+
+### 方向调整（2026-12-16 用户决定）
+- **不做波兰市场**：波兰语 B2B 落地页 `/fotele-masujace-producent.html` 取消，从待办中移除。
+- **新目标：AI 推荐流量（GEO）** —— 争取在 ChatGPT / Perplexity / Google AI 概览 / Copilot 回答「按摩椅工厂推荐」类问题时被引用。
+- 判断依据：站内 48 页技术层已全 PASS，边际收益低；GEO 的瓶颈在站外被提及与可摘录性，与现有短板重合。
+
+---
+
+## 2026-12-15（周二）
+
+### 今天的结论一句话
+技术层收录无任何堵塞，GSC 与 Bing 都已闭环；真正的瓶颈转移到**站外信号仍是 0**和**缺少 14 款椅子的包装数据**。
+
+### 1. GSC：审计完成，结案
+| 项 | 数值 |
+|---|---|
+| 已知页面 | 48 |
+| 已编入索引 | 43（90%） |
+| 未编入索引 | 5 |
+| — 备用网页（有适当的规范标记） | 1 → `https://lemesy.com/index.html`，**正常归并，不是缺陷** |
+| — 已发现·尚未编入索引 | 3（等即可） |
+| — 已抓取·尚未编入索引 | 1（等即可） |
+| 需要处理的 | **0** |
+
+- 判定依据：GSC「网页索引编制 → 网页」页 + 展开三条原因后的明细截图。
+- `index.html` 的 canonical 指向 `https://lemesy.com/`，Google 认了规范标记，因此长期会一直挂在「备用网页」下。**这是完美状态，不是错误。**
+- GSC 数据滞后 2–3 天；Bing 首页提示数据回填需 48 小时。
+- 以后每月看一次即可，唯一判断标准：已编入索引数字是否继续上涨，到 47–48 即封顶。
+
+### 2. 代码修复（已上线）
+提交：
+- `2cad385` — `fix(seo): about.html indexable + company facts; tighten 9 titles and 4 descriptions; 301 exhibitions stub; nav About -> about.html`（51 files, +104/−95，新建 `vercel.json`）
+- `e9957d8` — `chore(seo): rebuild sitemap after commit so lastmod is accurate (48 pages, about.html included)`
+
+具体改动：
+- `about.html`：`noindex,follow` → `index,follow`；标题改为 `About LEMESY: Massage Chair Manufacturer in Fujian`；删掉「page-moved」横幅；新增 COMPANY FACTS 区块（值全部取自该页自带 Organization JSON-LD，未新造事实）
+- 9 个标题从 70–88 字符压到 53–61 字符
+- 4 个描述从 172–221 字符压到 144–158 字符
+- 99 处导航 `About Us` 链接指向 `about.html`
+- `exhibitions.html`：新增 `vercel.json` 做 301 → `contact.html`，不进 sitemap
+- `build_sitemap.py`：SKIP 集合改为 `{404.html, exhibitions.html, googlecd607b729d161695.html}`（原来还含 `about.html`），注释同步更新
+
+上线与核验：
+- Vercel 部署 `✓ Ready in 28s`，Aliased 到 `https://lemesy.com`
+- `verify_indexing_live.py` → **22/22 PASS**
+- `submit_indexnow.py` → 48 urls，**200 OK**（今天又补推了一次，仍 200 OK）
+
+### 3. Bing：技术层全通，站长工具已接入
+技术层 20 项检查全部通过（`bing_audit.py`）：
+- `robots.txt` 200，`Allow: /`，仅 `Disallow: /api/`，已声明 sitemap，**未限制 bingbot**
+- IndexNow key 文件 `44cWSL0cbqdLHc9Jm0EZPbV2ilYJyxFT.txt` 200，内容正确，`text/plain`
+- `sitemap.xml` 200，XML 合法，48 条页面，lastmod 全为 2026-12-15
+- 首页 200，无 `X-Robots-Tag`，无 `meta robots noindex`，canonical 自引用，H1 唯一
+- bingbot UA 实测抓取首页 / chairs / products / about / massage-chair-comparison **全部 200**
+- `https://www.lemesy.com/*` → **308** → `https://lemesy.com/*`（正确）
+- `http://lemesy.com/` → **308** → `https://lemesy.com/`（正确）
+
+Bing 站长工具（**已导入成功**）：
+- 账号：`fjlms6251@gmail.com`
+- 站点：`https://lemesy.com/`（**https，正确**）
+- 验证：已验证的管理员，经核实「从 GSC 导入」，角色 Administrator
+- Sitemap：`https://lemesy.com/sitemap.xml`，提交 12/15/2026（Imported），抓取 12/15/2026，状态 **Success**，发现 URL **48**
+
+Bing 实际收录（`site:lemesy.com` 浏览器实测）：
+- **16 条结果**（Bing 此数字本身偏低估，但和 GSC 的 43 差距是实的）
+- 前 10 条里 **5 条是 `www.lemesy.com`**（旧索引残留，308 已生效，属待合并的陈旧条目）
+- 品牌词 `lemesy massage chair` → `lemesy.com` 排 **第 1、第 2 位**，压过 `lemesy.en.alibaba.com` 与 Alibaba/Aliexpress 页面
+
+### 4. 本轮踩过的坑（下次别再犯）
+1. **HTTP 直连抓 Bing SERP 不可信**：`bing.com/search` 会对非浏览器 UA 返回完全无关的站（三个查询分别返回影视站 / 伦敦时间 / Microsoft 页面）。判定 Bing 收录必须用真实浏览器。
+2. **Bing 结果链接是 `bing.com/ck/a?...&u=a1<base64url>`**，需解码才能看真实域名。
+3. **`urllib` 的 `OpenerDirector.open()` 不接受 `context` 参数**，传了会 `TypeError`；检测跳转要用自定义 `HTTPRedirectHandler` 且不传 `context`。
+4. **浏览器子代理会话卡死后的恢复路径**：先 `sessions_stop` 确认资源终止 → 若宿主仍把新任务路由回死会话（报 `This child session cannot continue until its resource shutdown is confirmed`），改用**另一个 `reusable: true` 的已完成 browser 会话**发 `sessions_send`，可以正常执行。
+5. **`general` 子代理没有浏览器控制能力**（无 `browser_script` / CDP），别再把浏览器任务派给它。
+6. **PowerShell 内联 `python -c` 带引号 HTML 必炸**（`ParserError: Missing type name after '['`），一律写 `.py` 文件再执行。
+7. **git 命令要在 `site/novaris-image-match-site` 下执行**，工作区根目录不是 git 仓库。
+8. **sitemap 生成顺序**：先 `git commit`，再跑 `build_sitemap.py`（脚本读 `git log -1 --format=%cs` 取 lastmod），反过来会产生滞后日期。
+
+### 5. 环境备忘
+- 站点目录：`C:\Users\Win10\AccioWork\2026-08-13-15-14-12-372-dea15c1f\site\novaris-image-match-site`
+- 缓存版本：`?v=24`（本轮未改样式，无需递增）
+- Vercel 部署：`vercel whoami` 返回 Logged out，**每次必须带 token**，且需 `sandbox_permissions: require_escalated`
+- 本轮新增脚本（工作区根目录）：`audit_indexing.py`、`audit_indexing2.py`、`audit_indexing3.py`、`fix_indexing.py`、`verify_indexing_live.py`、`bing_audit.py`、`bing_index_probe.py`、`bing_serp_parse.py`、`bing_serp_decode.py`、`www_check.py`、`www_check2.py`
+
+---
+
+## 明天从这里开始（2026-12-16）
+
+### 先做这三件（按投入产出比排序）
+
+**① 等用户给 14 款按摩椅的外箱尺寸与毛重** —— 当前最高优先级，一项数据解锁三处
+- 需要字段：每款的**外箱长×宽×高（cm）** + **毛重（kg）**
+- 解锁 1：产品详情页补包装数据
+- 解锁 2：`massage-chair-comparison.html` 14 款对比表补「装箱体积」
+- 解锁 3：`blog-container-loading-freight.html` 把现在的**明写假设柜量**换成真实数字（这篇目前所有柜量都是假设）
+
+**② 站外信号从 0 做到 1** —— 这是 AI 推荐流量和 Google 排名的共同瓶颈
+- 机制：AI 推荐和 Google 排名是同一个机制，**都吃「别人说过你」，不吃「你自己说自己好」**
+- 待做：领英公司页 + ≥4 条帖子；≥10 个 B2B 目录 citation（`europages.com`、`kompass.com` 优先，波兰本地低质目录如 `katalog-plus.pl` 不值得投）；1 个 YouTube 视频
+- 当前状态：**全部为 0**
+
+**③ 波兰语 B2B 落地页 `/fotele-masujace-producent.html`**
+- 方案已定：Title / H1 / 5 个内容模块 / 内链 / 转化入口都已给出
+- **卡在一个确认**：波兰语由我直出，还是用户找人翻（我的建议：我出，但找懂波兰语的人过一遍口吻，尤其 `producent` 与 `hurt` 的用法）
+- 已知 ✓本轮 SERP 真实出现的表达：`fotele masujące dla firm`、`fotel do masażu hurtownia`、`fotel masujący zero gravity`、`fotel masujący dla gabinetu`
+
+### 再看 Bing 数据（今天导入后需等 48 小时）
+- 打开 `https://www.bing.com/webmasters/home`
+- 看 **Search Performance**：已收录页数有没有从 16 涨上去
+- 看 **Site Explorer**：Bing 实际收录的 URL 清单
+- 两页截图发我，我核对哪些页面还没进、哪些需要手动推
+- 手动请求收录只能用户本人操作，每天约 10 条配额（GSC 与 Bing 各自）
+
+### 可选收尾项
+- **P2**：`massage-chair-comparison.html` 表格下加一段 120 词欧盟/波兰小节（230V、CE、E 型插头、Gdańsk/Gdynia 港口）
+- **P3**：`chairs.html` 页头加一句面向欧盟买家的说明并链到 P1
+- **小瑕疵**：`about.html` 里「Meet Our Team →」按钮指向自己，下次顺手修掉
+
+---
+
+## 长期待办（不分日期）
+
+### 内容与产品
+- 剩余 **29 款按摩椅铺页**（卡在两点：3D/4D 标注口径未定；「From 价」取哪一档未定）
+- Catalogue PDF 留资（未开始）
+- 商品视频：店铺 91 个商品 videos 全空，需实拍
+
+### 证书
+- 补 5 张 LVD + 靠垫 RoHS
+- 按摩枕 2021 旧标准待重测
+- 399×561 的证书扫描件需高清重扫
+
+### 邮件基础设施
+- Resend 发件身份：当前仍是 `onboarding@resend.dev`，用户说「先用先」
+- 待办：`lemesy.com` 域名验证的 3 条 DNS 记录加到 DNSPod，**MX 那条绝对不能加**
+- 验证完成后再把 `INQUIRY_FROM` 换成 `website@lemesy.com`，才能抄送同事
+- 纪律：冷邮件每天 5–10 封手动、首封纯文本、不买列表群发
+- SPF `v=spf1 include:spf.mail.qq.com ~all`、DMARC `p=none` 已配置
+
+### 其他
+- GitHub 远端落后（GCM 弹窗卡住），需用户手动登录一次
+- Semrush（3UE 共享席位）已判定**不可用**：账号套餐对结果数据整体封锁，三次模块探测 + 一次对照实验（`logic game` 美国库同样 0 行）证实。**不再在 Semrush 上花时间，也不建议购买。**
+
+---
+
+## 站点基线（2026-12-15）
+- 页面：48 个可收录页（sitemap 48 条，含 `about.html`，不含 `exhibitions.html` 与 `404.html`）
+- 导航 7 项：`Home · Products▾ · Factory · OEM & ODM · Quality · About Us · Blog`
+- 产品详情页 19 个（6 个首轮 + 13 款按摩椅）
+- 长文 12 篇（`blog.html` 为真列表页）
+- 询盘通道：`api/inquiry.js`（Vercel Function）+ Resend，失败降级为预填 mailto
+- WhatsApp：`wa.me/8615359132594`，右下角悬浮按钮 + 页脚入口 + HOW WE WORK 两卡
