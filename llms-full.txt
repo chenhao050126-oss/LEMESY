@@ -16,7 +16,7 @@ Key facts:
 - Certifications: CE (EMC 2014/30/EU, LVD 2014/35/EU) and RoHS 2011/65/EU per product line
 - Quality management system: GB/T 19001-2016 / ISO 9001:2015, certificate GXLH41025Q11354R0M issued by GXLH Inspection Certification Co., Ltd., scope "the production of massage chairs and portable massagers", valid until 2028-09-08
 - Contact: cynthiasu@lemesy.com · +86 153 5913 2594 (WhatsApp)
-- Minimum order: from 1 unit for chairs, from 5 units for small accessories
+- Minimum order: from 1 unit for chairs, from 5 units for the other massage products
 
 ## Full content
 
@@ -1442,12 +1442,12 @@ Those two cartons could belong to two chairs that look almost identical on a spe
 - Cartons do not tessellate. Any carton that is not a neat divisor of the container’s internal dimensions leaves gaps along the walls and above the last row.
 - The door head is lower than the roof. The last row sometimes cannot be pushed through the opening, so the top 10-20 cm of the box is often unusable.
 - Stacking limits. A chair carton may be rated for three high and no more, even if the height allows four. Crushed cartons are a claim, and the loader knows it.
-- Pallets and mixed items. If the load is palletised, you lose the gaps between pallets and the pallet height. Accessories loaded alongside chairs rarely fill the leftover space perfectly.
+- Pallets and mixed items. If the load is palletised, you lose the gaps between pallets and the pallet height. Other massage products loaded alongside chairs rarely fill the leftover space perfectly.
 So treat a clean division as a ceiling. Ask the factory what it has actually loaded before - a plant that ships regularly knows its own real count per model, which is a better number than any calculation.
 ## 5. The weight check: which limit binds first
 Volume is only half the test. The other half is payload, and which one binds depends on the product:
 - Full-size chairs are volume-limited. A robust massage chair weighs roughly 70-100 kg. At 100 kg gross, a 26 t payload allows 260 units - but a 1.05 m³ carton only allows 64. Volume binds by a factor of four.
-- Dense accessories can be weight-limited. Small items with heavy components - compression boots with pumps, mats with motors - can hit the payload ceiling while the box is still half empty.
+- Dense small products can be weight-limited. Small items with heavy components - compression boots with pumps, mats with motors - can hit the payload ceiling while the box is still half empty.
 Run both, take the smaller number, and you have your real ceiling. Note that in the EU and the US the road limit between the port and your warehouse can bind before the container does, which is your forwarder’s problem to flag and yours to plan for.
 ## 6. Carton volume → units → freight per unit
 This is the table buyers actually want. The two right-hand columns assume an ocean freight of US$2,000 and US$3,000 per 40HQ - substitute whatever your forwarder quotes, the shape of the answer does not change:
@@ -1487,7 +1487,7 @@ Not every first order should be a container. Three options, and the crossover is
 - LCL is charged per cubic metre, with a minimum. At an illustrative US$120 per m³ and a 1.05 m³ carton, five chairs cost US$630 to move and twenty cost US$2,520 - the same per-chair rate, because nothing is shared. A full 40HQ at US$2,000 moving 64 chairs is about US$31 per chair. On those figures LCL wins in absolute cost up to roughly 16 chairs, and loses above it.
 - A 20GP holds about 29 m³ - 27 or 28 of the same chairs. Useful when your volume is between a third and a half of a 40HQ. Do not assume the 20GP rate is half the 40HQ rate; ask for both and compare per unit, because it usually is not.
 - A 40HQ, part-filled, is the worst of the three in cost per unit and the best in speed and handling. If the alternative is waiting eight weeks to gather more stock, part-filling is a legitimate choice - just make it knowingly.
-Mixed loads change the arithmetic again: chairs, cushions and pillows in one container is normal for a first order, and the accessories usually fill the space above and beside the chairs. The catch is that the mix has to be planned before the container is booked. Orders re-cut at the loading bay are how buyers end up shipping half a container of air.
+Mixed loads change the arithmetic again: chairs, cushions and pillows in one container is normal for a first order, and the smaller products usually fill the space above and beside the chairs. The catch is that the mix has to be planned before the container is booked. Orders re-cut at the loading bay are how buyers end up shipping half a container of air.
 ## 11. What to ask for, and from whom
 Ask the factory | Ask the forwarder
 Carton dimensions in cm, and units per carton | Internal volume and payload for the container type offered
@@ -1717,7 +1717,7 @@ The more useful consequence is the tier cliff. Because the discount applies to t
 Order | Calculation | Order total
 49 units of the 8D chair | 49 × US$260 | US$12,740
 50 units of the 8D chair | 50 × US$250 | US$12,500
-Ordering 50 units costs US$240 less than ordering 49. The 50th chair is effectively free, and you are paid US$240 to take it. The same arithmetic holds on accessories - on the seat cushion ladder of US$38 up to 498 units and US$36 from 499:
+Ordering 50 units costs US$240 less than ordering 49. The 50th chair is effectively free, and you are paid US$240 to take it. The same arithmetic holds on the seat cushion line - on the seat cushion ladder of US$38 up to 498 units and US$36 from 499:
 Order | Calculation | Order total
 498 cushions | 498 × US$38 | US$18,924
 499 cushions | 499 × US$36 | US$17,964
@@ -2268,7 +2268,7 @@ Certification | CE and RoHS test documentation for the product line
 Quality system | ISO 9001:2015 - certificate GXLH41025Q11354R0M
 Manufacturing | Own production site in Fu’an, Fujian, China - not a trading company
 Customisation | OEM and ODM - logo, colour, material, packaging, private mould
-Minimum order | 1 unit on most chairs, 2 units on four models; 5 units on accessories
+Minimum order | 1 unit on most chairs, 2 units on four models; 5 units on other massage products
 Sample | A single sample can be ordered before a bulk order on every model
 ## What this page deliberately leaves out
 Three things are missing, and each is missing for a reason:
@@ -2414,7 +2414,7 @@ The piece on why cheap massage chairs feel bad is about what the sample is reall
 ## 7. Inspection, packaging and labels
 Agree the inspection standard before production starts, not before shipment. Say which defects are critical, which are major and which are minor, and how many units will be pulled. An inspection with no agreed standard produces a report nobody can act on.
 Packaging decides more of your landed cost and your return rate than most buyers expect. Ask for the carton specification, the drop-test expectation, and whether the retail carton is designed to ship as-is or needs an outer master carton. Then check the labels: barcode symbology and placement your retailer accepts, the language of the manual, the country of origin marking, and the importer details your customs regime requires. These are cheap to fix before production and expensive to fix after.
-For accessories the same discipline applies at smaller scale - a cushion that reaches a retailer with the wrong manual language is a return, whatever the product quality. Our cushion , pillow , compression , foot massager and mat pages each set out the destination-market details worth confirming.
+For the other massage products the same discipline applies at smaller scale - a cushion that reaches a retailer with the wrong manual language is a return, whatever the product quality. Our cushion , pillow , compression , foot massager and mat pages each set out the destination-market details worth confirming.
 ## 8. Landed cost, container maths and trade terms
 Three trade terms cover almost every massage chair order: EXW, where you take over at our door; FOB, where we handle export clearance and loading at the port; and CIF, where freight and insurance to your port are included. Each shifts risk, and the cheapest quote is not always the cheapest term.
 Container maths is where quotations get compared wrongly. Do not compare price per unit alone - compare price per cubic metre of carton. Ask for the carton dimensions and the units per carton, calculate the total CBM for your order, and you will find that a chair that is US$10 cheaper can cost more per container once its carton is bigger. On mixed orders, this is the calculation that decides whether the order ships as planned or gets re-cut at the loading bay.
@@ -2451,7 +2451,7 @@ Send it to two or three factories and compare the answers line by line. A suppli
 If you know the price band and the specification, the shortest path is our massage chair range - 14 models from US$138 to US$488, with MOQ from 1 unit - or the full product list including cushions, pillows, compression boots, foot massagers and mats. If you would rather start from your market, send the destination and the target retail price on the enquiry form and we will shortlist the models that fit.
 ## Questions buyers ask
 How many massage chairs fit in a 40ft container? It depends on the carton, so no single number is honest. Ask for the carton dimensions and the units per carton, multiply to get the total cubic metres, and compare that with the container capacity your forwarder confirms. Two chairs at similar prices can differ by 20-30% in carton volume, which changes the real cost per unit.
-What is the minimum order for a private-label massage chair? For OEM on an existing model, 1-2 units depending on the model, so a single chair can be ordered and shipped as a sample. ODM orders depend on the tooling involved and are quoted per project. Accessories such as cushions, pillows, compression boots and mats start from 5 units.
+What is the minimum order for a private-label massage chair? For OEM on an existing model, 1-2 units depending on the model, so a single chair can be ordered and shipped as a sample. ODM orders depend on the tooling involved and are quoted per project. Other massage products such as cushions, pillows, compression boots and mats start from 5 units.
 How long does a massage chair order take? Standard orders ship 15-20 days after the deposit, and customised orders take 25-35 days. Add transit and the inspection and booking window to get door-to-door timing. Lead time is confirmed per model and per order at quotation, because a private-mould chair and a stock model do not share a schedule.
 What certifications does a massage chair need for the EU? CE covering the EMC Directive 2014/30/EU and, where applicable, the LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU documentation. These are issued per model and configuration, so a certificate for one chair does not cover the model next to it. Ask for documents naming the exact model you are ordering.
 How can I tell a factory from a trading company? Ask which processes are subcontracted, request a continuous video of the twelve production stages from materials at the line head to container loading, and check that the business licence address matches the site. A trading company can supply a good sample; what it cannot do is control what happens on the fourth order.
