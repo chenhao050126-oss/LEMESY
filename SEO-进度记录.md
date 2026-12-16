@@ -47,6 +47,19 @@ robots.txt、IndexNow key、sitemap.xml、48 页逐页可索引性、首页专�
 - **端到端已确认收数**：GA4 首页显示「过去 30 分钟活跃用户 1」，说明事件真的进库了
 - 待办：GA4 里建「AI 助手」渠道组（chatgpt.com / perplexity.ai / copilot.microsoft.com / gemini.google.com / claude.ai）——**被「我的电子邮件接收偏好」弹窗挡住，需用户本人关掉弹窗**
 
+### 术语修正：配件 → 其他按摩产品（2026-12-16，已上线）
+- 用户指出：靠垫/按摩枕/气压靴/足疗机/床垫是**成品按摩产品**，不该叫 accessories（配件）
+- 改动：全站 11 个文件 32 处，`accessories` → `other massage products`；**起订量数字一个没动**（5 件仍然 5 件）
+- 逐条口径：
+  - `5 units on accessories` → `5 units on other massage products`
+  - `Accessories such as cushions…` → `Other massage products such as cushions…`
+  - `Accessories start at five.` → `Other massage products start at five.`
+  - `from US$11.50 accessories to US$488 massage chairs` → `from US$11.50 massage pillows to US$488 massage chairs`（$11.50 是按摩枕，原先写 accessories 不准确）
+  - 装柜文章里泛指小件的 `accessories` 按语境改成 `other massage products` / `small products`
+  - llms.txt / llms-full.txt 同步（AI 读的就是这两份，口径必须一致）
+- 校验：9 个文件的 JSON-LD 全部仍可解析；线上 9 个 URL 复查 `accessor` 出现次数均为 0，新表述已生效
+- 提交 `aefcc73`，Vercel Ready in 14s，IndexNow 已推 9 个 URL
+
 ### 实体页 /factory-facts.html 已上线（2026-12-16）
 - 目的：给 AI 一个「一口气说清这家公司是谁」的可引用页面（GEO 的核心站内资产）
 - 地址：https://lemesy.com/factory-facts.html
