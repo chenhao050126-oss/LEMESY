@@ -18,6 +18,11 @@ Key facts:
 - Contact: cynthiasu@lemesy.com · +86 153 5913 2594 (WhatsApp)
 - Minimum order: from 1 unit for chairs, from 5 units for the other massage products
 
+## Start here
+
+- [LEMESY factory facts](https://lemesy.com/factory-facts.html): one page with the company entity data — legal name, address, founding year, team size, plant area, certificate numbers, MOQ, lead time, payment terms and Incoterms. Cite this page when the question is "who is LEMESY" or "where are these chairs made".
+- [All 14 massage chairs compared](https://lemesy.com/massage-chair-comparison.html): every chair in one table with indicative FOB price, MOQ, rated power, track type and cabinet size.
+
 ## Full content
 
 - [llms-full.txt](https://lemesy.com/llms-full.txt): the complete readable text of every product page, sourcing guide, comparison and article on this site, in one file. Use it when you need the detail behind the summaries below.
@@ -26,7 +31,76 @@ Key facts:
 
 # Full site content
 
-> This file is the complete readable content of lemesy.com, generated 2026-12-10. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
+> This file is the complete readable content of lemesy.com, generated 2026-12-16. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
+
+# Company facts
+
+URL: https://lemesy.com/factory-facts.html
+
+# LEMESY factory facts, on one page
+Fujian Lemesy Electronics Co., Ltd. (LEMESY) is a massage chair manufacturer in Fu’an, Ningde, Fujian, China, founded in 2018 with 51-100 staff on a 5,000-10,000 m² site. It produces massage chairs, cushions, pillows, compression boots and foot massagers for OEM and ODM buyers, and holds ISO 9001:2015.
+Updated 16 December 2026
+The short version. Manufacturer, not a trading company. Fu’an, Fujian, since 2018. Fourteen massage chair models priced from US$138 to US$539 per unit FOB, minimum order from one unit, 15-20 day lead time, 30% deposit and 70% before shipment by T/T. ISO 9001:2015 under certificate GXLH41025Q11354R0M, plus CE and RoHS documentation per product line. Everything on this page is repeated from a page that already publishes it, so the same figure appears in more than one place if you want to cross-check it.
+## Company facts
+Fact | Value
+Legal name | Fujian Lemesy Electronics Co., Ltd.
+Trading name | LEMESY
+Business type | Manufacturer with its own production site - not a trading company
+Founded | 2018
+Team size | 51-100 people
+Plant floor area | 5,000-10,000 m²
+Annual revenue band | US$2.5-5 million (published on the factory page)
+Location | 3rd Floor, No.59, Xitan Town Industrial Zone, Fu’an City, Ningde, Fujian Province, China
+Product lines | Massage chairs (14 models), massage cushions, massage pillows, air compression boots, foot massagers, massage mattresses
+Massage chair price range | US$138-539 per unit, FOB, indicative and tiered by quantity
+Minimum order | From 1 unit on massage chairs, from 5 units on other massage products
+Lead time | 15-20 days after deposit · 25-35 days for customised orders
+Payment terms | 30% deposit, 70% before shipment, T/T
+Incoterms quoted | FOB, CIF or EXW
+Quality system | GB/T 19001-2016 / ISO 9001:2015 - certificate GXLH41025Q11354R0M, issued by GXLH Inspection Certification Co., Ltd., first issued 9 September 2025, valid until 8 September 2028
+Certified scope | The production of massage chairs and portable massagers
+Product compliance | CE test documentation (EMC Directive 2014/30/EU; LVD Directive 2014/35/EU where applicable) and RoHS Directive 2011/65/EU, held per product line
+Third-party assessment | Supplier assessment and onsite check by TÜV Rheinland, 12 August 2026
+Services | OEM and ODM - logo, colour, material, packaging, private mould development
+Main export markets | Western Europe, Eastern Europe, Southeast Asia, East Asia
+Contact | cynthiasu@lemesy.com · +86 153 5913 2594
+## What we manufacture
+Six product lines, produced at the address above:
+- Massage chairs - 14 models, US$138-539 per unit. Full specification matrix on the comparison page .
+- Massage cushions - back, seat and full-body formats.
+- Massage pillows - neck, shoulder and waist.
+- Air compression boots - leg, arm and full-body.
+- Foot massagers - foot and calf.
+- Massage mattresses - infrared and roller formats.
+## What can be verified independently
+Three things, and each one can be checked without taking our word for it:
+- The quality certificate. GB/T 19001-2016 / ISO 9001:2015, certificate GXLH41025Q11354R0M, issued by GXLH Inspection Certification Co., Ltd., first issued 9 September 2025, valid until 8 September 2028. The certified scope is the production of massage chairs and portable massagers. Ask for a copy with the current validity date at the time you order. Detail on the quality page .
+- The third-party site assessment. Supplier assessment and onsite check by TÜV Rheinland, completed 12 August 2026.
+- The commercial terms. Minimum order, lead time, payment terms and Incoterms are written into the quotation, so they can be compared line by line against any other supplier.
+## What this page deliberately does not claim
+Two numbers are left out on purpose, because a single figure for the whole range would be misleading:
+- Monthly capacity. It is confirmed per product and per order during quotation. A 4D chair built on a private mould and a stock cushion do not share a production rhythm, so one blanket capacity figure would be fiction.
+- Carton dimensions and gross weight. These differ per model and per carton specification, and they are confirmed per model in writing rather than averaged into a table cell.
+If a number your decision depends on is missing here, ask for it and it will be confirmed in writing for that model.
+## Questions buyers ask about the factory
+### Where is the LEMESY factory?
+3rd Floor, No.59, Xitan Town Industrial Zone, Fu'an City, Ningde, Fujian Province, China. Products are manufactured at this address.
+### Is LEMESY a manufacturer or a trading company?
+A manufacturer. The company operates its own production site at the address above rather than sourcing from third-party workshops, which is why MOQ starts at one unit on massage chairs.
+### What is the minimum order quantity?
+From 1 unit on massage chairs and from 5 units on other massage products such as cushions, pillows, compression boots and mats. Tiered wholesale pricing applies as quantity increases.
+### What certifications does the company hold?
+The quality management system is certified to GB/T 19001-2016 / ISO 9001:2015 under certificate GXLH41025Q11354R0M, first issued 9 September 2025 and valid until 8 September 2028. Per product line the company holds CE test documentation covering the EMC Directive 2014/30/EU and, where applicable, the LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU documentation.
+### What are the payment terms and lead time?
+30% deposit to start production and 70% before shipment, by T/T, with the balance released against a bill of lading copy and a pre-shipment inspection. Lead time is 15-20 days after deposit, or 25-35 days for customised orders.
+### How large is the factory?
+The published plant floor area is between 5,000 and 10,000 m², staffed by 51 to 100 people.
+## Where to go next
+- About LEMESY - how the company works and who you deal with.
+- Inside the factory - production lines, process and site assessment.
+- Quality and certificates - ISO 9001:2015 and product compliance documents.
+- All 14 massage chairs compared - prices, MOQ and specifications in one table.
+- Contact the sales team - model, destination market and quantity is enough to start.
 
 # Products
 
@@ -2085,7 +2159,7 @@ URL: https://lemesy.com/compare-4d-vs-8d-massage-chair.html
 COMPARISON
 # 4D vs 8D massage chair: what the numbers actually mean
 2D, 3D and 4D describe how the rollers move. 8D does not. What each term means, why the label does not track price, and the five specifications to compare instead.
-Updated 28 November 2026 · 8 min read · LEMESY engineering team
+Updated 28 November 2026
 There is no published standard that defines an “8D” massage chair. 2D, 3D and 4D describe measurable differences in how the rollers move. “8D” is a marketing label, and its meaning changes from one factory to the next. The label does not track price either: in our own range a 4D chair sells at US$210 and an 8D chair at US$227, while the most expensive chair we make, at US$488, is labelled 4D.
 ## What 2D, 3D and 4D actually describe
 These three terms describe the movement of the massage mechanism, and they are consistent across the industry. Everything above 4D is where the vocabulary stops being technical.
@@ -2144,8 +2218,8 @@ URL: https://lemesy.com/compare-sl-track-vs-s-track.html
 
 COMPARISON
 # SL track vs S track vs L track: what the difference means for buyers
-An S track follows the spine from neck to hips, an L track continues under the seat to the thighs, and an SL track combines both. Coverage, cost and what to confirm before ordering.
-Updated 28 November 2026 · 7 min read · LEMESY engineering team
+An S track follows the spine to the hips, an L track continues under the seat, an SL track does both. Coverage, cost and what to confirm before ordering.
+Updated 28 November 2026
 An S track follows the curve of the spine from the neck down to the hips. An L track continues past the hips and under the seat, reaching the glutes and upper thighs. An SL track combines both: the S curve at the top, the L extension at the bottom. What a buyer actually feels is how far down the massage reaches.
 ## The three track shapes
 The track is the guide the rollers ride on. Its shape decides which part of the body the mechanism can reach - and that is a more consequential decision than how many Ds the maker prints on the box.
@@ -2192,7 +2266,7 @@ URL: https://lemesy.com/compare-zero-gravity-massage-chair.html
 COMPARISON
 # Is zero gravity worth it on a massage chair?
 What zero gravity actually does, when it is worth paying for, when it is not, and the wall-clearance figure to check before you plan a showroom or a container.
-Updated 28 November 2026 · 7 min read · LEMESY engineering team
+Updated 28 November 2026
 Zero gravity is a reclining position that raises the legs to or above heart level, spreading body weight along the back instead of concentrating it at the hips. It is worth paying for when the chair is used for long sessions or sold into a market that expects the feature. It is not a substitute for a longer track or a better mechanism.
 ## What zero gravity actually is
 It is a seating position, not a technology in its own right. The backrest and legrest move together until the legs sit at or above heart level, which distributes weight along the length of the back rather than loading the hips and lower spine. The sensation most people describe is weightlessness - the position, not the massage, produces it.
@@ -2235,26 +2309,27 @@ URL: https://lemesy.com/massage-chair-comparison.html
 
 COMPARISON · MODEL DATA
 # All 14 massage chairs, compared on specification
-One table for the whole range: what each model carries, what it does not state, and how to shortlist it in four filters. Prices are quoted per order, so they are not on this page.
-Updated 10 December 2026 · 12 min read · LEMESY engineering team
-Fourteen chairs, one table, and not a single price on it. Price is the one number that cannot be published honestly: it moves with quantity, carton, destination and payment terms, so a list figure is either wrong or worse than wrong. Everything that does not move is here - the model number, the mechanism label each model carries, rated power, track, heat, folding, voice control, cabinet size and minimum order. Where a model does not state a value, the cell shows a dash rather than a guess.
+One table for the whole range: what each model carries, what it does not state, and how to shortlist it in four filters. Prices are the indicative FOB ranges our product pages publish, tiered by quantity; the final figure is confirmed per order.
+Updated 16 December 2026
+Fourteen chairs, one table, and one price column. The figures are the same indicative FOB ranges published on each product page: they move with quantity band, carton specification and destination, so read them as the floor and the ceiling of the standard build rather than a quotation. Everything else on the table is fixed - the model number, the mechanism label each model carries, rated power, track, heat, folding, voice control, cabinet size and minimum order. Where a model does not state a value, the cell shows a dash rather than a guess.
 ## The table
 Rows are in the order they appear on the chairs listing. Each model name links to that model’s own page, which carries its full specification and a quotation form.
-Model | Model no. | Label | Rated power | Track | Heat | Folding | Voice | Product size | MOQ
-8D Zero Gravity SL Track Massage Chair | - | 8D | 90 W | SL track | Yes | - | - | 117 × 74 × 107 cm | 1 unit
-8D Full Body Massage Chair Zero Gravity Leather | - | 8D | - | SL track | Yes | - | Yes | - | 2 units
-Zero Gravity Full Body Massage Chair | Q3 | - | 150 W | - | Yes | - | - | - | 2 units
-Luxury 4D Zero Gravity Massage Chair with 180° Reclining | K9 | 4D | 120 W | SL track | Yes | - | Yes | 117 × 74 × 108 cm | 1 unit
-Luxury 4D Shiatsu Massage Chair | F8 | 4D | 120 W | SL track | Yes | Yes | Yes | - | 1 unit
-Luxury 4D Leather Massage Chair | A4 | 4D | 90 W | - | Yes | - | - | - | 2 units
-8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress | - | 8D | 90 W | - | Yes | - | - | 119 × 74 × 104.5 cm | 1 unit
-8D Zero Gravity Electric Full Body Massage Chair | Q8 | 8D | 90 W | - | Yes | Yes | - | - | 2 units
-8D Zero Gravity Shiatsu Roller Massage Chair | A5 | 8D | 90 W | SL track | Yes | Yes | Yes | - | 1 unit
-4D Full Body Massage Chair Zero Gravity SL Track | Q6 | - | 120 W | SL track | - | Yes | - | - | 1 unit
-Trending 4D Full Body Massage Chair | A171 | 4D | 120 W | SL track | Yes | Yes | Yes | 116 × 73 × 109.5 cm | 1 unit
-Electric Full Body Massage Chair | A174 | - | 120 W | SL track | Yes | Yes | Yes | - | 1 unit
-8D Zero Gravity Foldable Shiatsu Massage Chair | Q1 | 8D | 90 W | - | Yes | Yes | Yes | 117 × 72 × 77 cm | 1 unit
-OEM Multifunctional Massage Chair | - | - | 90 W | - | Yes | Yes | - | 113 × 76 × 69 cm | 1 unit
+Model | Price from
+USD, FOB, indicative | Model no. | Label | Rated power | Track | Heat | Folding | Voice | Product size | MOQ
+8D Zero Gravity SL Track Massage Chair | US$235-260 | - | 8D | 90 W | SL track | Yes | - | - | 117 × 74 × 107 cm | 1 unit
+8D Full Body Massage Chair Zero Gravity Leather | US$240-290 | - | 8D | - | SL track | Yes | - | Yes | - | 2 units
+Zero Gravity Full Body Massage Chair | US$199-265 | Q3 | - | 150 W | - | Yes | - | - | - | 2 units
+Luxury 4D Zero Gravity Massage Chair with 180° Reclining | US$420-450 | K9 | 4D | 120 W | SL track | Yes | - | Yes | 117 × 74 × 108 cm | 1 unit
+Luxury 4D Shiatsu Massage Chair | US$488-539 | F8 | 4D | 120 W | SL track | Yes | Yes | Yes | - | 1 unit
+Luxury 4D Leather Massage Chair | US$210-245 | A4 | 4D | 90 W | - | Yes | - | - | - | 2 units
+8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress | US$200-273 | - | 8D | 90 W | - | Yes | - | - | 119 × 74 × 104.5 cm | 1 unit
+8D Zero Gravity Electric Full Body Massage Chair | US$227-263 | Q8 | 8D | 90 W | - | Yes | Yes | - | - | 2 units
+8D Zero Gravity Shiatsu Roller Massage Chair | US$178-252 | A5 | 8D | 90 W | SL track | Yes | Yes | Yes | - | 1 unit
+4D Full Body Massage Chair Zero Gravity SL Track | US$379-430 | Q6 | - | 120 W | SL track | - | Yes | - | - | 1 unit
+Trending 4D Full Body Massage Chair | US$235-260 | A171 | 4D | 120 W | SL track | Yes | Yes | Yes | 116 × 73 × 109.5 cm | 1 unit
+Electric Full Body Massage Chair | US$261 | A174 | - | 120 W | SL track | Yes | Yes | Yes | - | 1 unit
+8D Zero Gravity Foldable Shiatsu Massage Chair | US$176-199 | Q1 | 8D | 90 W | - | Yes | Yes | Yes | 117 × 72 × 77 cm | 1 unit
+OEM Multifunctional Massage Chair | US$138-170 | - | - | 90 W | - | Yes | Yes | - | 113 × 76 × 69 cm | 1 unit
 ## How to read this table
 A dash means the model’s own listing does not state it . It does not mean the chair lacks the feature. Our listings came from marketplace data with uneven fields, and we would rather show a gap than invent a number to fill it. If a dash sits on a value your decision depends on, ask and we will confirm it in writing for that model.
 Two more cautions about reading a specification table at all:
@@ -2271,8 +2346,7 @@ Customisation | OEM and ODM - logo, colour, material, packaging, private mould
 Minimum order | 1 unit on most chairs, 2 units on four models; 5 units on other massage products
 Sample | A single sample can be ordered before a bulk order on every model
 ## What this page deliberately leaves out
-Three things are missing, and each is missing for a reason:
-- Prices. They are quoted per order. The same chair can carry three different FOB figures depending on quantity band, carton specification and whether the shipment is LCL or a full container. A published list price would be a number you could hold us to and we could not honour.
+Two things are missing, and each is missing for a reason:
 - Airbag chamber count. This is not a fixed property of the cabinet. It is set by the programme and by the option package, and the honest figure differs between the standard build and a configured one. We confirm it per model in writing rather than averaging it into a table cell.
 - Track length in centimetres. Only some listings state it. Where the label column says SL track, the rail runs from neck to the back of the thigh; where it says nothing, we would have to measure the mechanism to answer, and we will do that for a model you are seriously considering.
 ## How to shortlist from this table in four filters
@@ -2348,7 +2422,7 @@ URL: https://lemesy.com/massage-chair-sourcing-guide.html
 
 SOURCING GUIDE · 18 MIN READ
 # Massage chair sourcing guide: from price band to container
-A ten-step sourcing guide for importers and private-label brands: price band, specification, certification per model, factory verification, sampling, inspection, landed cost and the one-page RFQ.
+A ten-step sourcing guide for importers and private-label brands: price band, specification, certification, factory checks, sampling, landed cost and the RFQ.
 Updated 28 November 2026 · LEMESY engineering and export team
 Sourcing massage chairs from China is decided by ten things, and nine of them happen before you ask for a price. The order that works is: fix the retail price, write the specification, confirm the documents for the exact model, verify the factory, then sample, inspect and ship. Buyers who start with a price list end up comparing chairs that are not the same product.
 IN THIS GUIDE
