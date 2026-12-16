@@ -55,6 +55,22 @@
 **品牌账号紧急度结论**：公开页显示名就是 LEMESY，看不到个人姓名，个人频道可正常用。
 品牌账号的真正价值是「日后多人管理」，等要加管理员时再迁即可。
 
+### 顺手修掉一个泄露：内部文档原来在线上公开
+
+保存记录时发现 `https://lemesy.com/SEO-进度记录.md` 返回 **HTTP 200 / 19,344 bytes** ——
+整个内部进度、待办、账号线索任何人都能读，还可能被搜索引擎抓到。同目录 `_cd.py` 等临时脚本
+也是 HTTP 200。站点目录根下没有 `.vercelignore`，Vercel 把 md 和 py 一起发布了。
+
+处理：
+- 新增 `.vercelignore`，排除 `*.md`、`*.py`、`__pycache__/`、`.venv/`、`*.log`、系统垃圾文件
+- 重新部署后核验：`SEO-进度记录.md` → **404**、`_cd.py` → **404**
+- 正常文件未受影响：`index.html` / `factory-facts.html` / `sitemap.xml` / `llms.txt` /
+  `llms-full.txt` / `robots.txt` / `chairs.html` / `contact.html` 全部 **200**
+- 提交 `2053bae`
+
+**以后新增内部文档一律放工作区根目录，不要放进 `site/novaris-image-match-site/`**，
+即使有 `.vercelignore` 兜底，放错位置的风险不值得冒。
+
 ### 明天从这里开始（2026-12-17）
 
 **我做（不依赖用户）**
