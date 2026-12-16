@@ -38,6 +38,15 @@ robots.txt、IndexNow key、sitemap.xml、48 页逐页可索引性、首页专�
 2. Bing 后台数据若已回填，顺手记下 Site Explorer 的已收录页数，与 16 条做对照
 3. 其余优先级不变：14 款椅子外箱尺寸+毛重（用户提供）→ 站外信号（YouTube 优先）
 
+### GA4 已上线（2026-12-16）
+- 衡量 ID：**G-E9EJXCM8PT**｜账号 LEMESY（420868564）｜媒体资源 lemesy.com（570148674）｜数据流 16559595254｜时区 GMT+8｜币种 USD
+- 代码位置：每个页面 `</head>` 前，gtag.js + config，异步加载
+- 覆盖：**50 个 HTML 页面**（`googlecd607b729d161695.html` 是 GSC 验证文件，必须保持原样不改）
+- 工具：`inject_ga4.py`（幂等，已注入会跳过）、`verify_ga4.py`（本地校验）、`verify_ga4_live.py`（线上校验）
+- 部署：提交 `7562673`，Vercel 生产部署，线上 4 页实测 gtag 存在且位于 head，`gtag.js` 200
+- **端到端已确认收数**：GA4 首页显示「过去 30 分钟活跃用户 1」，说明事件真的进库了
+- 待办：GA4 里建「AI 助手」渠道组（chatgpt.com / perplexity.ai / copilot.microsoft.com / gemini.google.com / claude.ai）——**被「我的电子邮件接收偏好」弹窗挡住，需用户本人关掉弹窗**
+
 ### 方向调整（2026-12-16 用户决定）
 - **不做波兰市场**：波兰语 B2B 落地页 `/fotele-masujace-producent.html` 取消，从待办中移除。
 - **新目标：AI 推荐流量（GEO）** —— 争取在 ChatGPT / Perplexity / Google AI 概览 / Copilot 回答「按摩椅工厂推荐」类问题时被引用。
