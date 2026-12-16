@@ -47,6 +47,27 @@ robots.txt、IndexNow key、sitemap.xml、48 页逐页可索引性、首页专�
 - **端到端已确认收数**：GA4 首页显示「过去 30 分钟活跃用户 1」，说明事件真的进库了
 - 待办：GA4 里建「AI 助手」渠道组（chatgpt.com / perplexity.ai / copilot.microsoft.com / gemini.google.com / claude.ai）——**被「我的电子邮件接收偏好」弹窗挡住，需用户本人关掉弹窗**
 
+### 实体页 /factory-facts.html 已上线（2026-12-16）
+- 目的：给 AI 一个「一口气说清这家公司是谁」的可引用页面（GEO 的核心站内资产）
+- 地址：https://lemesy.com/factory-facts.html
+- 内容：21 行事实表 + 6 条 FAQ + 三个 JSON-LD（Organization / AboutPage / FAQPage）
+- **数据来源全部是站上已公开的内容**，没有新造任何数字：`about.html`（成立年/人数/证书）、`factory.html`（厂房 5,000–10,000 m²、年产值 US$2.5–5M、TÜV Rheinland 2026-08-12）、`quality.html`（证书编号/发证机构/起止日期/认证范围）、`blog-payment-terms.html`（30% 定金 + 70% 发货前 T/T、FOB/CIF/EXW）、产品页（价格区间 $138–539、MOQ 1 台起）
+- 刻意不写两项并说明原因：月产能、外箱尺寸与毛重（站上一贯口径：按型号/订单书面确认）
+- 内链：`about.html` COMPANY FACTS 下方加一句指向新页
+- llms.txt 新增「Start here」段，把实体页与对比页放在最前面
+- sitemap 48 → **49 页**，IndexNow 已推 factory-facts + about
+- 校验：本地 11 项 + 线上 10 项全 PASS；`about.html` 线上已含新链接；`llms.txt` 线上已含新页
+- 提交 `1b298f8` + `de4c5ac`，Vercel Ready in 12s，已别名到 lemesy.com
+- 脚本：`gen_factory_facts.py`、`check_factory_facts.py`、`verify_facts_live.py`
+- 顺手修正：对比页 meta description 还写着「prices are quoted per order」，与加价后的页面矛盾，已改为「indicative FOB price… Prices are ranges, confirmed per order」（151 字符）
+
+### 结论：4D/8D 不一致，判定不改（2026-12-16）
+- 用户指出国际站 listing 对非主推品写得不准，不能拿它当标准 —— 成立
+- 影响评估：搜索排名 **0 影响**；买家信任 **极小**（4D/8D 本非行业标准参数）；AI 一致性 **小**
+- 优先级：站外被提及 >> 页面可摘录性 > 规格一致性。当前站外信号为 0，纠结规格一致性是排错优先级
+- **决定：不动国际站标题，也不动站内 8D 表述**，此议题关闭
+- 只留一条备忘：若日后买家按 8D 下单产生争议，需要一个内部定义；届时由用户提供，不代猜
+
 ### 对比页改造（2026-12-16，已上线）
 - 页面：`massage-chair-comparison.html`（GSC 里「已抓取·尚未编入索引」的那一页）
 - 改动：14 款矩阵表新增 **Price from（USD, FOB, indicative）** 列 + 每行型号链到对应产品页；列数 10 → 11
