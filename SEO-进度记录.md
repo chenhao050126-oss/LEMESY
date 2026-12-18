@@ -37,6 +37,45 @@ Bing 最后抓 sitemap 是 12/15，那版只有 48 条 —— 12/16 新增的 `/
 已跑 `python submit_indexnow.py` 推全部 **49 条**，返回 **status: 200 OK**。
 （上次同类推送返回 202 Accepted，两者都算受理成功。）
 
+### 站内收尾 4 项（已上线，全部线上核验通过）
+
+**1. 5 个品类页首段补硬数字** —— 原首段只有 14–16 词、0 个数字
+
+| 页 | 新首段词数 | 写入的硬数字 |
+|---|---|---|
+| cushions.html | 58 | 从 US$34、MOQ 5、15–20 天、CE EMC 2014/30/EU |
+| pillows.html | 54 | 从 US$11.50、MOQ 5、15–20 天、CE LVD 2014/35/EU + RoHS |
+| compression.html | 51 | 从 US$45、MOQ 5、15–20 天、CE EMC + RoHS |
+| foot.html | 50 | 从 US$140、MOQ 5、15–20 天、CE EMC + RoHS |
+| mats.html | 52 | 从 US$21.40、**MOQ 2**、15–20 天、CE EMC + RoHS |
+
+**注意**：靠垫（cushions）的产品页原文明确写「RoHS documentation is not currently available for this product line」，
+所以靠垫首段**只写 CE、不写 RoHS**。其余四类 CE + RoHS 都有原文支撑。
+
+**2. 3 个对比页首段补数字**
+- `compare-sl-track-vs-s-track.html`：补「八款标 SL 轨道的椅子 US$178–539；六款未标轨道的 US$138–273」（据 14 行对比表逐行核对）
+- `compare-zero-gravity-massage-chair.html`：补「US$176 起、14 款到 US$488、180 度躺平需离墙 60cm」（沿用该文自身已有数字，未新造）
+- `compare-4d-vs-8d-massage-chair.html`：**已有** US$210 / US$227 / US$488 三个硬数字，未改
+
+**3. title 补后缀**
+`product-modern-4d-track-recliner.html` → `... Massage Chair | LEMESY`
+
+**4. sitemap lastmod 分层**
+原来 49 条全是同一天，等于没信号。`build_sitemap.py` 改为：**忽略只改追踪代码或缓存版本号的提交**，
+取真正改过内容的那个提交日期。实现要点：页面是压缩的，一行里同时装着 JSON-LD 和正文，
+按行判断会误判，所以改成「剥离 GA4 / Clarity / `?v=` 后比对两版正文」。
+
+结果：49 条分成 3 个日期 —— **12-18 共 8 条**（今天改的 8 个文件）、**12-16 共 12 条**（实体页与加内链的 4 页等）、
+**12-15 共 29 条**。线上已核验。
+
+提交：`70c57b2`（页面）、`7758bdf`（sitemap）
+
+### YouTube 三条视频脚本（已写）
+文件在工作区根目录 `LEMESY-YouTube-三条视频脚本.md`，未放进 site 目录（按 12/16 定的规矩）。
+每条含：镜头清单（6 个镜头带时间码）、逐字英文口播 + 中文对照、标题、描述、标签、封面文字。
+三条统一 60 秒、横屏 1080p、同一句开头「This is LEMESY, a massage product factory in Fujian, China.」
+所有数字取自上线页面，未编造。
+
 ### 待观察
 - Warning 1 与 Excluded 2 分别是哪几条 —— 页面没有逐条明细，下次可展开 URL 列表看
 - Sitemaps 的 URLs discovered 何时从 48 变 49（变 49 说明 Bing 已重抓新版 sitemap）
