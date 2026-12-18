@@ -490,3 +490,5 @@ footer{padding-top:46px}
 .footer-cta .button-wa{background:#25d366;color:#fff}
 .footer-cta .button-wa:hover{background:#1da851}
 @media(max-width:760px){.footer-cta{gap:10px}.footer-cta .button{padding:13px 8px;font-size:12px;gap:6px}}
+/* ---- desktop: keep the footer CTA pair compact instead of half-width each (2026-12-18) ---- */
+@media(min-width:761px){.footer-cta{justify-content:flex-end}.footer-cta .button{flex:0 0 auto;min-width:230px;padding:13px 26px;gap:10px}}
