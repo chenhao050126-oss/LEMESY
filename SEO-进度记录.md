@@ -5,6 +5,28 @@
 
 ---
 
+## 明天从这里开始 · Resend 域名验证复验（12-18 收工，12-19 续）
+
+### 当前状态
+- DNSPod 三条记录已加好，并用 Google 公共 DNS 核验生效：
+  - `send.lemesy.com` CNAME → `send.forge.rmta.net.`
+  - `rsend.lemesy.com` CNAME → `rsend.forge.rmta.net.`
+  - `resend._domainkey.lemesy.com` TXT → `p=MIGfMA0G…AQAB`（218 字符）
+  - 记录总数 11 → 14；@ 的 MX（mxbiz1 priority 5 / mxbiz2 priority 10）、SPF、DMARC、腾讯 DKIM、www、Vercel 验证记录均未改动
+- Resend 侧（账号 fjlms6251@gmail.com / FJLMS 03，域名页 https://resend.com/domains/886c45fa-cd23-49a3-b0e1-c40af6f9e96a ）
+  - 12-18 14:55 点过一次 Verify：`send` CNAME → **Verified**；`rsend` CNAME 与 `resend._domainkey` TXT → **Pending**
+  - 域名整体 STATUS = **Pending**，页面原话「查找 DNS 记录：这可能需要几个小时」
+
+### 明天两步
+1. 打开上述域名页 → 点 **Verify DNS records**，直到 STATUS 变成 Verified（两条 Pending 转绿即可）
+2. **Verified 之后**才改发件地址：Vercel 环境变量 `INQUIRY_FROM` 从 `onboarding@resend.dev` 改为 `website@lemesy.com`，改完发一封测试询盘确认能收到
+
+### 红线
+- **绝对不要加 `Enable receiving` 里的 MX**（`@` → `receive.forge.rmta.net`），会抢占腾讯企业邮优先级，导致 cynthiasu@lemesy.com 收不到客户询盘。只发不收，不需要这条。
+- 域名未 Verified 前不要改 `INQUIRY_FROM`，否则 Resend 拒发，询盘会直接丢。
+
+---
+
 ## 2026-12-18（周五）· 站外目录注册：**已放弃**
 
 用户决定不做 B2B 目录。原因：EC21 三个入口全被 Cloudflare 拦死，go4WorldBusiness 走 Google 授权虽建了号，但档案锁在 Editorial Review、公司名无字段可改、国别默认美国、邮箱是个人 Gmail，修起来的成本高于这条外链的价值。YouTube 与领英的性价比明显更高。
