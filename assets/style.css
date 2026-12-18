@@ -469,3 +469,17 @@ footer{padding-top:46px}
 .mcard h3{margin:0 0 6px;font-size:15px;line-height:1.35}
 .mcard p{margin:0;font-size:13px;line-height:1.65;color:#33302d}
 @media(max-width:760px){.mcards{grid-template-columns:1fr}}
+
+/* ---- mobile Categories as a two-column card (2026-12-18) ---- */
+@media(max-width:760px){
+.side-cats{margin-top:22px}
+.side-cats h2{font-size:14px;margin:0 0 12px}
+.side-cats-grid{display:grid;grid-template-columns:1fr 1fr;border:1px solid #e8e3dd;border-radius:14px;overflow:hidden;background:#fff}
+.side-cats-grid a{display:flex;align-items:center;padding:17px 14px;font-size:13px;line-height:1.4;border-radius:0;color:#3a3a3a;border-bottom:1px solid #f0ece8}
+.side-cats-grid a:nth-child(odd){border-right:1px solid #f0ece8}
+.side-cats-grid a:nth-child(even){border-right:0}
+.side-cats-grid a:last-child{border-bottom:0}
+.side-cats-grid a:nth-child(odd):last-child{border-right:0}
+.side-cats-grid a:hover{background:#fff6f0;color:#ff5909}
+.side-cats-grid a[aria-current]{background:#fff1e8;color:#ff5909;font-weight:700}
+}
