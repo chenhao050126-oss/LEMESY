@@ -5,6 +5,45 @@
 
 ---
 
+## 2026-12-18（周五）· Bing 核对结案
+
+### Bing Sitemaps：**结案**
+只读核对 `bing.com/webmasters` → 站点 `https://lemesy.com/`，账号 `fjlms6251@gmail.com`（FJLMS 03）。
+
+| 项 | 页面实际读数 |
+|---|---|
+| 行数 | **1 row** |
+| Sitemap URL | `https://lemesy.com/sitemap.xml` |
+| Status | **Success** |
+| Last submit | 12/15/2026（Submitted） |
+| Last crawl | 12/15/2026 |
+| URLs discovered | **48** |
+| Sitemaps with errors | 0 |
+| Sitemaps with warnings | 0 |
+
+**12/16 那次「0 rows」是误读** —— 当天页面没渲染完就读了。今天稳定显示 1 row / Success。
+所以 12/15 的读数才是对的，我 12/16 标注的「数据矛盾」不存在，此条撤销。
+
+### 收录数（Site Explorer，网站浏览器）
+- **Indexed 19**（12/15 用 `site:lemesy.com` 实测是 16 → 两天涨 3 页）
+- Error 0 / Warning 1 / Excluded 2
+- 文件夹信息（过去 6 个月）：网址 22、点击 2、曝光量 10、**反向链接 2**
+- 页面已无「No data available」「48 hours」提示
+
+「反向链接 2」再次印证：站外信号仍然接近 0，这是收录数上不去的根因，不是技术问题。
+
+### 补一次 IndexNow（Bing 手里还是旧版 sitemap）
+Bing 最后抓 sitemap 是 12/15，那版只有 48 条 —— 12/16 新增的 `/factory-facts.html` 它还没看到。
+已跑 `python submit_indexnow.py` 推全部 **49 条**，返回 **status: 200 OK**。
+（上次同类推送返回 202 Accepted，两者都算受理成功。）
+
+### 待观察
+- Warning 1 与 Excluded 2 分别是哪几条 —— 页面没有逐条明细，下次可展开 URL 列表看
+- Sitemaps 的 URLs discovered 何时从 48 变 49（变 49 说明 Bing 已重抓新版 sitemap）
+- 还没做的：3 条视频拍摄脚本、站内 4 项收尾（品类页首段硬数字、对比页首段、title 后缀、sitemap lastmod 分层）
+
+---
+
 ## 2026-12-16（周三）· 下午续做 GEO
 
 ### GA4
