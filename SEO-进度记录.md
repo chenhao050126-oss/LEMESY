@@ -5,6 +5,17 @@
 
 ---
 
+## 2026-12-18（周五）· 新增 4D 按摩椅集合页
+
+- 新页 4d-massage-chair.html：5 款 4D 机型（Luxury 4D Leather  / Trending 4D Full Body  / 4D Zero Gravity SL Track  / Luxury 4D Zero Gravity 180°  / Luxury 4D Shiatsu ），页内含锁定数据表、4D 机制解释、选型五问、OEM/ODM 口径、包装、目的国四项、6 条 FAQ；Organization + BreadcrumbList + ItemList + FAQPage 四段结构化数据全部 JSON 校验通过。
+- 选 4D 的理由：what is a 4d massage chair 是本站在 Semrush 唯一带量的椅类词（量 90 / KD 7 / 位次 72），主题相关性已有，缺商业承接页；六款 4D 主导机型是 14 款里最厚的一组。
+- 内链：chairs.html 加「Browse the five-model 4D range」；5 个 4D 产品页的 pdp-supply 段各加一条回链。
+- 收录：sitemap.xml 新增 1 条 URL（HTML 共 49 条）+ 5 张产品图 image:image；llms-full.txt 在 Guides 之前插入该页摘要。
+- 提交 4c87e2，部署 
+ovaris-image-match-site-aqjyqm7sa-lemesy.vercel.app，已 alias lemesy.com。
+- 线上核验：新页 200 / 27.7KB / 5 卡 / 1 个 H1 / FAQPage 在位；chairs.html 200 含新链；5 张卡片图均 200 image/webp；1440 与 390 均无横向溢出（scrollWidth = innerWidth），桌面 3 列 322px、移动 1 列 351px。
+- 待办：8D 主导的另外 5 款可照此做 8d-massage-chair.html；14 款外箱尺寸与毛重到手后，给集合页和对比表补「40HQ 装柜量」列。
+
 ## 明天从这里开始 · Resend 域名验证复验（12-18 收工，12-19 续）
 
 ### 当前状态
