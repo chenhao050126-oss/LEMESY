@@ -484,3 +484,9 @@ footer{padding-top:46px}
 .side-cats-grid a:hover{background:#fff6f0;color:#ff5909}
 .side-cats-grid a[aria-current]{background:#fff1e8;color:#ff5909;font-weight:700}
 }
+/* ---- footer bottom CTA row: WhatsApp left, Get a Quote right (2026-12-18) ---- */
+.footer-cta{display:flex;gap:12px;border-top:1px solid #ffffff22;margin-top:26px;padding-top:22px}
+.footer-cta .button{flex:1 1 0;min-width:0;width:auto;margin:0;padding:13px 12px;font-size:13px;justify-content:center;gap:8px;white-space:nowrap}
+.footer-cta .button-wa{background:#25d366;color:#fff}
+.footer-cta .button-wa:hover{background:#1da851}
+@media(max-width:760px){.footer-cta{gap:10px}.footer-cta .button{padding:13px 8px;font-size:12px;gap:6px}}
