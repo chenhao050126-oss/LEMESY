@@ -5,6 +5,46 @@
 
 ---
 
+## 2026-12-18（周五）· 站外目录注册：**已放弃**
+
+用户决定不做 B2B 目录。原因：EC21 三个入口全被 Cloudflare 拦死，go4WorldBusiness 走 Google 授权虽建了号，但档案锁在 Editorial Review、公司名无字段可改、国别默认美国、邮箱是个人 Gmail，修起来的成本高于这条外链的价值。YouTube 与领英的性价比明显更高。
+
+### 当日实际发生（留档，避免以后重复踩坑）
+- **go4WorldBusiness**：账号存在但状态错误——显示名 `FJLMS 03`，登录邮箱 `fjlms6251@gmail.com`，Country 为 United States，无公司名，后台 `https://www.go4worldbusiness.com/member/dashboard/company-profile` 24/24 控件只读，公开档案 URL 未生成。因信息不全，短期不会公开。**已于 2026-12-18 提交「终止会员资格」申请**（Your Membership → Request to terminate membership → `/feedback/termination` 表单，用户本人补手机号与验证码后提交），待站方处理，等回信确认。站内无自助删除入口；若站方无回应，备用路径是发信 `help@go4worldbusiness.com`。
+- **EC21**：未注册。三个入口（首页 / 刷新等待 10 秒 / china.ec21.com）全部停在 Cloudflare Turnstile「正在进行安全验证」，Ray ID `a6bb3db30b95687a`、`a6bb3df81e7d687a`、`a6bb3e533c0e687a`。该环境下不会自然放行。
+- **Europages**：未尝试。官方审核标准写明会拒「非欧洲且不在许可国家名单」的企业，且要求站点有 legal imprint 与隐私政策页，lemesy.com 两者皆无。
+
+### 可复用的注册资料（日后想重做直接抄）
+公司名 `Fujian Lemesy Electronics Co., Ltd.` / 品牌 LEMESY / Manufacturer / 2018 成立 / 51-100 人 / 地址 `3rd Floor, No.59, Xitan Town Industrial Zone, Fu'an City, Fujian, China 355000` / 电话 `+86 153 5913 2594` / 邮箱 `cynthiasu@lemesy.com` / 官网 `https://lemesy.com` / 14 款椅子 US$138-539 FOB / MOQ 1 unit / ISO 9001 + TÜV Rheinland 2026-08 审厂。
+
+---
+
+## 2026-12-18（周五）· YouTube 第一条视频发布
+
+### 结果
+- 视频：https://www.youtube.com/watch?v=oeF3ugQ27NA
+- 标题 `Inside a Massage Chair Factory in Fujian, China | LEMESY`
+- 时长 59 秒 / 1280×720 / 30fps，公开，2026-12-18 发布
+- 频道 LEMESY @lemesymassagechair；Studio 检查无版权/政策问题
+- oEmbed 外部复核通过（标题、作者、频道一致）
+
+### 怎么做的
+素材三条，两条干净、一条带阿里水印：
+- `工厂视频.mp4`（165.6s）带 Alibaba Verified Supplier + TÜV + 2026.08.13 日期戳 + 底部烧死字幕 → 裁掉顶部 70 行、底部到 530 行，净区 1280×460，再取 16:9 窗口放大铺满
+- `Q1按摩椅流水线.mp4`（21s）无水印 → 开场两镜
+- `Q1实物视频.mp4`（157s，960×544）无水印 → 结尾展厅
+
+原判定为中文人声旁白（25% 静音段 + 2–8Hz 人声节奏带 + 画面英文译文字幕）→ 整条替换为英文 TTS 旁白（Gemini，voice Charon，59.12s），七段旁白按静音间隙反推句界，画面按句长配比切。
+
+制作记录在 `LEMESY-视频1-制作记录.md`，成片 `LEMESY-Factory-Tour-60s.mp4`。
+
+### 遗留
+- **说明里的 https://lemesy.com 不可点击** —— Studio 要求频道完成一次性验证后才支持可点击外链。这条直接影响从 YouTube 导流到站点，优先级高
+- 旁白听感未核验（无听音手段），仅核对了参数与音频电平（−17.49 LUFS）
+- 视频 2（14 款怎么选）素材偏薄；视频 3（OEM 打样）无素材，需补拍
+
+---
+
 ## 2026-12-18（周五）· Bing 核对结案
 
 ### Bing Sitemaps：**结案**
