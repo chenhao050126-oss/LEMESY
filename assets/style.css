@@ -420,7 +420,8 @@ footer{padding-top:46px}
 .inq-aside .inq-touch a.inq-wa{display:inline-flex;align-items:center;gap:8px;color:#128c4a}
 .inq-aside .inq-touch a.inq-wa:hover{color:#0b6435}
 .inq-aside .inq-touch a.inq-wa svg{width:17px;height:17px;flex:0 0 auto}
-@media(max-width:760px){.pdp-cta{gap:12px}.button-wa{width:100%;justify-content:center}}
+/* mobile: both product CTAs full width and the same length (2026-12-18) */
+@media(max-width:760px){.pdp-cta{flex-direction:column;align-items:stretch;gap:12px}.pdp-cta .button{width:100%;margin:0;min-width:0;justify-content:center}.button-wa{width:100%;justify-content:center}}
 
 /* top contact bar */
 .topbar{background:#252b2e;color:#cfd3d6;font-size:14px;line-height:1;max-width:1440px;margin:0 auto}
