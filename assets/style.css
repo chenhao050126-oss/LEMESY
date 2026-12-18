@@ -457,6 +457,11 @@ footer{padding-top:46px}
 .table-scroll .article-table{margin:0;min-width:940px}
 .table-scroll::-webkit-scrollbar{height:8px}
 .table-scroll::-webkit-scrollbar-thumb{background:#e2d9d1;border-radius:4px}
+/* multi-column article tables on narrow screens (2026-12-18): scroll inside,
+   never widen the page. No min-width, so tables that already fit look unchanged. */
+.table-scroll-flush{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.table-scroll-flush::-webkit-scrollbar{height:8px}
+.table-scroll-flush::-webkit-scrollbar-thumb{background:#e2d9d1;border-radius:4px}
 .matrix th,.matrix td{white-space:nowrap}
 .matrix td.m-name{white-space:normal;min-width:230px}
 .mcards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:18px 0 26px}
