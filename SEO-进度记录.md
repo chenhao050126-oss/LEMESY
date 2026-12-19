@@ -5,6 +5,25 @@
 
 ---
 
+## 2026-12-19（周六）· 切到美国库，改标题层并新建批发页
+
+**方向决定**：目标市场从「欧美」收敛为「美国 + 英语世界」。依据是 Semrush 实测——美国库 B2B 过滤词 2,075 个／总量 1,840；英国 84／240；德国英文 36／50；德国德语 Massagesessel Hersteller 17／120。欧洲本地语言那 10 万级搜索量全是消费词（massagesessel 18,100、massagesessel kaufen 1,600），不是采购词，所以不做德语／法语站。
+
+**同行的市场真相**：lhwell.com 美国库 16 词／英国 0／德国 0；massagechairoem.com 美国 14／英国 0／德国 0；lemesy.com 美国 2／英国 0／德国 0。四家同行站点全部纯英文单语，无 hreflang、无 de/fr 目录。bohemassagechair.com 用城市变体页铺了哈萨克斯坦、莱索托等，各 1 词、0 流量。
+
+**改了三个页面**
+1. actory-facts.html（P1）：Title 改为 Massage Chair Manufacturers in China | Factory Direct；H1 改为 Massage chair manufacturers in China: the facts, on one page；修正价格错误 US–539 → **US–488**（站内 14 款实际区间，539 全站不存在）；新增两节——Manufacturer or trading company 五行对比表、What we hold and what we do not（含 UL 1647 / ETL / cUL / FCC 明确「未持有」声明）；页尾补 .inquiry 询盘表单（原来一个表单都没有）。
+2. wholesale-massage-chairs.html（P2，新建）：承接 wholesale massage chairs（40/KD5）等词；价格三档表（4 款 138–199 / 7 款 200–261 / 3 款 379–488）、MOQ 按型号计、混单说明、运费、付款、认证（含未持 UL 声明）、14 张型号卡、7 条 FAQ + FAQPage schema、询盘表单。
+3. oem-odm.html（P3）：Title → Custom Massage Chair | OEM & Private Label Manufacturer；H1 → Custom massage chairs, built to your brand。
+
+**全站改动**：页脚 Products 栏加 4D Massage Chairs、Wholesale；Company 栏加 Factory Facts（52 页）。chairs.html 首屏加批发页入口。sitemap 49 → 50 条；llms-full.txt 加批发页条目。
+
+**校验**：54 个 HTML 文件标签配平、全部 JSON-LD 可解析、页脚三链接全覆盖、0 错误。线上实测批发页 1440/390 均无横向溢出、14 张卡、7 条 FAQ、表单在位。14 张卡片图磁盘全部存在（114–192KB），截图里的空白是 headless 懒加载时序问题，非页面缺陷。
+
+**顺手发现两处待办**：① 列表页 #prod-count 恒显示「1 product selection」，chairs.html 也一样，是既有小 bug；② 全站只有一篇 CE 博客提过 UL 1647 / ETL / FCC，产品页仍只写 CE + RoHS。
+
+---
+
 ## 2026-12-18（周五）· 新增 4D 按摩椅集合页
 
 - 新页 4d-massage-chair.html：5 款 4D 机型（Luxury 4D Leather  / Trending 4D Full Body  / 4D Zero Gravity SL Track  / Luxury 4D Zero Gravity 180°  / Luxury 4D Shiatsu ），页内含锁定数据表、4D 机制解释、选型五问、OEM/ODM 口径、包装、目的国四项、6 条 FAQ；Organization + BreadcrumbList + ItemList + FAQPage 四段结构化数据全部 JSON 校验通过。
