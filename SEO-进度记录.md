@@ -5,6 +5,43 @@
 
 ---
 
+## 周一从这里开始（12-19 周六收工）
+
+### 今天已完成
+- **Resend 链路打通**：换密钥（旧 key 属另一账号）→ 换发件地址 website@lemesy.com → 部署 → POST /api/inquiry 返回 200。全部细节见下一节。
+- **美国口径三页**：actory-facts.html 改写（Title/H1/价格纠错/对比表/询盘表单）、wholesale-massage-chairs.html 新建、oem-odm.html 改标题层。
+- **床垫与枕头线**：mats.html、pillows.html、product-infrared-massage-mat.html 标题层改到工厂/厂家口径；红外垫首段加「also supplied as a massage mattress for full-body use — same unit, same MOQ, same carton」，只改口径不加规格。
+- **6 条过长 meta description** 压回 148–160 字符窗口（4d-massage-chair.html 原 237）。
+- **sitemap 重建**：51 条 URL、44 条图片、lastmod 按真实提交日期（此前 factory-facts / oem-odm / chairs 停留在 12-16）。
+- **IndexNow 已推** 9 个变更 URL，均 200 OK。
+- **列表页 #prod-count 修复**：改由 main.js 用真实卡片数初始化并处理单复数，main.js?v=25（52 页同步）。原 products.html 写死 6（实际 19）。
+- **移除 UL/ETL 披露**：按用户要求，actory-facts.html 整节删除，批发页同步清掉 bullet / 段落 / FAQ 条目 / schema。
+
+### 周一第一件事（等一句话就能开工）
+三项站内改进，建议前两项一起做完再部署：
+1. **8 条过短 Title**：chairs / products / factory / cushions / foot / compression / quality / contact，目前 18–32 字符且无「工厂」信号；具体新标题已在会话中给出（chairs.html → Massage Chairs | 14 Models from US FOB 等），四页各管一块不互抢。
+2. **14 个椅子产品页各加一条指向 massage-chair-comparison.html 的内链**，把它从 4 个入链救到 18 个。该页是全站信息密度最高的一页（14 款完整对比矩阵）。
+3. actory-facts.html 补 BreadcrumbList（全站仅 4 页缺：index / contact / 该博客 / factory-facts）。
+
+### 待你确认
+- 测试邮件是否到腾讯企业邮收件箱（cynthiasu@lemesy.com），**发件人是否显示 LEMESY Website <website@lemesy.com>**。
+- **GSC 请求编入索引 6 个 URL**（只有你能操作）：wholesale-massage-chairs.html / actory-facts.html / oem-odm.html / chairs.html / products.html / 4d-massage-chair.html。
+
+### 待你提供的数据
+- **14 款按摩椅外箱 L/W/H + 毛重** —— 12-15 就挂着了，影响 log-container-loading-freight.html 的柜量假设与产品页包装数据。
+- 月产能（站上现写「故意不公布」；若愿公布，工厂页说服力会明显提升）。
+
+### 明确不做的
+- 美国买家 UL/ETL 内部话术（用户 12-19 明确答「不用」）。
+- massage chair distributors 页（40/月、CPC \.24 诱人，但 KD 44 最高，站内仅 2 词排名，短期推不动）。
+- 扩充 llms-full.txt（现覆盖 36/51；但 llms.txt 至今非任何标准组织认可，主流爬虫不读，无 SEO 回报）。
+- 德语／法语站（欧洲 10 万级搜索量全是消费词，德国 B2B 德语词仅 17 个 / 120 月量）。
+
+### 真正的瓶颈
+站外信号仍为 0：LinkedIn 公司页、B2B 目录 citation、YouTube（仅 1 条）。Semrush 美国库 lemesy.com 只有 2 个关键词，**这个数字不会因为再改几个标题而跳起来**。站内已经做到位了，下一步该动站外。
+
+---
+
 ## 2026-12-19（周六）· Resend 域名验证结案：真正卡住的是 API key，不是域名
 
 **结论：域名 12-18 14:56 就验证通过了。** 之前一直没生效，是因为 Vercel 里的 RESEND_API_KEY 属于另一个旧的 Resend 账号。证据：用同一把 key 发 onboarding@resend.dev 返回 200，换成 website@lemesy.com 返回 502 The lemesy.com domain is not verified；而在 jlms6251@gmail.com 账号的 API 密钥页里，创建新密钥前列表是**空的**——说明那把 42 天前的 key 跟这个账号无关。
