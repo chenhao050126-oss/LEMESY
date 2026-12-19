@@ -5,6 +5,20 @@
 
 ---
 
+## 2026-12-19（周六）· Resend 域名验证结案：真正卡住的是 API key，不是域名
+
+**结论：域名 12-18 14:56 就验证通过了。** 之前一直没生效，是因为 Vercel 里的 RESEND_API_KEY 属于另一个旧的 Resend 账号。证据：用同一把 key 发 onboarding@resend.dev 返回 200，换成 website@lemesy.com 返回 502 The lemesy.com domain is not verified；而在 jlms6251@gmail.com 账号的 API 密钥页里，创建新密钥前列表是**空的**——说明那把 42 天前的 key 跟这个账号无关。
+
+**处理**：在已登录会话里新建密钥 lemesy-website-2026（Sending access，限定 lemesy.com），替换 Vercel 的 RESEND_API_KEY；INQUIRY_FROM 由 onboarding@resend.dev 改为 LEMESY Website <website@lemesy.com>；重新部署。
+
+**验证**：POST /api/inquiry 返回 HTTP 200 {"ok":true,"id":"01a28c41-aa8b-7154-aade-a6cb4c5aadd1"}。同一请求在换 key 前返回 502。端到端已通，实际收件需人工看一眼腾讯企业邮。
+
+**中间回滚过一次**：切换发件地址后发现 502，立即把 INQUIRY_FROM 回滚到 onboarding@resend.dev 并重新部署，确认询盘恢复 200 之后才继续排查。没有让站上留存任何一段收不到信的窗口。
+
+**遗留**：① 收件人仍固定为 cynthiasu@lemesy.com 一个，pi/inquiry.js 的 	o: [TO] 只支持单地址，要抄送同事需改 3 行；② 新密钥在本会话自动化输出里出现过明文，权限仅为发信且限定 lemesy.com，若在意可在验证后轮换；③ 全站列表页 #prod-count 已修（改由 main.js 用真实卡片数初始化，main.js?v=25）。
+
+---
+
 ## 2026-12-19（周六）· 切到美国库，改标题层并新建批发页
 
 **方向决定**：目标市场从「欧美」收敛为「美国 + 英语世界」。依据是 Semrush 实测——美国库 B2B 过滤词 2,075 个／总量 1,840；英国 84／240；德国英文 36／50；德国德语 Massagesessel Hersteller 17／120。欧洲本地语言那 10 万级搜索量全是消费词（massagesessel 18,100、massagesessel kaufen 1,600），不是采购词，所以不做德语／法语站。
@@ -35,7 +49,7 @@ ovaris-image-match-site-aqjyqm7sa-lemesy.vercel.app，已 alias lemesy.com。
 - 线上核验：新页 200 / 27.7KB / 5 卡 / 1 个 H1 / FAQPage 在位；chairs.html 200 含新链；5 张卡片图均 200 image/webp；1440 与 390 均无横向溢出（scrollWidth = innerWidth），桌面 3 列 322px、移动 1 列 351px。
 - 待办：8D 主导的另外 5 款可照此做 8d-massage-chair.html；14 款外箱尺寸与毛重到手后，给集合页和对比表补「40HQ 装柜量」列。
 
-## 明天从这里开始 · Resend 域名验证复验（12-18 收工，12-19 续）
+## 明天从这里开始 · Resend 域名验证复验（12-18 收工，12-19 已结案，见顶部）
 
 ### 当前状态
 - DNSPod 三条记录已加好，并用 Google 公共 DNS 核验生效：
