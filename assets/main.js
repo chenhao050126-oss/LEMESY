@@ -188,6 +188,16 @@ if (oemVideo) {
   if (!input || !grid) { return }
   var cards = grid.querySelectorAll('.pcard');
   var count = document.getElementById('prod-count');
+  var countLine = document.getElementById('prod-count-line');
+  function renderCount(n) {
+    if (countLine) {
+      countLine.innerHTML = '<b id="prod-count">' + n + '</b> product selection' + (n === 1 ? '' : 's');
+      count = document.getElementById('prod-count');
+    } else if (count) {
+      count.textContent = String(n);
+    }
+  }
+  renderCount(cards.length);
   input.addEventListener('input', function () {
     var q = input.value.trim().toLowerCase();
     var shown = 0;
@@ -197,7 +207,7 @@ if (oemVideo) {
       cards[j].style.display = hit ? '' : 'none';
       if (hit) { shown++ }
     }
-    if (count) { count.textContent = String(shown) }
+    renderCount(shown);
   });
 })();
 
