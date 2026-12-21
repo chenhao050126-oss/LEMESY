@@ -4,6 +4,51 @@
       "source": "/exhibitions.html",
       "destination": "/contact.html",
       "permanent": true
+    },
+    {
+      "source": "/cases.html",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturing.html",
+      "destination": "/factory.html",
+      "permanent": true
+    },
+    {
+      "source": "/solutions.html",
+      "destination": "/oem-odm.html",
+      "permanent": true
+    },
+    {
+      "source": "/resources.html",
+      "destination": "/blog.html",
+      "permanent": true
+    },
+    {
+      "source": "/products/massage-chairs.html",
+      "destination": "/chairs.html",
+      "permanent": true
+    },
+    {
+      "source": "/products/massage-cushions.html",
+      "destination": "/cushions.html",
+      "permanent": true
+    },
+    {
+      "source": "/products/massage-pillows.html",
+      "destination": "/pillows.html",
+      "permanent": true
+    },
+    {
+      "source": "/products/compression-recovery.html",
+      "destination": "/compression.html",
+      "permanent": true
+    },
+    {
+      "source": "/products/foot-massagers.html",
+      "destination": "/foot.html",
+      "permanent": true
     }
   ]
 }
