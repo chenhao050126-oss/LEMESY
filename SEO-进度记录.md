@@ -5,6 +5,42 @@
 
 ---
 
+## 2026-12-21（周一）· 改造 4D vs 8D 对比页（GSC 排名 19.1，64 次展现）
+
+**目标**：把 compare-4d-vs-8d-massage-chair.html 从第 2 页推向前 10。这是按 GSC 展现排序第 2、平均排名 19.1、全站最接近第一页的商业型页面。
+
+### 做了 6 件事
+1. **新增 H2「4D vs 8D at a glance」+ 三列表格**，放在导语正下方。表行：Defined by a standard / What it tells the buyer / Price in our 14-chair range / What to ask instead。首列用 4D 与 8D 两列并排。
+2. **纠正事实错误**：文中「We use the label on four of our chairs」→ **six**（实际 6 个产品名带 8D：4d-robotic、4d-shiatsu-thai、8d-massage-chair、deluxe-shiatsu、modern-4d-track-recliner、zero-gravity-shiatsu）。
+3. **补一段 14 款整体的价格证据**：5 个 4D 款 US$210–US$488，6 个 8D 款 US$176–US$240，3 款无 D 标签，最便宜的 OEM 款 US$138 无标签。
+4. **新增 3 条 FAQ**（同步进 FAQPage JSON-LD，共 8 条）：What is a 4D massage chair? / What does 8D mean on a massage chair? / Is an 8D massage chair more expensive?
+5. **更新日期**：dateModified 2026-11-28 → 2026-12-21；页面「Updated 21 December 2026」。
+6. **重写 meta description**（158 字符，含精确短语「4D vs 8D massage chair」）；og/twitter/JSON-LD description 同步。
+
+### 内部链接：10 → 21 个来源页
+- 5 个 4D 产品页：在「one of five in our 4D massage chair range」句后追加 anchor「4D vs 8D massage chair: what the numbers actually mean」
+- 6 个 8D 产品页：在 pdp-note 之后插入一句 anchor「This model carries the 8D label...」
+
+### 过程中的两个坑（已修）
+- `Python t.replace(old,new,1)` 命中了第一次出现（meta description），把 meta 改回了旧文案、导语反而没改 → 用带上下文锚点的精确替换重做，并重新部署验证。
+- 最初版本把可见的 `<p class="article-lead">` 也换成了新文案，和 meta 重复 → 已恢复原导语。
+
+### 线上验证
+- 首页 200；`4D vs 8D at a glance` / `six of our chairs` / `Is an 8D massage chair more expensive?` 均在线
+- 截图 1440 桌面版确认表格渲染正常（3 列并排，无溢出）
+- `product-8d-massage-chair` 与 `product-premium-zero-gravity-chair` 的新 anchor 均在线
+- sitemap lastmod compare-4d-vs-8d-massage-chair 2026-12-19 → 2026-12-21
+
+### 推送
+- IndexNow：api.indexnow.org 200，www.bing.com/indexnow 200
+- Bing URL submission API：12 条 URL（对比页 + 11 产品页）返回 200
+
+### 待观察（2–4 周）
+- GSC「网页」报表中该页平均排名（19.1 → 目标 <10）
+- 若排名不动：下一步考虑加一张 4D/8D 机制对比图，或请 2-3 个行业站提及（外链）
+
+---
+
 ## 2026-12-21（周一）· GSC + Bing 全量诊断：收录没问题，问题是从来没排上去
 
 ### 先记一条自我更正
