@@ -37,6 +37,25 @@
 - 19 个产品页里只有 8 页有「Size」行，11 页缺产品自身尺寸。
 - 这两处需要工厂补产品展开尺寸，箱规替代不了。
 
+
+### 2026-12-21 同日追加 · 三项站内改动
+
+**① 8 条过短标题全部补到 45–55 字符**（原来 16–29 字符，缺品类和工厂信号）：
+`chairs` → Massage Chairs | 14 Models from US$138 FOB | LEMESY（51）
+`products` → All Massage Products | 19 Lines, Factory Price | LEMESY（55）
+`factory` → Massage Chair Factory in Fujian, China | LEMESY（47）
+`cushions` → Massage Cushions | Factory Direct, MOQ from 5 | LEMESY（54）
+`foot` → Foot & Calf Massagers | Factory Direct | LEMESY（47）
+`compression` → Air Compression Boots | Factory Wholesale | LEMESY（50）
+`quality` → Quality Control | ISO 9001:2015 Chair Plant | LEMESY（52）
+`contact` → Contact LEMESY | Massage Chair Factory, China（45）
+
+**② 对比页入链 4 → 18**：14 个椅子产品页的 `pdp-note` 各插入一条「Compare all 14 models side by side」。这是历史上入链最少的高价值页（14 款完整对比矩阵），此前只有 chairs / factory-facts / wholesale / 4d-massage-chair 四页指向它。
+
+**③ `factory-facts.html` 补 BreadcrumbList**：全站此前只有这页缺面包屑结构化数据。已加 Home → Factory facts。全站 51 页 JSON-LD 重新校验，0 处非法。
+
+**数据确认闭环**：用户 12-21 确认 ① 轻量款 18.5 kg 属设计值、② Q1 与 A4 同箱规、③ A171/8D SL 与 A174/8D 皮革同规格，均为真实情况。19 款箱规数据无不确定项，已按原样对外发布。
+
 ---
 
 ## 周一从这里开始（12-19 周六收工）
