@@ -5,6 +5,34 @@
 
 ---
 
+## 2026-12-22 第三批 · 靠垫页纠错、四个小产品页 FAQ、两篇新长文
+
+### 1. cushions.html 五处与产品不符的表述
+产品实际：USB 充电（12 V / 3 A, 36 W）、皮革、无线遥控、无绑带（全站及阿里原始数据都查不到 strap）。
+- 「straps onto furniture」→「rests on furniture」；「strap system that fits most domestic seating」→「a mat that covers the seat and back…」
+- Fit 条：改为 165×50 cm / 折叠 75×44×21 cm 的尺寸判断
+- Power 条：改为 USB 充电
+- Cover 条：改为皮革（网布、PU 为替代项）
+- Control 条：改为「手控比 App 好卖，本款配无线遥控」
+
+### 2. 四个非椅子产品页 FAQ 全部换成型号数据（每页 7 条）
+枕头 P3、气压靴、足疗机、红外垫：装柜数 / 箱规 / 阶梯价 / MOQ / 样品 / OEM / 认证 / 各自独有问答（15 分钟定时、8 腔、三模式、16 个按摩头）。
+5 页两两相似度 54.9% → 52.1%（最高 69.7%，仍高的是枕头↔红外垫，模板句所致）；FAQPage JSON-LD 全部按可见文本重建并逐条校验一致。
+
+### 3. 两篇新长文
+- `blog-air-freight-vs-sea-freight.html`（1,152 词）：体积重 vs 实重（4D 全身体重 62 kg，计费 173 kg）、6,000/5,000 除数对比表（10 行）、海运按柜算、示例费率下的 20 倍差距（已标明是示例不是报价）、锂电例外（UN38.3 + MSDS + Class 9，PI 967）、快递/空运/海运三种门、LCL 15 m³ 经验线、问货代的 5 个问题
+- `blog-pre-shipment-inspection.html`（1,222 词）：先定标准（critical/major/minor、AQL）、封样、功能测试表（7 项）、插头/标签/认证、外观、包装与配件、单证要写对型号、监装、验货不合格怎么办、我方 12 道工序 + ISO + TÜV、一页清单
+- 入站：blog.html 两张卡片；container / payment / price-factors / verify-factory / warranty / sourcing-guide 的相关阅读各加一条；wholesale 运输段、quality 新增「Pre-shipment inspection」段
+- llms.txt 加 2 条，llms-full.txt 重建（16 篇，48,834 词）；sitemap 54 条
+
+### 发布
+提交 `db46a1b`（内容）、`1797d22`（sitemap）；Vercel 已 aliased；IndexNow 16 个 URL：200 OK
+
+### 待用户
+GSC 请求编入索引（每天约 10 条）：blog-massage-chair-price-factors.html、blog-air-freight-vs-sea-freight.html、blog-pre-shipment-inspection.html、about.html
+
+---
+
 ## 2026-12-22 补 · about 页媒体换成首页的团队海报 + 公司视频
 
 用户反馈 about 页右侧两张图不对：用的是建站时的两张小图 `assets/team.webp`（539×217）和 `assets/oem.webp`（485×183，白底拼图），在右栏被放大发虚、oem 那张还被 contain 成白块。
