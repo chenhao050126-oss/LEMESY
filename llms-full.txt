@@ -31,16 +31,16 @@ Key facts:
 
 # Full site content
 
-> This file is the complete readable content of lemesy.com, generated 2026-12-16. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
+> This file is the complete readable content of lemesy.com, generated 2026-12-22. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
 
 # Company facts
 
 URL: https://lemesy.com/factory-facts.html
 
-# LEMESY factory facts, on one page
+# Massage chair manufacturers in China: the facts, on one page
 Fujian Lemesy Electronics Co., Ltd. (LEMESY) is a massage chair manufacturer in Fu’an, Ningde, Fujian, China, founded in 2018 with 51-100 staff on a 5,000-10,000 m² site. It produces massage chairs, cushions, pillows, compression boots and foot massagers for OEM and ODM buyers, and holds ISO 9001:2015.
-Updated 16 December 2026
-The short version. Manufacturer, not a trading company. Fu’an, Fujian, since 2018. Fourteen massage chair models priced from US$138 to US$539 per unit FOB, minimum order from one unit, 15-20 day lead time, 30% deposit and 70% before shipment by T/T. ISO 9001:2015 under certificate GXLH41025Q11354R0M, plus CE and RoHS documentation per product line. Everything on this page is repeated from a page that already publishes it, so the same figure appears in more than one place if you want to cross-check it.
+Updated 19 December 2026
+The short version. Manufacturer, not a trading company. Fu’an, Fujian, since 2018. Fourteen massage chair models priced from US$138 to US$488 per unit FOB, minimum order from one unit, 15-20 day lead time, 30% deposit and 70% before shipment by T/T. ISO 9001:2015 under certificate GXLH41025Q11354R0M, plus CE and RoHS documentation per product line. Everything on this page is repeated from a page that already publishes it, so the same figure appears in more than one place if you want to cross-check it.
 ## Company facts
 Fact | Value
 Legal name | Fujian Lemesy Electronics Co., Ltd.
@@ -52,7 +52,7 @@ Plant floor area | 5,000-10,000 m²
 Annual revenue band | US$2.5-5 million (published on the factory page)
 Location | 3rd Floor, No.59, Xitan Town Industrial Zone, Fu’an City, Ningde, Fujian Province, China
 Product lines | Massage chairs (14 models), massage cushions, massage pillows, air compression boots, foot massagers, massage mattresses
-Massage chair price range | US$138-539 per unit, FOB, indicative and tiered by quantity
+Massage chair price range | US$138-488 per unit, FOB, indicative and tiered by quantity
 Minimum order | From 1 unit on massage chairs, from 5 units on other massage products
 Lead time | 15-20 days after deposit · 25-35 days for customised orders
 Payment terms | 30% deposit, 70% before shipment, T/T
@@ -62,11 +62,13 @@ Certified scope | The production of massage chairs and portable massagers
 Product compliance | CE test documentation (EMC Directive 2014/30/EU; LVD Directive 2014/35/EU where applicable) and RoHS Directive 2011/65/EU, held per product line
 Third-party assessment | Supplier assessment and onsite check by TÜV Rheinland, 12 August 2026
 Services | OEM and ODM - logo, colour, material, packaging, private mould development
-Main export markets | Western Europe, Eastern Europe, Southeast Asia, East Asia
+Main export markets | North America, Western Europe, Eastern Europe, Southeast Asia, East Asia
+Massage chair carton volume | 0.649-1.337 m³ per unit, measured on the packed carton
+Container loading | 50-104 massage chairs per 40HQ depending on model, at 68 m³ of usable volume and a single model per container. All chair models are volume-limited rather than weight-limited: the heaviest full load is about 6.8 t against a payload allowance of roughly 26 t.
 Contact | cynthiasu@lemesy.com · +86 153 5913 2594
 ## What we manufacture
 Six product lines, produced at the address above:
-- Massage chairs - 14 models, US$138-539 per unit. Full specification matrix on the comparison page .
+- Massage chairs - 14 models, US$138-488 per unit. Full specification matrix on the comparison page .
 - Massage cushions - back, seat and full-body formats.
 - Massage pillows - neck, shoulder and waist.
 - Air compression boots - leg, arm and full-body.
@@ -82,6 +84,14 @@ Two numbers are left out on purpose, because a single figure for the whole range
 - Monthly capacity. It is confirmed per product and per order during quotation. A 4D chair built on a private mould and a stock cushion do not share a production rhythm, so one blanket capacity figure would be fiction.
 - Carton dimensions and gross weight. These differ per model and per carton specification, and they are confirmed per model in writing rather than averaged into a table cell.
 If a number your decision depends on is missing here, ask for it and it will be confirmed in writing for that model.
+## Manufacturer or trading company - what actually changes
+Almost every supplier page says “manufacturer”. The difference only shows up in what can be answered with a document. This is what we can answer, and what is worth asking any supplier you compare us with.
+Question to put to any supplier | What LEMESY answers
+Who holds the production site? | We do. 3rd Floor, No.59, Xitan Town Industrial Zone, Fu’an City, Ningde, Fujian. Products are manufactured at this address, not sourced from a third-party workshop.
+Can the order start at one unit? | Yes - from 1 unit on ten of the fourteen chair models, 2 units on the other four. A one-unit run is possible because it is scheduled inside our own line rather than bought in.
+Whose name is on the quality certificate? | Fujian Lemesy Electronics Co., Ltd., under ISO 9001:2015 certificate GXLH41025Q11354R0M. The certified scope is the production of massage chairs and portable massagers - the same operation that would make your order.
+Who runs an OEM change? | The same plant. OEM covers logo, colour, material and packaging on an existing model. Anything that changes the mechanism, the electrical architecture or the tooling is an ODM project with a new mould and its own timeline.
+Who answers when something goes wrong? | The company that built the chair. There is no third party between you and the production line, which is also why the commercial terms can be written into the quotation line by line.
 ## Questions buyers ask about the factory
 ### Where is the LEMESY factory?
 3rd Floor, No.59, Xitan Town Industrial Zone, Fu'an City, Ningde, Fujian Province, China. Products are manufactured at this address.
@@ -100,6 +110,8 @@ The published plant floor area is between 5,000 and 10,000 m², staffed by 51 to
 - Inside the factory - production lines, process and site assessment.
 - Quality and certificates - ISO 9001:2015 and product compliance documents.
 - All 14 massage chairs compared - prices, MOQ and specifications in one table.
+- Wholesale massage chairs - price bands, MOQ and mixed orders.
+- The five-model 4D range - what 4D changes on a chair and which models carry it.
 - Contact the sales team - model, destination market and quantity is enough to start.
 
 # Products
@@ -135,6 +147,10 @@ Main export markets | Western Europe, Eastern Europe, Southeast Asia, East Asia
 Rated Power | 120 W
 Properties | Massage
 Size | 116*73*109.5cm
+Carton size | 117 × 80 × 111 cm (L × W × H)
+Gross weight | 62 kg per carton
+Carton volume | 1.039 m³ per unit
+Loading | 65 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Product Highlights
 - Zero gravity technology: deep relaxation and gravity relief for a rejuvenating massage.
 - Multi-zone massage: targeted pressure on the back, neck, waist, buttocks, legs and feet.
@@ -144,35 +160,32 @@ Size | 116*73*109.5cm
 ## Wholesale supply for distributors, importers and private label brands
 Trending 4D Full Body Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$235 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Our guide to what CE certification a massage chair needs for the EU sets out what the EMC and LVD test reports actually cover. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
+This model is one of five in our 4D massage chair range . For what the 4D label means next to an 8D one, read 4D vs 8D massage chair: what the numbers actually mean .
 ## Related models
 - Luxury 4D Shiatsu Massage Chair
 - OEM Multifunctional Massage Chair
 - 8D Zero Gravity Massage Chair
 FAQ
-## Massage Chair Questions & Answers
+## Buyer questions about the Trending 4D Full Body Massage Chair
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+How many units of the Trending 4D Full Body Massage Chair fit in a 40HQ container?
+A single-model load takes 65 units in a 40HQ, worked out on 68 m³ of usable space and a 1.039 m³ carton. Mixed models reduce the count because cartons no longer stack cleanly, so send the split you plan and we will calculate the load.
+What are the packed dimensions and gross weight of the Trending 4D Full Body Massage Chair?
+Each unit ships in a 117 × 80 × 111 cm carton, 62 kg gross, 1.039 m³. Those are the numbers to give a forwarder for a freight quote, and to check pallet or rack space at your end.
+What are the assembled dimensions of the Trending 4D Full Body Massage Chair?
+Assembled it measures 116 × 73 × 109.5 cm. The packed carton is 117 × 80 × 111 cm, so allow for the carton when you plan storage or a display floor.
+What is the rated power of the Trending 4D Full Body Massage Chair?
+120 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+What is the minimum order and lead time for the Trending 4D Full Body Massage Chair?
+MOQ is 1 unit. Tiered pricing: US$260 at 1-49, US$250 at 50-99, US$245 at 100-499, US$235 from 500 units. Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+Can a single unit be sent as a sample first?
+Yes. A sample can ship before a bulk order so the build, upholstery and programme set are checked before you commit to volume.
+What are the payment and shipping terms?
+30% deposit to start production and 70% before shipment, by T/T. Quotes are given on FOB, CIF or EXW terms, and express courier, air freight or sea freight (FCL or LCL) can be arranged.
+Can the Trending 4D Full Body Massage Chair be produced under our own brand?
+Yes. OEM covers logo, colour, material and packaging on this model; ODM adds a new appearance, function development and a private mould. Product lines carry CE and RoHS test documentation, and the factory works to ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## 8D Full Body Massage Chair Zero Gravity Leather
 
@@ -205,6 +218,10 @@ Main export markets | Western Europe, Eastern Europe, Southeast Asia, East Asia
 ## Specifications
 Massage area | Neck Back Shoulder Waist Buttock
 Key functions | Body scan, zero gravity, lay-flat, rapid heat, 360° air compression, touch screen
+Carton size | 124 × 85 × 125 cm (L × W × H)
+Gross weight | 66 kg per carton
+Carton volume | 1.317 m³ per unit
+Loading | 51 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Product Highlights
 - Showroom demonstration points: body scan, zero gravity, lay-flat movement, rapid heat, air compression and touch screen operation.
 - OEM and ODM scope: leather finish, quilted pattern, chair colour, logo, packaging, controls and programme settings.
@@ -213,35 +230,30 @@ Key functions | Body scan, zero gravity, lay-flat, rapid heat, 360° air compres
 ## Wholesale supply for distributors, importers and private label brands
 8D Full Body Massage Chair Zero Gravity Leather is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 2 units, from US$240 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. If you check the paperwork before an order, the CE directives a massage chair has to meet are listed model by model in our guide. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
+This model carries the 8D label. 4D vs 8D massage chair: what the numbers actually mean explains what that label does and does not define.
 ## Related models
 - 8D Zero Gravity Electric Massage Chair
 - 8D Zero Gravity Massage Chair with Vibration
 - Luxury 4D Leather Massage Chair
 FAQ
-## Massage Chair Questions & Answers
+## 8D Full Body Massage Chair Zero Gravity Leather: questions buyers ask
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+How many 8D Full Body Massage Chair Zero Gravity Leather units can be loaded in one 40HQ?
+51 units per 40HQ when the container carries this model only, at 68 m³ usable and 1.317 m³ per carton. A mixed load will be lower; tell us the mix and we will work out the exact figure.
+What is the shipping carton size and weight for this chair?
+Carton: 124 × 85 × 125 cm (L × W × H). Gross weight 66 kg and volume 1.317 m³ per unit. Use these for freight quotes and warehouse planning.
+Which certifications come with the 8D Full Body Massage Chair Zero Gravity Leather?
+CE test documentation covering EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU. Documents are issued per model, so the report you receive names this chair. The factory is ISO 9001:2015 certified under GXLH41025Q11354R0M.
+How much do I need to order, and how long does production take?
+The minimum order is 2 units, and pricing steps down with volume: US$290 at 2-29, US$280 at 30-499, US$270 at 500-999, US$240 from 1000 units. Production is 15-20 days after the deposit, or 25-35 days when the order is customised.
+Do you ship samples before a bulk order?
+Yes - a single chair can be sent ahead of the container order so you can inspect the build and controls before the first production run.
+How do payment and freight work on an order?
+30% deposit, 70% before shipment, by T/T. We quote FOB, CIF or EXW depending on your preference, and can ship by courier, air or sea, LCL or FCL.
+Do you offer OEM and ODM on this model?
+Both. OEM changes logo, colour, material and packaging; ODM goes further into appearance, function and private tooling. CE and RoHS test documentation is held per product line, and the quality system is ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## 8D Zero Gravity Electric Full Body Massage Chair
 
@@ -276,6 +288,10 @@ Key functions | Zero gravity, back massage, vibration, foot massage, wireless re
 Massage area | Neck Back Shoulder Waist Buttock
 Power Source | Plug-In
 Rated Power | 120 W
+Carton size | 120 × 80 × 77 cm (L × W × H)
+Gross weight | 75 kg per carton
+Carton volume | 0.739 m³ per unit
+Loading | 91 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Product Highlights
 - Zero gravity design: supports a reclined position for a more relaxed massage experience.
 - Back massage area: focuses the massage action on the back for targeted body relief.
@@ -285,35 +301,32 @@ Rated Power | 120 W
 ## Wholesale supply for distributors, importers and private label brands
 8D Zero Gravity Electric Full Body Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 2 units, from US$227 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. For the detail behind those documents, read how CE (EMC and LVD) documentation is issued per model . Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
+This model carries the 8D label. 4D vs 8D massage chair: what the numbers actually mean explains what that label does and does not define.
 ## Related models
 - 8D Zero Gravity Massage Chair with Vibration
 - Luxury 4D Leather Massage Chair
 - Luxury 4D Zero Gravity 180° Recliner
 FAQ
-## Massage Chair Questions & Answers
+## Buyer questions about the 8D Zero Gravity Electric Full Body Massage Chair
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+What is the 40HQ loading quantity for the 8D Zero Gravity Electric Full Body Massage Chair?
+91 units, based on 68 m³ of usable space and 0.739 m³ per carton for this model alone. Anything mixed with other models has to be recalculated - send the split and we will do it.
+What are the packed dimensions and gross weight of the 8D Zero Gravity Electric Full Body Massage Chair?
+Each unit ships in a 120 × 80 × 77 cm carton, 75 kg gross, 0.739 m³. Those are the numbers to give a forwarder for a freight quote, and to check pallet or rack space at your end.
+What is the rated power of the 8D Zero Gravity Electric Full Body Massage Chair?
+120 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+Which certifications come with the 8D Zero Gravity Electric Full Body Massage Chair?
+CE test documentation covering EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU. Documents are issued per model, so the report you receive names this chair. The factory is ISO 9001:2015 certified under GXLH41025Q11354R0M.
+What is the minimum order and lead time for the 8D Zero Gravity Electric Full Body Massage Chair?
+MOQ is 2 units. Tiered pricing: US$263 at 2-19, US$258 at 20-99, US$250 at 100-499, US$227 from 500 units. Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+Can a single unit be sent as a sample first?
+Yes. A sample can ship before a bulk order so the build, upholstery and programme set are checked before you commit to volume.
+What are the payment and shipping terms?
+30% deposit to start production and 70% before shipment, by T/T. Quotes are given on FOB, CIF or EXW terms, and express courier, air freight or sea freight (FCL or LCL) can be arranged.
+Can the 8D Zero Gravity Electric Full Body Massage Chair be produced under our own brand?
+Yes. OEM covers logo, colour, material and packaging on this model; ODM adds a new appearance, function development and a private mould. Product lines carry CE and RoHS test documentation, and the factory works to ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## Zero Gravity Full Body Massage Chair
 
@@ -351,6 +364,10 @@ Style | Luxury
 Properties | Full body massage chair with air pressure, calf kneading, foot vibration and hot compress
 Massage area | Neck Back Shoulder Waist Buttock
 Power Source | Plug-In
+Carton size | 117 × 74 × 106 cm (L × W × H)
+Gross weight | 70 kg per carton
+Carton volume | 0.918 m³ per unit
+Loading | 74 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Product Highlights
 - Zero Gravity: reclined position that raises the legs to reduce pressure on the spine.
 - Air Pressure: airbag compression across the body for a firm, even squeeze.
@@ -361,35 +378,31 @@ Power Source | Plug-In
 ## Wholesale supply for distributors, importers and private label brands
 Zero Gravity Full Body Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 2 units, from US$199 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Buyers who verify documents first usually start with CE certification for massage chairs, directive by directive . Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
 ## Related models
 - 8D Full Body Leather Massage Chair
 - 8D Zero Gravity Electric Massage Chair
 - 8D Zero Gravity Massage Chair with Vibration
 FAQ
-## Massage Chair Questions & Answers
+## Zero Gravity Full Body Massage Chair: questions buyers ask
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+How many units of the Zero Gravity Full Body Massage Chair fit in a 40HQ container?
+A single-model load takes 74 units in a 40HQ, worked out on 68 m³ of usable space and a 0.918 m³ carton. Mixed models reduce the count because cartons no longer stack cleanly, so send the split you plan and we will calculate the load.
+What is the shipping carton size and weight for this chair?
+Carton: 117 × 74 × 106 cm (L × W × H). Gross weight 70 kg and volume 0.918 m³ per unit. Use these for freight quotes and warehouse planning.
+Which certifications come with the Zero Gravity Full Body Massage Chair?
+CE test documentation covering EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU. Documents are issued per model, so the report you receive names this chair. The factory is ISO 9001:2015 certified under GXLH41025Q11354R0M.
+What is the rated power of the Zero Gravity Full Body Massage Chair?
+150 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+How much do I need to order, and how long does production take?
+The minimum order is 2 units, and pricing steps down with volume: US$265 at 2-199, US$245 at 200-799, US$235 at 800-999, US$199 from 1000 units. Production is 15-20 days after the deposit, or 25-35 days when the order is customised.
+Do you ship samples before a bulk order?
+Yes - a single chair can be sent ahead of the container order so you can inspect the build and controls before the first production run.
+How do payment and freight work on an order?
+30% deposit, 70% before shipment, by T/T. We quote FOB, CIF or EXW depending on your preference, and can ship by courier, air or sea, LCL or FCL.
+Do you offer OEM and ODM on this model?
+Both. OEM changes logo, colour, material and packaging; ODM goes further into appearance, function and private tooling. CE and RoHS test documentation is held per product line, and the quality system is ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## 8D Zero Gravity SL Track Massage Chair
 
@@ -429,6 +442,10 @@ Functions | Touch screen control, Bluetooth music, foot massage
 Power source | Plug-in
 Place of origin | Fujian, China
 Customisation | OEM / ODM - logo, colour, packaging
+Carton size | 117 × 80 × 111 cm (L × W × H)
+Gross weight | 62 kg per carton
+Carton volume | 1.039 m³ per unit
+Loading | 65 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 Specifications are confirmed for each order. Colours, materials and packaging can be customised under OEM / ODM.
 ## Product Highlights
 - Zero Gravity Design: supports a reclined massage position for relaxed full-body comfort at home.
@@ -439,35 +456,32 @@ Specifications are confirmed for each order. Colours, materials and packaging ca
 ## Wholesale supply for distributors, importers and private label brands
 8D Zero Gravity SL Track Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$235 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Our guide to what CE certification a massage chair needs for the EU sets out what the EMC and LVD test reports actually cover. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
+This model carries the 8D label. 4D vs 8D massage chair: what the numbers actually mean explains what that label does and does not define.
 ## Related models
 - Zero Gravity Full Body Massage Chair
 - 8D Full Body Leather Massage Chair
 - 8D Zero Gravity Electric Massage Chair
 FAQ
-## Massage Chair Questions & Answers
+## Buyer questions about the 8D Zero Gravity SL Track Massage Chair
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+How many 8D Zero Gravity SL Track Massage Chair units can be loaded in one 40HQ?
+65 units per 40HQ when the container carries this model only, at 68 m³ usable and 1.039 m³ per carton. A mixed load will be lower; tell us the mix and we will work out the exact figure.
+What are the packed dimensions and gross weight of the 8D Zero Gravity SL Track Massage Chair?
+Each unit ships in a 117 × 80 × 111 cm carton, 62 kg gross, 1.039 m³. Those are the numbers to give a forwarder for a freight quote, and to check pallet or rack space at your end.
+What are the assembled dimensions of the 8D Zero Gravity SL Track Massage Chair?
+Assembled it measures 117 × 74 × 107 cm. The packed carton is 117 × 80 × 111 cm, so allow for the carton when you plan storage or a display floor.
+What is the rated power of the 8D Zero Gravity SL Track Massage Chair?
+90 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+What is the minimum order and lead time for the 8D Zero Gravity SL Track Massage Chair?
+MOQ is 1 unit. Tiered pricing: US$260 at 1-49, US$250 at 50-99, US$245 at 100-499, US$235 from 500 units. Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+Can a single unit be sent as a sample first?
+Yes. A sample can ship before a bulk order so the build, upholstery and programme set are checked before you commit to volume.
+What are the payment and shipping terms?
+30% deposit to start production and 70% before shipment, by T/T. Quotes are given on FOB, CIF or EXW terms, and express courier, air freight or sea freight (FCL or LCL) can be arranged.
+Can the 8D Zero Gravity SL Track Massage Chair be produced under our own brand?
+Yes. OEM covers logo, colour, material and packaging on this model; ODM adds a new appearance, function development and a private mould. Product lines carry CE and RoHS test documentation, and the factory works to ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## Air Compression Wellness Boot
 
@@ -504,6 +518,10 @@ Power source | Plug-in, lithium battery
 Control | Timing control
 Place of origin | Fujian, China
 Customisation | OEM / ODM - logo, colour, packaging
+Carton size | 43 × 31 × 25 cm (L × W × H)
+Gross weight | 2.6 kg per carton
+Carton volume | 0.033 m³ per unit
+Loading | 2040 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 Specifications are confirmed for each order. Colours, materials and packaging can be customised under OEM / ODM.
 ## Wholesale supply for distributors, importers and private label brands
 Air Compression Wellness Boot is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
@@ -565,6 +583,10 @@ Key functions | Zero gravity, vibration, waist heating, airbag massage, hot comp
 Massage area | body
 Power Source | Plug-In
 Size | 119*74*104.5cm
+Carton size | 119 × 74 × 105 cm (L × W × H)
+Gross weight | 66 kg per carton
+Carton volume | 0.925 m³ per unit
+Loading | 73 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Product Highlights
 - Zero gravity design: supports a reclined massage posture for a more comfortable full body relaxation.
 - Waist heating: focused heating on the waist area for warm, targeted massage comfort.
@@ -574,35 +596,32 @@ Size | 119*74*104.5cm
 ## Wholesale supply for distributors, importers and private label brands
 8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$200 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. If you check the paperwork before an order, the CE directives a massage chair has to meet are listed model by model in our guide. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
+This model carries the 8D label. 4D vs 8D massage chair: what the numbers actually mean explains what that label does and does not define.
 ## Related models
 - Luxury 4D Leather Massage Chair
 - Luxury 4D Zero Gravity 180° Recliner
 - 8D Foldable Zero Gravity Shiatsu Chair
 FAQ
-## Massage Chair Questions & Answers
+## 8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress: questions buyers ask
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+What is the 40HQ loading quantity for the 8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress?
+73 units, based on 68 m³ of usable space and 0.925 m³ per carton for this model alone. Anything mixed with other models has to be recalculated - send the split and we will do it.
+What is the shipping carton size and weight for this chair?
+Carton: 119 × 74 × 105 cm (L × W × H). Gross weight 66 kg and volume 0.925 m³ per unit. Use these for freight quotes and warehouse planning.
+What is the rated power of the 8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress?
+90 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+What are the assembled dimensions of the 8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress?
+Assembled it measures 119 × 74 × 104.5 cm. The packed carton is 119 × 74 × 105 cm, so allow for the carton when you plan storage or a display floor.
+How much do I need to order, and how long does production take?
+The minimum order is 1 unit, and pricing steps down with volume: US$273 at 1-349, US$255 at 350-699, US$235 at 700-1299, US$200 from 1300 units. Production is 15-20 days after the deposit, or 25-35 days when the order is customised.
+Do you ship samples before a bulk order?
+Yes - a single chair can be sent ahead of the container order so you can inspect the build and controls before the first production run.
+How do payment and freight work on an order?
+30% deposit, 70% before shipment, by T/T. We quote FOB, CIF or EXW depending on your preference, and can ship by courier, air or sea, LCL or FCL.
+Do you offer OEM and ODM on this model?
+Both. OEM changes logo, colour, material and packaging; ODM goes further into appearance, function and private tooling. CE and RoHS test documentation is held per product line, and the quality system is ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## Electric Full Body Massage Chair
 
@@ -631,6 +650,10 @@ Main export markets | Western Europe, Eastern Europe, Southeast Asia, East Asia
 ## Specifications
 Rated Power | 120 W
 Properties | Massage
+Carton size | 124 × 85 × 125 cm (L × W × H)
+Gross weight | 66 kg per carton
+Carton volume | 1.317 m³ per unit
+Loading | 51 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Product Highlights
 - Smart control: precise adjustments for personalised comfort.
 - Zero gravity: a weightless reclined position for deep relaxation.
@@ -640,35 +663,31 @@ Properties | Massage
 ## Wholesale supply for distributors, importers and private label brands
 Electric Full Body Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$261 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. For the detail behind those documents, read how CE (EMC and LVD) documentation is issued per model . Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
 ## Related models
 - Trending 4D Full Body Massage Chair
 - Luxury 4D Shiatsu Massage Chair
 - OEM Multifunctional Massage Chair
 FAQ
-## Massage Chair Questions & Answers
+## Buyer questions about the Electric Full Body Massage Chair
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+How many units of the Electric Full Body Massage Chair fit in a 40HQ container?
+A single-model load takes 51 units in a 40HQ, worked out on 68 m³ of usable space and a 1.317 m³ carton. Mixed models reduce the count because cartons no longer stack cleanly, so send the split you plan and we will calculate the load.
+What are the packed dimensions and gross weight of the Electric Full Body Massage Chair?
+Each unit ships in a 124 × 85 × 125 cm carton, 66 kg gross, 1.317 m³. Those are the numbers to give a forwarder for a freight quote, and to check pallet or rack space at your end.
+What is the rated power of the Electric Full Body Massage Chair?
+120 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+Which certifications come with the Electric Full Body Massage Chair?
+CE test documentation covering EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU. Documents are issued per model, so the report you receive names this chair. The factory is ISO 9001:2015 certified under GXLH41025Q11354R0M.
+What is the minimum order and lead time for the Electric Full Body Massage Chair?
+MOQ is 1 unit. Tiered pricing: US$261-410 per unit depending on configuration. Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+Can a single unit be sent as a sample first?
+Yes. A sample can ship before a bulk order so the build, upholstery and programme set are checked before you commit to volume.
+What are the payment and shipping terms?
+30% deposit to start production and 70% before shipment, by T/T. Quotes are given on FOB, CIF or EXW terms, and express courier, air freight or sea freight (FCL or LCL) can be arranged.
+Can the Electric Full Body Massage Chair be produced under our own brand?
+Yes. OEM covers logo, colour, material and packaging on this model; ODM adds a new appearance, function development and a private mould. Product lines carry CE and RoHS test documentation, and the factory works to ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## Foot & Calf Massager
 
@@ -705,6 +724,10 @@ Timer | Built-in timer control
 Application | Home and commercial use
 Place of origin | Fujian, China
 Customisation | OEM / ODM - logo, colour, packaging
+Carton size | 55 × 55 × 60 cm (L × W × H)
+Gross weight | 20 kg per carton
+Carton volume | 0.181 m³ per unit
+Loading | 374 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 Specifications are confirmed for each order. Colours, materials and packaging can be customised under OEM / ODM.
 ## Wholesale supply for distributors, importers and private label brands
 Foot & Calf Massager is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
@@ -731,14 +754,14 @@ Yes. Mixed models in one shipment are common for first orders, and the MOQ appli
 What do you need from us to quote freight?
 The destination port or city, the quantity per model, and whether you want FOB, CIF or EXW. Carton dimensions and gross weight come with the quotation, so freight is compared on real loading rather than per-unit price alone.
 
-## Infrared Massage Mat — Airbag, Vibration & Stretching
+## Infrared massage mattress — airbag, vibration and stretching
 
 URL: https://lemesy.com/product-infrared-massage-mat.html
 
 Home / Products / Massage Mattresses / Infrared Massage Mat
 MASSAGE MAT · AIRBAG · INFRARED
-# Infrared Massage Mat - Airbag, Vibration & Stretching
-A full-body electric mat with airbag pressure, vibration and infrared physiotherapy, plus 16 massage heads for neck, back, shoulder, waist and buttock coverage.
+# Infrared massage mattress - airbag, vibration and stretching
+A full-body electric mat with airbag pressure, vibration and infrared physiotherapy, plus 16 massage heads for neck, back, shoulder, waist and buttock coverage. Buyers list it under either name, so it is also supplied as a massage mattress for full-body use - same unit, same MOQ, same carton.
 From US$21.40 / unit
 MOQ 2 units · sample available
 Wholesale price by quantity | 2-99 units | US$29
@@ -769,6 +792,10 @@ Functions | Airbag pressure, vibration, stretching, infrared physiotherapy
 Power source | Plug-in
 Place of origin | Fujian, China
 Customisation | OEM / ODM - logo, colour, packaging
+Carton size | 50 × 21 × 35 cm (L × W × H)
+Gross weight | 4.2 kg per carton
+Carton volume | 0.037 m³ per unit
+Loading | 1850 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 Specifications are confirmed for each order. Colours, materials and packaging can be customised under OEM / ODM.
 ## Wholesale supply for distributors, importers and private label brands
 Infrared Massage Mat - Airbag, Vibration & Stretching is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
@@ -829,38 +856,39 @@ Massage area | Neck Back Shoulder Waist Buttock
 Power Source | Plug-In
 Rated Power | 120 W
 Properties | MASSAGE
+Carton size | 117 × 72 × 77 cm (L × W × H)
+Gross weight | 52 kg per carton
+Carton volume | 0.649 m³ per unit
+Loading | 104 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Wholesale supply for distributors, importers and private label brands
 Luxury 4D Leather Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 2 units, from US$210 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Buyers who verify documents first usually start with CE certification for massage chairs, directive by directive . Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
+This model is one of five in our 4D massage chair range . For what the 4D label means next to an 8D one, read 4D vs 8D massage chair: what the numbers actually mean .
 ## Related models
 - Luxury 4D Zero Gravity 180° Recliner
 - 8D Foldable Zero Gravity Shiatsu Chair
 - 8D Zero Gravity Shiatsu Roller Chair
 FAQ
-## Massage Chair Questions & Answers
+## Luxury 4D Leather Massage Chair: questions buyers ask
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+How many Luxury 4D Leather Massage Chair units can be loaded in one 40HQ?
+104 units per 40HQ when the container carries this model only, at 68 m³ usable and 0.649 m³ per carton. A mixed load will be lower; tell us the mix and we will work out the exact figure.
+What is the shipping carton size and weight for this chair?
+Carton: 117 × 72 × 77 cm (L × W × H). Gross weight 52 kg and volume 0.649 m³ per unit. Use these for freight quotes and warehouse planning.
+Which certifications come with the Luxury 4D Leather Massage Chair?
+CE test documentation covering EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU. Documents are issued per model, so the report you receive names this chair. The factory is ISO 9001:2015 certified under GXLH41025Q11354R0M.
+What is the rated power of the Luxury 4D Leather Massage Chair?
+120 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+How much do I need to order, and how long does production take?
+The minimum order is 2 units, and pricing steps down with volume: US$245 at 2-19, US$235 at 20-99, US$220 at 100-499, US$210 from 500 units. Production is 15-20 days after the deposit, or 25-35 days when the order is customised.
+Do you ship samples before a bulk order?
+Yes - a single chair can be sent ahead of the container order so you can inspect the build and controls before the first production run.
+How do payment and freight work on an order?
+30% deposit, 70% before shipment, by T/T. We quote FOB, CIF or EXW depending on your preference, and can ship by courier, air or sea, LCL or FCL.
+Do you offer OEM and ODM on this model?
+Both. OEM changes logo, colour, material and packaging; ODM goes further into appearance, function and private tooling. CE and RoHS test documentation is held per product line, and the quality system is ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## Luxury 4D Shiatsu Massage Chair
 
@@ -894,6 +922,10 @@ Properties | SL Track, recliner
 Power Source | Plug-In
 Rated Power | 120 W
 Properties | Massage
+Carton size | 132 × 83 × 122 cm (L × W × H)
+Gross weight | 92 kg per carton
+Carton volume | 1.337 m³ per unit
+Loading | 50 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Product Highlights
 - Full body massage: designed for body use with a back massage area and full-body airbag wrapping.
 - Zero gravity recliner: the recliner function supports a relaxed seating position for comfortable use.
@@ -903,35 +935,32 @@ Properties | Massage
 ## Wholesale supply for distributors, importers and private label brands
 Luxury 4D Shiatsu Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$488 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Our guide to what CE certification a massage chair needs for the EU sets out what the EMC and LVD test reports actually cover. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
+This model is one of five in our 4D massage chair range . For what the 4D label means next to an 8D one, read 4D vs 8D massage chair: what the numbers actually mean .
 ## Related models
 - OEM Multifunctional Massage Chair
 - 8D Zero Gravity Massage Chair
 - Zero Gravity Full Body Massage Chair
 FAQ
-## Massage Chair Questions & Answers
+## Buyer questions about the Luxury 4D Shiatsu Massage Chair
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+What is the 40HQ loading quantity for the Luxury 4D Shiatsu Massage Chair?
+50 units, based on 68 m³ of usable space and 1.337 m³ per carton for this model alone. Anything mixed with other models has to be recalculated - send the split and we will do it.
+What are the packed dimensions and gross weight of the Luxury 4D Shiatsu Massage Chair?
+Each unit ships in a 132 × 83 × 122 cm carton, 92 kg gross, 1.337 m³. Those are the numbers to give a forwarder for a freight quote, and to check pallet or rack space at your end.
+What is the rated power of the Luxury 4D Shiatsu Massage Chair?
+120 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+Which certifications come with the Luxury 4D Shiatsu Massage Chair?
+CE test documentation covering EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU. Documents are issued per model, so the report you receive names this chair. The factory is ISO 9001:2015 certified under GXLH41025Q11354R0M.
+What is the minimum order and lead time for the Luxury 4D Shiatsu Massage Chair?
+MOQ is 1 unit. Tiered pricing: US$539 at 1-44, US$528 at 45-326, US$488 from 327 units. Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+Can a single unit be sent as a sample first?
+Yes. A sample can ship before a bulk order so the build, upholstery and programme set are checked before you commit to volume.
+What are the payment and shipping terms?
+30% deposit to start production and 70% before shipment, by T/T. Quotes are given on FOB, CIF or EXW terms, and express courier, air freight or sea freight (FCL or LCL) can be arranged.
+Can the Luxury 4D Shiatsu Massage Chair be produced under our own brand?
+Yes. OEM covers logo, colour, material and packaging on this model; ODM adds a new appearance, function development and a private mould. Product lines carry CE and RoHS test documentation, and the factory works to ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## 8D Zero Gravity Shiatsu Roller Massage Chair
 
@@ -962,6 +991,10 @@ Main export markets | Western Europe, Eastern Europe, Southeast Asia, East Asia
 ## Specifications
 Rated power | 90 W
 Key functions | 8D shiatsu rollers, zero gravity, electric kneading, back vibration, full body coverage
+Carton size | 115 × 75 × 100 cm (L × W × H)
+Gross weight | 65 kg per carton
+Carton volume | 0.863 m³ per unit
+Loading | 78 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Product Highlights
 - Shoulder massage area: focused shoulder coverage helps deliver targeted massage comfort at home.
 - Bluetooth system: built-in Bluetooth support lets users enjoy music during massage sessions.
@@ -971,35 +1004,32 @@ Key functions | 8D shiatsu rollers, zero gravity, electric kneading, back vibrat
 ## Wholesale supply for distributors, importers and private label brands
 8D Zero Gravity Shiatsu Roller Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$178 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. If you check the paperwork before an order, the CE directives a massage chair has to meet are listed model by model in our guide. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
+This model carries the 8D label. 4D vs 8D massage chair: what the numbers actually mean explains what that label does and does not define.
 ## Related models
 - 4D Full Body SL Track Chair
 - Electric Full Body Massage Chair
 - Trending 4D Full Body Massage Chair
 FAQ
-## Massage Chair Questions & Answers
+## 8D Zero Gravity Shiatsu Roller Massage Chair: questions buyers ask
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+How many units of the 8D Zero Gravity Shiatsu Roller Massage Chair fit in a 40HQ container?
+A single-model load takes 78 units in a 40HQ, worked out on 68 m³ of usable space and a 0.863 m³ carton. Mixed models reduce the count because cartons no longer stack cleanly, so send the split you plan and we will calculate the load.
+What is the shipping carton size and weight for this chair?
+Carton: 115 × 75 × 100 cm (L × W × H). Gross weight 65 kg and volume 0.863 m³ per unit. Use these for freight quotes and warehouse planning.
+Which certifications come with the 8D Zero Gravity Shiatsu Roller Massage Chair?
+CE test documentation covering EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU. Documents are issued per model, so the report you receive names this chair. The factory is ISO 9001:2015 certified under GXLH41025Q11354R0M.
+What is the rated power of the 8D Zero Gravity Shiatsu Roller Massage Chair?
+90 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+How much do I need to order, and how long does production take?
+The minimum order is 1 unit, and pricing steps down with volume: US$252 at 1-19, US$198 at 20-49, US$188 at 50-99, US$178 from 100 units. Production is 15-20 days after the deposit, or 25-35 days when the order is customised.
+Do you ship samples before a bulk order?
+Yes - a single chair can be sent ahead of the container order so you can inspect the build and controls before the first production run.
+How do payment and freight work on an order?
+30% deposit, 70% before shipment, by T/T. We quote FOB, CIF or EXW depending on your preference, and can ship by courier, air or sea, LCL or FCL.
+Do you offer OEM and ODM on this model?
+Both. OEM changes logo, colour, material and packaging; ODM goes further into appearance, function and private tooling. CE and RoHS test documentation is held per product line, and the quality system is ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## 4D Full Body Massage Chair Zero Gravity SL Track
 
@@ -1030,6 +1060,10 @@ Main export markets | Western Europe, Eastern Europe, Southeast Asia, East Asia
 ## Specifications
 Rated Power | 120 W
 Properties | Massage
+Carton size | 124 × 76 × 105 cm (L × W × H)
+Gross weight | 81 kg per carton
+Carton volume | 0.990 m³ per unit
+Loading | 68 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Product Highlights
 - Zero gravity design: full-body relaxation that adds comfort and support during massage sessions.
 - Multi-zone massage: targeted zones for the neck, back, shoulders, legs and feet for comprehensive relaxation.
@@ -1038,35 +1072,32 @@ Properties | Massage
 ## Wholesale supply for distributors, importers and private label brands
 4D Full Body Massage Chair Zero Gravity SL Track is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$379 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. For the detail behind those documents, read how CE (EMC and LVD) documentation is issued per model . Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
+This model is one of five in our 4D massage chair range . For what the 4D label means next to an 8D one, read 4D vs 8D massage chair: what the numbers actually mean .
 ## Related models
 - Electric Full Body Massage Chair
 - Trending 4D Full Body Massage Chair
 - Luxury 4D Shiatsu Massage Chair
 FAQ
-## Massage Chair Questions & Answers
+## Buyer questions about the 4D Full Body Massage Chair Zero Gravity SL Track
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+How many 4D Full Body Massage Chair Zero Gravity SL Track units can be loaded in one 40HQ?
+68 units per 40HQ when the container carries this model only, at 68 m³ usable and 0.990 m³ per carton. A mixed load will be lower; tell us the mix and we will work out the exact figure.
+What are the packed dimensions and gross weight of the 4D Full Body Massage Chair Zero Gravity SL Track?
+Each unit ships in a 124 × 76 × 105 cm carton, 81 kg gross, 0.990 m³. Those are the numbers to give a forwarder for a freight quote, and to check pallet or rack space at your end.
+What is the rated power of the 4D Full Body Massage Chair Zero Gravity SL Track?
+120 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+Which certifications come with the 4D Full Body Massage Chair Zero Gravity SL Track?
+CE test documentation covering EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU. Documents are issued per model, so the report you receive names this chair. The factory is ISO 9001:2015 certified under GXLH41025Q11354R0M.
+What is the minimum order and lead time for the 4D Full Body Massage Chair Zero Gravity SL Track?
+MOQ is 1 unit. Tiered pricing: US$430 at 1-29, US$410 at 30-99, US$379 from 100 units. Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+Can a single unit be sent as a sample first?
+Yes. A sample can ship before a bulk order so the build, upholstery and programme set are checked before you commit to volume.
+What are the payment and shipping terms?
+30% deposit to start production and 70% before shipment, by T/T. Quotes are given on FOB, CIF or EXW terms, and express courier, air freight or sea freight (FCL or LCL) can be arranged.
+Can the 4D Full Body Massage Chair Zero Gravity SL Track be produced under our own brand?
+Yes. OEM covers logo, colour, material and packaging on this model; ODM adds a new appearance, function development and a private mould. Product lines carry CE and RoHS test documentation, and the factory works to ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## Shiatsu Neck Massage Pillow P3
 
@@ -1106,6 +1137,10 @@ Control | Panel key operation
 Colour | Customised colours under ODM MOQ
 Place of origin | Fujian, China
 Customisation | OEM / ODM - logo, colour, packaging
+Carton size | 38 × 14 × 26 cm (L × W × H)
+Gross weight | 2.2 kg per carton
+Carton volume | 0.014 m³ per unit
+Loading | 4916 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 Specifications are confirmed for each order. Colours, materials and packaging can be customised under OEM / ODM.
 ## Wholesale supply for distributors, importers and private label brands
 Shiatsu Neck Massage Pillow P3 is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
@@ -1161,38 +1196,38 @@ Main export markets | Western Europe, Eastern Europe, Southeast Asia, East Asia
 Rated Power | 90 W
 Properties | Massage
 Size | 113*76*69
+Carton size | 135 × 64 × 84 cm (L × W × H)
+Gross weight | 18.5 kg per carton
+Carton volume | 0.726 m³ per unit
+Loading | 93 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Wholesale supply for distributors, importers and private label brands
 OEM Multifunctional Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$138 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Buyers who verify documents first usually start with CE certification for massage chairs, directive by directive . Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
 ## Related models
 - 8D Zero Gravity Massage Chair
 - Zero Gravity Full Body Massage Chair
 - 8D Full Body Leather Massage Chair
 FAQ
-## Massage Chair Questions & Answers
+## OEM Multifunctional Massage Chair: questions buyers ask
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+What is the 40HQ loading quantity for the OEM Multifunctional Massage Chair?
+93 units, based on 68 m³ of usable space and 0.726 m³ per carton for this model alone. Anything mixed with other models has to be recalculated - send the split and we will do it.
+What is the shipping carton size and weight for this chair?
+Carton: 135 × 64 × 84 cm (L × W × H). Gross weight 18.5 kg and volume 0.726 m³ per unit. Use these for freight quotes and warehouse planning.
+Which certifications come with the OEM Multifunctional Massage Chair?
+CE test documentation covering EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU. Documents are issued per model, so the report you receive names this chair. The factory is ISO 9001:2015 certified under GXLH41025Q11354R0M.
+What is the rated power of the OEM Multifunctional Massage Chair?
+90 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+How much do I need to order, and how long does production take?
+The minimum order is 1 unit, and pricing steps down with volume: US$170 at 1-99, US$143 at 100-199, US$138 from 200 units. Production is 15-20 days after the deposit, or 25-35 days when the order is customised.
+Do you ship samples before a bulk order?
+Yes - a single chair can be sent ahead of the container order so you can inspect the build and controls before the first production run.
+How do payment and freight work on an order?
+30% deposit, 70% before shipment, by T/T. We quote FOB, CIF or EXW depending on your preference, and can ship by courier, air or sea, LCL or FCL.
+Do you offer OEM and ODM on this model?
+Both. OEM changes logo, colour, material and packaging; ODM goes further into appearance, function and private tooling. CE and RoHS test documentation is held per product line, and the quality system is ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## Luxury 4D Zero Gravity Massage Chair with 180° Reclining
 
@@ -1227,6 +1262,10 @@ Massage area | Neck Back Shoulder Waist Buttock Calves
 Power source | Plug-in, 120 W
 Key functions | 4D mechanism, 180° recline, AI body detection, extended SL track, wave airbags, waist and leg heat
 Size | 117*74*108cm
+Carton size | 123 × 81 × 124 cm (L × W × H)
+Gross weight | 68 kg per carton
+Carton volume | 1.235 m³ per unit
+Loading | 55 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Product Highlights
 - Control at a glance: 3.5-inch LCD remote, independent rotary knob with dedicated shortcut keys, and a holder for a phone or tablet.
 - Charging built in: wireless charging pad, phone storage slot and USB charging port.
@@ -1239,35 +1278,32 @@ Size | 117*74*108cm
 ## Wholesale supply for distributors, importers and private label brands
 Luxury 4D Zero Gravity Massage Chair with 180° Reclining is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$420 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Our guide to what CE certification a massage chair needs for the EU sets out what the EMC and LVD test reports actually cover. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
+This model is one of five in our 4D massage chair range . For what the 4D label means next to an 8D one, read 4D vs 8D massage chair: what the numbers actually mean .
 ## Related models
 - 8D Foldable Zero Gravity Shiatsu Chair
 - 8D Zero Gravity Shiatsu Roller Chair
 - 4D Full Body SL Track Chair
 FAQ
-## Massage Chair Questions & Answers
+## Buyer questions about the Luxury 4D Zero Gravity Massage Chair with 180° Reclining
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
+How many units of the Luxury 4D Zero Gravity Massage Chair with 180° Reclining fit in a 40HQ container?
+A single-model load takes 55 units in a 40HQ, worked out on 68 m³ of usable space and a 1.235 m³ carton. Mixed models reduce the count because cartons no longer stack cleanly, so send the split you plan and we will calculate the load.
+What are the packed dimensions and gross weight of the Luxury 4D Zero Gravity Massage Chair with 180° Reclining?
+Each unit ships in a 123 × 81 × 124 cm carton, 68 kg gross, 1.235 m³. Those are the numbers to give a forwarder for a freight quote, and to check pallet or rack space at your end.
+What are the assembled dimensions of the Luxury 4D Zero Gravity Massage Chair with 180° Reclining?
+Assembled it measures 117 × 74 × 108 cm. The packed carton is 123 × 81 × 124 cm, so allow for the carton when you plan storage or a display floor.
+What is the rated power of the Luxury 4D Zero Gravity Massage Chair with 180° Reclining?
+120 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+What is the minimum order and lead time for the Luxury 4D Zero Gravity Massage Chair with 180° Reclining?
+MOQ is 1 unit. Tiered pricing: US$450 at 1-59, US$440 at 60-119, US$430 at 120-499, US$420 from 500 units. Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+Can a single unit be sent as a sample first?
+Yes. A sample can ship before a bulk order so the build, upholstery and programme set are checked before you commit to volume.
+What are the payment and shipping terms?
+30% deposit to start production and 70% before shipment, by T/T. Quotes are given on FOB, CIF or EXW terms, and express courier, air freight or sea freight (FCL or LCL) can be arranged.
+Can the Luxury 4D Zero Gravity Massage Chair with 180° Reclining be produced under our own brand?
+Yes. OEM covers logo, colour, material and packaging on this model; ODM adds a new appearance, function development and a private mould. Product lines carry CE and RoHS test documentation, and the factory works to ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 ## Seat Massage Cushion
 
@@ -1307,12 +1343,19 @@ Power | 12 V / 3 A, 36 W
 Power source | USB rechargeable
 Place of origin | Fujian, China
 Customisation | OEM / ODM - logo, colour, packaging
+Carton size | 72 × 22 × 45 cm (L × W × H)
+Gross weight | 6 kg per carton
+Carton volume | 0.071 m³ per unit
+Loading | 953 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 Specifications are confirmed for each order. Colours, materials and packaging can be customised under OEM / ODM.
 ## Wholesale supply for distributors, importers and private label brands
 Seat Massage Cushion is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 5 units, from US$34 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
+## A massage seat cushion for office chairs, sofas and home seating
+The cushion is a seat-back pad rather than a chair of its own. It lays over the seat and back of an office chair, a sofa or an armchair, so the massage is added to furniture the buyer already owns - rollers and vibration work through the neck, back and waist, driven from a wireless remote, with a leather cover that wipes clean.
+The mat measures 165 × 50 cm and folds to 75 × 44 × 21 cm, so it ships flat in a 72 × 22 × 45 cm carton and can be merchandised on a shelf instead of a floor display. Power comes from a USB-rechargeable 12 V / 3 A supply, so the cushion needs no mains lead at the point of use.
 ## Related models
 - Shiatsu Neck Massage Pillow
 - Air Compression Recovery Boots
@@ -1332,6 +1375,12 @@ Can this cushion ship together with chairs in one order?
 Yes. Mixed models in one shipment are common for first orders, and the MOQ applies per model rather than per order. Send the full list and we confirm loading against the actual carton data.
 Do the retail carton and manual come in our language?
 Yes. Retail cartons, manuals and rating labels are produced to your artwork and language as part of the OEM scope; fabric, colour and packaging options are also open to OEM.
+Is this an ergonomic seat cushion or a massage cushion?
+It is a massage seat cushion. Rollers and vibration work through the neck, back and waist, and the 165 × 50 cm mat adds a padded surface over the seat and back of a chair. It is not a posture-correction or orthopaedic cushion and is not sold as a substitute for one - treat it as a massage pad for seating the customer already has.
+Will it fit an office chair?
+The mat is 165 × 50 cm and covers the seat and back of a standard office chair; it folds to 75 × 44 × 21 cm when not in use. Compare the 165 cm length with the chair’s seat and back before ordering, and ask for a sample where the fit matters for your market.
+How many units fit in a 40HQ container?
+953 units per 40HQ at 68 m³ of usable space, on a 72 × 22 × 45 cm carton of 0.071 m³ and 6 kg gross. A mixed load with chairs or other models reduces the count - send the split you plan and we will calculate it.
 
 ## 8D Zero Gravity Foldable Shiatsu Massage Chair
 
@@ -1368,6 +1417,10 @@ Style | modern
 Massage area | Neck Back Shoulder Waist Buttock
 Power Source | Plug-In
 Size | 117 × 72 × 77 cm
+Carton size | 117 × 72 × 77 cm (L × W × H)
+Gross weight | 52 kg per carton
+Carton volume | 0.649 m³ per unit
+Loading | 104 units per 40HQ at 68 m³ usable, single model - a mixed load will differ
 ## Product Highlights
 - Zero gravity design: the reclining structure supports a more relaxed seated position during massage sessions.
 - 8D roller massage: multi-point rollers cover the body with focused work on the shoulders and buttocks.
@@ -1378,63 +1431,32 @@ Size | 117 × 72 × 77 cm
 ## Wholesale supply for distributors, importers and private label brands
 8D Zero Gravity Foldable Shiatsu Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$176 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
-OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
+OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. If you check the paperwork before an order, the CE directives a massage chair has to meet are listed model by model in our guide. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
 See the full range of massage chairs · Request a wholesale quotation
+This model carries the 8D label. 4D vs 8D massage chair: what the numbers actually mean explains what that label does and does not define.
 ## Related models
 - 8D Zero Gravity Shiatsu Roller Chair
 - 4D Full Body SL Track Chair
 - Electric Full Body Massage Chair
 FAQ
-## Massage Chair Questions & Answers
+## 8D Zero Gravity Foldable Shiatsu Massage Chair: questions buyers ask
 After reviewing the above, you may have some questions. We’re happy to assist, but the answer you’re looking for might be below:
-What are 3D massage rollers?
-The rollers move up & down, side to side, and in & out.
-What are 4D massage rollers?
-The rollers move up & down, side to side, and in & out, and the speed of the in & out motion can be adjusted in some programmes.
-What are fixed rollers?
-Fixed rollers means the chair has eight ABS plastic rollers fixed at the back, rolling and kneading.
-What is an SL track?
-An SL track means the massage rollers ride on a guide shaped like an “SL”. This allows the rollers to start around the neck and travel down to the buttocks. The rollers are movable up and down and left to right, and can knead, roll, perform shiatsu, scrape, knock and tap.
-What is body scanning?
-Body scanning lets the chair measure the user’s body to determine the optimal massage areas. Since every person has a unique body shape, this technology ensures the massage is tailored to the individual, giving a more effective and personalised experience.
-What is zero gravity?
-Zero gravity is a seating position that raises the legs to or above heart level, reducing pressure on the spine and creating a relaxed, weightless sensation. It is designed to minimise back stress and is also believed to improve blood circulation, making the massage more comfortable.
-What is a space saver or wall hugger?
-A space saver or wall hugger design lets the chair recline without needing much room behind it, so it can sit close to the wall while fully reclined. The exact clearance varies by model, so check the requirement for the specific chair.
-What is the healthcare test feature in a massage chair?
-This feature measures vital signs such as blood pressure, blood oxygen level and heart rate during the massage. The readings are useful reference information, but they are not a substitute for professional medical advice.
-What is the electric legrest in a massage chair?
-The electric legrest is a motorised section that raises and adjusts the position of the legs for comfort during the massage. It is controlled with buttons or a remote and offers several reclining angles.
-What is the manual legrest stretch in a massage chair?
-The manual legrest stretch lets the user extend the legrest manually to create a longer, more stretched-out position. It adds leg stretch and support to the overall massage.
-
-URL: https://lemesy.com/4d-massage-chair.html
-
-# 4D Massage Chairs - five models from US$210 FOB
-
-Home / Products / 4D Massage Chairs
-LEMESY makes five 4D massage chairs for wholesale buyers, from US$210 to US$488 per unit FOB, with a minimum order of one unit per model and 15-20 days production after the deposit. The range covers an SL track body, a 180 degree zero gravity recliner, leather upholstery and a shiatsu programme. All five carry CE and RoHS test documentation and can be produced under your own brand.
-Key facts:
-- Models in range: 5 (leather, full body, SL track, 180 degree zero gravity, shiatsu)
-- Price: US$210 to US$488 per unit FOB, tiered by quantity
-- Minimum order: 1 unit per model; 2 units on the leather model
-- Lead time: 15-20 days after deposit; 25-35 days for customised orders
-- Certification: CE and RoHS test documentation for this product line; ISO 9001:2015 quality management system at the factory
-- Customisation: OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould
-- Models in this collection: Luxury 4D Leather Massage Chair (US$210, MOQ 2), Trending 4D Full Body Massage Chair (US$235), 4D Full Body Massage Chair Zero Gravity SL Track (US$379), Luxury 4D Zero Gravity Massage Chair with 180 degree Reclining (US$420), Luxury 4D Shiatsu Massage Chair (US$488)
-What makes a massage chair 4D: 2D moves rollers up and down and side to side; 3D adds depth into the back; the fourth dimension is variation in that depth over time, so the rollers change speed and pressure through a programme rather than holding one fixed depth. "4D" is a trade name rather than an industry standard, and it is the term retail customers and importers search for.
-
-URL: https://lemesy.com/wholesale-massage-chairs.html
-
-# Wholesale Massage Chairs - 14 models from US$138 FOB, MOQ 1 unit per model
-
-Home / Products / Massage Chairs / Wholesale
-
-LEMESY supplies fourteen massage chair models for wholesale buyers, from US$138 to US$488 per unit FOB, with a minimum order of one unit per model and 15-20 days production after the deposit. The minimum applies per model rather than per order, so buyers can mix models in a first shipment. Payment is 30% deposit and 70% before shipment by T/T, released against a bill of lading copy and a pre-shipment inspection.
-
-Price bands: four models at US$138-199, seven at US$200-261, three at US$379-488. All prices are per unit, FOB, indicative and tiered by quantity; freight, insurance, duties and destination charges are quoted separately.
-
-Certification: ISO 9001:2015 under certificate GXLH41025Q11354R0M, CE test documentation (EMC 2014/30/EU and, where applicable, LVD 2014/35/EU) and RoHS 2011/65/EU documentation, held per product line. No UL 1647 listing, ETL mark or cUL mark is held on the current range.
+How many 8D Zero Gravity Foldable Shiatsu Massage Chair units can be loaded in one 40HQ?
+104 units per 40HQ when the container carries this model only, at 68 m³ usable and 0.649 m³ per carton. A mixed load will be lower; tell us the mix and we will work out the exact figure.
+What is the shipping carton size and weight for this chair?
+Carton: 117 × 72 × 77 cm (L × W × H). Gross weight 52 kg and volume 0.649 m³ per unit. Use these for freight quotes and warehouse planning.
+Which certifications come with the 8D Zero Gravity Foldable Shiatsu Massage Chair?
+CE test documentation covering EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU. Documents are issued per model, so the report you receive names this chair. The factory is ISO 9001:2015 certified under GXLH41025Q11354R0M.
+What is the rated power of the 8D Zero Gravity Foldable Shiatsu Massage Chair?
+90 W. It runs from a plug-in supply; confirm the plug type and voltage for your market when you ask for a quotation.
+How much do I need to order, and how long does production take?
+The minimum order is 1 unit, and pricing steps down with volume: US$199 at 1-99, US$189 at 100-199, US$179 at 200-499, US$176 from 500 units. Production is 15-20 days after the deposit, or 25-35 days when the order is customised.
+Do you ship samples before a bulk order?
+Yes - a single chair can be sent ahead of the container order so you can inspect the build and controls before the first production run.
+How do payment and freight work on an order?
+30% deposit, 70% before shipment, by T/T. We quote FOB, CIF or EXW depending on your preference, and can ship by courier, air or sea, LCL or FCL.
+Do you offer OEM and ODM on this model?
+Both. OEM changes logo, colour, material and packaging; ODM goes further into appearance, function and private tooling. CE and RoHS test documentation is held per product line, and the quality system is ISO 9001:2015 (certificate GXLH41025Q11354R0M).
 
 # Guides and articles
 
@@ -1521,7 +1543,7 @@ Home / Blog / How many chairs fit in a 40HQ
 BUYER GUIDE · 12 MIN READ
 # How Many Massage Chairs Fit in a 40HQ (And How to Work Out Freight per Unit)
 Buyers ask this expecting a number and get a range from 50 to 130, from suppliers who are all telling the truth about different chairs. The count is not a property of the container. It is a property of the carton, and the carton is where the money is. This is the arithmetic, with the assumptions written down so you can substitute your own.
-Updated 9 December 2026 · LEMESY engineering and export team
+Updated 21 December 2026 · LEMESY engineering and export team
 ## 1. There is no single number, and any supplier who gives you one is guessing
 A 40HQ is about 76 cubic metres inside. A full-size massage chair might ship in a carton of 0.75 m³ or 1.05 m³ - and that 0.30 m³ difference, which is invisible in a product photo, moves the count from roughly 90 chairs to roughly 64. Same container, same freight invoice, 40% more units in one case.
 That is why “how many fit” has no answer until you have a carton dimension. What does have an answer is the method, and the method takes about five minutes.
@@ -1561,6 +1583,25 @@ Carton volume | Units in 68 m³ | Freight per unit at US$2,000 | At US$3,000
 0.90 m³ | 75 | US$26.67 | US$40.00
 1.05 m³ | 64 | US$31.25 | US$46.88
 Read the 0.75 and 1.05 rows against each other. The carton difference alone is US$9.03 per unit at a US$2,000 freight - on a chair sold at US$250 that is 3.6% of the price, gone, for packaging the buyer never sees.
+### What this works out to on our own chairs
+Below are the packed carton dimensions for every massage chair we currently build, measured on the carton at the plant rather than on the showroom floor. Carton volume runs from 0.649 m³ to 1.337 m³, which is the difference between 104 and 50 chairs in the same 40HQ - a factor of two, on products that look comparable in a catalogue.
+Model | Model no. | Carton, cm | Carton volume | Gross weight | 40HQ units
+8D Zero Gravity Foldable Shiatsu | Q1 | 117 × 72 × 77 | 0.649 m³ | 52 kg | 104
+Luxury 4D Leather | A4 | 117 × 72 × 77 | 0.649 m³ | 52 kg | 104
+OEM Multifunctional | - | 135 × 64 × 84 | 0.726 m³ | 18.5 kg | 93
+8D Zero Gravity Electric | Q8 | 120 × 80 × 77 | 0.739 m³ | 75 kg | 91
+8D Zero Gravity Shiatsu Roller | A5 | 115 × 75 × 100 | 0.863 m³ | 65 kg | 78
+Zero Gravity Full Body | Q3 | 117 × 74 × 106 | 0.918 m³ | 70 kg | 74
+8D Zero Gravity, Vibration + Heat | - | 119 × 74 × 105 | 0.925 m³ | 66 kg | 73
+4D Full Body, Zero Gravity SL | Q6 | 124 × 76 × 105 | 0.990 m³ | 81 kg | 68
+4D Full Body | A171 | 117 × 80 × 111 | 1.039 m³ | 62 kg | 65
+8D Zero Gravity SL Track | - | 117 × 80 × 111 | 1.039 m³ | 62 kg | 65
+Luxury 4D Zero Gravity, 180° | K9 | 123 × 81 × 124 | 1.235 m³ | 68 kg | 55
+8D Full Body, Zero Gravity Leather | - | 124 × 85 × 125 | 1.317 m³ | 66 kg | 51
+Electric Full Body, SL Track | A174 | 124 × 85 × 125 | 1.317 m³ | 66 kg | 51
+Luxury 4D Shiatsu | F8 | 132 × 83 × 122 | 1.337 m³ | 92 kg | 50
+Two things are worth reading out of that table. Every one of these products is volume-limited, not weight-limited : the heaviest load any single model produces is about 6.8 t against a payload allowance of roughly 26 t, so weight never binds and a lighter carton does not buy you more units. And the spread is carried by carton geometry, not by price: our US$261 chair ships in a 1.317 m³ carton while the US$379 chair ships in 0.990 m³, so the cheaper chair is the more expensive one to move. Packaging, not price tag, decides what the container holds.
+Freight per unit follows directly: at US$2,000 per 40HQ the 0.649 m³ carton carries US$19.23 per chair and the 1.337 m³ carton carries US$40.00. That is the number to put next to the FOB price when you compare two quotes.
 ## 7. The charges that do not scale with quantity
 Ocean freight is the visible number, but a container also carries charges that are the same whether it holds 40 units or 90: export documentation, terminal handling at both ends, customs clearance, trucking to and from the port, and the fixed part of an inspection. Using US$900 of fixed charges as an illustration:
 Units in the container | Ocean freight per unit | Freight plus fixed charges per unit
@@ -1683,6 +1724,76 @@ Request certificates → See certification overview →
 - Quality and certification documentation
 - Massage chairs: full range
 - Ask for model-specific documents
+- All buying guides
+
+## What Moves a Massage Chair Price: US$138 to US$488 from One Factory
+
+URL: https://lemesy.com/blog-massage-chair-price-factors.html
+
+Home / Blog / What moves a massage chair price
+BUYER GUIDE · 12 MIN READ
+# What Moves a Massage Chair Price: US$138 to US$488 from One Factory
+Two chairs in our range look similar on a catalogue page and differ by US$400. The difference is not the 4D or 8D label: it is the mechanism, the track, the motors, the upholstery and the number of parts that move. Below, all fourteen models are priced, and each step in price is matched to what it actually buys, so a quotation can be read line by line.
+Updated 22 December 2026 · LEMESY engineering team
+## 1. The whole range, priced
+All fourteen models below are built at the same plant in Fu’an, so the prices are comparable with each other in a way that prices from different suppliers never are. Figures are FOB, indicative, and tiered by quantity. “First tier” is what a single unit or a small trial order costs; “lowest tier” is the last band in the ladder, which on most models needs 500 units or more - and it is the number this site quotes as “from”. Model names link to the full specification, carton data and loading figure.
+Model | First tier | Lowest tier | Drop | MOQ | Per 40HQ
+Trending 4D Full Body | US$260 | US$235 | 10% | 1 | 65
+8D Full Body Zero Gravity Leather | US$290 | US$240 | 17% | 2 | 51
+8D Zero Gravity Electric Full Body | US$263 | US$227 | 14% | 2 | 91
+Zero Gravity Full Body | US$265 | US$199 | 25% | 2 | 74
+8D Zero Gravity SL Track | US$260 | US$235 | 10% | 1 | 65
+8D Zero Gravity Full Body, Vibration & Hot Compress | US$273 | US$200 | 27% | 1 | 73
+Electric Full Body | US$261-410 | US$261-410 | - | 1 | 51
+Luxury 4D Leather | US$245 | US$210 | 14% | 2 | 104
+Luxury 4D Shiatsu | US$539 | US$488 | 9% | 1 | 50
+8D Zero Gravity Shiatsu Roller | US$252 | US$178 | 29% | 1 | 78
+4D Full Body Zero Gravity SL Track | US$430 | US$379 | 12% | 1 | 68
+OEM Multifunctional | US$170 | US$138 | 19% | 1 | 93
+Luxury 4D Zero Gravity, 180° Reclining | US$450 | US$420 | 7% | 1 | 55
+8D Zero Gravity Foldable Shiatsu | US$199 | US$176 | 12% | 1 | 104
+Read the last three columns before the first two. MOQ and units per container decide what a chair costs to land, and they vary more than the price does: 50 units per 40HQ against 104 is a difference of one full container for the same order quantity.
+## 2. The label does not set the price
+In our range the cheapest chair labelled 4D sells at US$210 and the most expensive at US$488. Chairs labelled 8D run from US$176 to US$240. The two bands overlap: an 8D chair at US$240 costs more than a 4D chair at US$210, and the most expensive chair in the range is labelled 4D - which is the clearest evidence that the number in the name is not what the buyer pays for.
+The reason is that 2D, 3D and 4D describe how the rollers move, and only 4D adds a measurable control - the speed of the in-and-out movement can be adjusted during a programme. Above 4D there is no standards body, no directive and no common definition: each factory sets its own meaning. What the numbers actually mean sets out the whole vocabulary. What does track the price is hardware.
+## 3. What the gap actually buys
+Roller mechanism. The entry models in the range use fixed rollers: a set of rollers on a fixed back, rolling and kneading. Moving to a 3D mechanism adds in-and-out travel on the roller arm; 4D adds a motor that changes the speed of that travel during a session. Each step adds actuators, a controller that can drive them, and assembly time - which is why the mechanism is usually the largest single line in a price difference.
+Track and coverage. An S track follows the curve of the spine from neck to lower back. An SL track continues under the seat to the buttocks, so the same carriage travels further and carries more rollers. SL track against S track shows where the two differ in practice; a longer track is a longer rail, a longer chain and a bigger frame.
+Motors and actuators. A chair with an electric legrest, a powered recline and airbag compression carries several motors and an air pump. Each one is a purchased component with its own failure profile, and each one adds a control channel. Compare an electric legrest with the manual legrest stretch on a cheaper model: same movement, no motor, lower price.
+Airbags, heat and controls. Airbag count and placement, hot compress, voice control, body scanning and a touch panel are the visible features buyers compare on a showroom floor. They are also the easiest to add or remove without changing the frame, which is why two chairs from the same factory can differ by US$150 on features alone.
+Upholstery, padding and frame. Leather against PU, foam density, and the gauge of the steel frame are the parts a photograph cannot show. They matter at the port: a chair that arrives looking right but feels hollow at retail returns more often than one that costs US$30 more to make.
+## 4. What barely moves the price
+On an existing model, the OEM work - your logo on the headrest and control panel, a colour from the available range, retail packaging, a manual in your language - is usually absorbed at volume rather than priced per unit. It changes the order, not the unit cost.
+Where cost does enter is a new mould. ODM means tooling for a shape that is not in the range, plus sampling rounds before production. That is a project cost, amortised over the order, and it belongs in the quotation as a separate line rather than hidden in the unit price. Private label, OEM or ODM sets out which route is which.
+Certification documents are the same story: CE test documentation and RoHS are held per product line, and copies are supplied with the order. What costs money is testing a configuration that has not been tested, which is a conversation to have before the order, not after.
+## 5. Volume tiers are worth 7% to 29%
+The drop between the first and last band in our ladders runs from 7% on the US$450 recliner to 29% on the 8D Shiatsu Roller. The pattern is not a flat discount: it depends on how much of the price is mould amortisation, how much is bought-in components and how much is assembly time, and those proportions differ by model.
+Two practical consequences. First, a supplier who quotes one price and “discount at volume” without a ladder is asking you to guess. Second, the tier you actually qualify for depends on the order, not on the model - so ask for the ladder at your real target quantity before comparing two factories.
+## 6. Freight is decided by the carton, not the chair
+Carton volumes in the range run from 0.649 m³ to 1.337 m³, which is why a 40HQ holds between 50 and 104 units depending on the model. At the same freight rate, the chair in the larger carton carries roughly twice the sea freight per unit of the chair in the smaller one.
+Weight is not the constraint. All fourteen models are volume-limited: even the heaviest full load comes to about 6.8 tonnes against a payload allowance of roughly 26 tonnes, so a container of chairs fills up long before it weighs out. How a 40HQ is loaded works through the arithmetic, and each model page publishes its own carton size, gross weight and loading figure.
+## 7. Reading two quotations side by side
+Four checks will catch most of the difference between two prices that look far apart:
+Check | Why it changes the number
+Same quantity band | A 100-unit price against a 500-unit price is not a supplier comparison
+Same carton specification | Carton size and grade are confirmed per model; a cheaper carton changes the loading figure
+Same Incoterm | FOB, CIF and EXW price different parts of the journey - compare like with like
+Same scope | Accessories, manual language, spare parts box, warranty and payment terms all sit inside or outside the unit price
+Payment terms are the one item buyers forget to normalise: 30% deposit and 70% before shipment is our standard, and a supplier asking for the balance earlier is charging you in cash flow rather than in price. Payment terms on a first order covers the mechanics.
+## 8. Which band fits which channel
+In our range the bands sort by channel rather than by quality. US$138-199 (four models) is volume retail and online: lighter mechanisms, fewer motors, cartons that load 74-104 units per 40HQ. US$200-261 (seven models) is the distributor band: 4D or 8D mechanisms, electric legrest, more airbags, 51-104 units per container. US$379-488 (three models) is showroom and premium retail: leather, larger frames, 50-68 units per container, where the freight per unit is highest and the margin has to carry it.
+None of these is “better”. A US$488 chair in a mass-market channel is dead stock; a US$138 chair on a premium showroom floor does not survive the first comparison.
+## 9. What to send for a price you can compare
+Send the target retail price, the market you sell into, the quantity you are planning and the certification you need. With those four, we shortlist two or three models that fit the band, send the specification and the ladder at your quantity, and quote freight against the real carton data.
+Request a quotation → Compare all 14 models →
+## Related reading
+- 4D vs 8D massage chair: what the numbers actually mean
+- How many massage chairs fit in a 40HQ
+- How minimum order quantity really works
+- Payment terms for a first order from a Chinese factory
+- Private label, OEM or ODM: what the three words mean
+- Warranty and spare parts for importers
+- All 14 massage chairs
 - All buying guides
 
 ## Warranty and Spare Parts for Importers: Agree This Before the Container Ships
@@ -2187,8 +2298,14 @@ URL: https://lemesy.com/compare-4d-vs-8d-massage-chair.html
 COMPARISON
 # 4D vs 8D massage chair: what the numbers actually mean
 2D, 3D and 4D describe how the rollers move. 8D does not. What each term means, why the label does not track price, and the five specifications to compare instead.
-Updated 28 November 2026
+Updated 21 December 2026
 There is no published standard that defines an “8D” massage chair. 2D, 3D and 4D describe measurable differences in how the rollers move. “8D” is a marketing label, and its meaning changes from one factory to the next. The label does not track price either: in our own range a 4D chair sells at US$210 and an 8D chair at US$227, while the most expensive chair we make, at US$488, is labelled 4D.
+## 4D vs 8D at a glance
+| 4D | 8D
+Defined by a standard | Yes - a measurable mechanism: the speed of the in-and-out roller movement can be adjusted | No standards body, no directive, no industry association - the term is set by each supplier
+What it tells the buyer | The rhythm can change during a programme | Whatever the factory decides it means: a longer track, more rollers, a wider range, or nothing mechanical at all
+Price in our 14-chair range | US$210-US$488, 5 models | US$176-US$240, 6 models
+What to ask instead | Is the in-and-out speed adjustable, and in which programmes? | Track length in centimetres, roller count, depth range, airbag count and placement
 ## What 2D, 3D and 4D actually describe
 These three terms describe the movement of the massage mechanism, and they are consistent across the industry. Everything above 4D is where the vocabulary stops being technical.
 Term | Roller movement | Adjustable? | What changes for the user
@@ -2198,7 +2315,7 @@ Term | Roller movement | Adjustable? | What changes for the user
 That is the whole technical ladder. A 4D mechanism is not “one better” than 3D in some abstract way: it adds a control over the speed of one movement. Whether that is worth paying for depends on the programmes built around it.
 ## Where “8D” comes from
 There is no standards body, no directive and no industry association that defines 8D. The term appeared in the Chinese supply market as a way to signal “more than 4D”, and because no definition exists, two factories can both advertise 8D and mean entirely different things - a longer track, more rollers, a wider working range, or nothing mechanical at all.
-We use the label on four of our chairs because buyers search for it and would otherwise assume we had nothing to offer at that level. We do not use it to justify a price. If a supplier quotes you a premium because a chair is 8D, the honest question is: premium over what, measured how?
+We use the label on six of our chairs because buyers search for it and would otherwise assume we had nothing to offer at that level. We do not use it to justify a price. If a supplier quotes you a premium because a chair is 8D, the honest question is: premium over what, measured how?
 ## The label does not track price - our own range is the evidence
 This is easy to test on real products rather than in theory. Six chairs from our current range, sorted by price, with the label each one carries:
 Model, as named on its page | Label | From
@@ -2209,6 +2326,7 @@ Luxury 4D Leather Massage Chair | 4D | US$210
 Luxury 4D Zero Gravity Massage Chair with 180° Reclining | 4D | US$420
 Luxury 4D Shiatsu Massage Chair | 4D | US$488
 Sorted by price the labels do not sort with them: the 4D chair at US$210 sits below the 8D chair at US$227, and the three most expensive chairs in the range are all labelled 4D. If the number were a quality scale, that ordering could not exist. What actually moves the price is the track, the mechanism quality, the number of airbags, the upholstery, the recline range and the control system - not the digit in the model name.
+Across all 14 chairs the pattern holds: the five 4D models run from US$210 to US$488, the six 8D models from US$176 to US$240, and three chairs carry no D label at all. The cheapest chair in the range, the OEM Multifunctional at US$138, carries no label either.
 ## Five specifications to compare instead
 - Track type and length. An SL track follows the neck-to-hip curve and continues under the seat; a short fixed track leaves the neck and hips unworked. Ask for the track length in centimetres.
 - Mechanism and roller count. How many rollers, what they are made of, and what the working width is.
@@ -2228,6 +2346,9 @@ What is the real difference between 3D and 4D? Both move up and down, side to si
 Does a higher number mean a more expensive chair? Not in our range. A 4D chair sells at US$210 and an 8D chair at US$227, and the three most expensive chairs we make - US$379, US$420 and US$488 - are all labelled 4D. Price follows the track, mechanism quality, airbag count, upholstery and controls.
 What should I ask a supplier who advertises 8D? Four things: the track type and length in centimetres, the number of rollers and whether depth is adjustable, the airbag count and placement, and the recline angle with required wall clearance.
 Which mechanism should I buy for my market? Match it to your retail price point rather than to the label. Entry programmes usually start with a 3D or 4D model in the US$178-260 band; above that, the track and upholstery matter more than the mechanism number.
+What is a 4D massage chair? A chair whose rollers move up and down, side to side and in and out, with the speed of the in-and-out movement adjustable during a programme. That adjustable rhythm is what separates 4D from 3D; the rest of the mechanism is the same.
+What does 8D mean on a massage chair? There is no published definition. The label came out of the Chinese supply market to signal “more than 4D”, and because no standard fixes its meaning, two factories can advertise 8D and mean different things. Treat it as a claim to test, not a specification to compare.
+Is an 8D massage chair more expensive? Not by definition. In our range the six 8D-labelled chairs run from US$176 to US$240 and the five 4D-labelled chairs from US$210 to US$488. The cheapest 8D chair costs less than the cheapest 4D.
 ### Compare the actual specifications
 Our 14 chairs run from US$138 to US$488. Every model lists its track, mechanism, airbags and recline range - and we will send the full specification sheet for any model you shortlist.
 See massage chairs → Request specifications →
@@ -2248,7 +2369,7 @@ COMPARISON
 # SL track vs S track vs L track: what the difference means for buyers
 An S track follows the spine to the hips, an L track continues under the seat, an SL track does both. Coverage, cost and what to confirm before ordering.
 Updated 28 November 2026
-An S track follows the curve of the spine from the neck down to the hips. An L track continues past the hips and under the seat, reaching the glutes and upper thighs. An SL track combines both: the S curve at the top, the L extension at the bottom. What a buyer actually feels is how far down the massage reaches.
+An S track follows the curve of the spine from the neck down to the hips. An L track continues past the hips and under the seat, reaching the glutes and upper thighs. An SL track combines both: the S curve at the top, the L extension at the bottom. What a buyer actually feels is how far down the massage reaches. In our own range the eight chairs listed with an SL track run from US$178 to US$539; the six with no track listed run from US$138 to US$273.
 ## The three track shapes
 The track is the guide the rollers ride on. Its shape decides which part of the body the mechanism can reach - and that is a more consequential decision than how many Ds the maker prints on the box.
 Track | Path | Reaches | Typical use
@@ -2295,7 +2416,7 @@ COMPARISON
 # Is zero gravity worth it on a massage chair?
 What zero gravity actually does, when it is worth paying for, when it is not, and the wall-clearance figure to check before you plan a showroom or a container.
 Updated 28 November 2026
-Zero gravity is a reclining position that raises the legs to or above heart level, spreading body weight along the back instead of concentrating it at the hips. It is worth paying for when the chair is used for long sessions or sold into a market that expects the feature. It is not a substitute for a longer track or a better mechanism.
+Zero gravity is a reclining position that raises the legs to or above heart level, spreading body weight along the back instead of concentrating it at the hips. It is worth paying for when the chair is used for long sessions or sold into a market that expects the feature. It is not a substitute for a longer track or a better mechanism. In our range it appears from US$176 upward across 14 chairs that run to US$488, so the feature rarely carries a premium on its own. A 180-degree recline can need 60 cm of clearance behind the chair unless the model is a space saver.
 ## What zero gravity actually is
 It is a seating position, not a technology in its own right. The backrest and legrest move together until the legs sit at or above heart level, which distributes weight along the length of the back rather than loading the hips and lower spine. The sensation most people describe is weightlessness - the position, not the massage, produces it.
 That definition matters commercially, because it tells you what you are buying: a recline geometry. Two chairs can both say “zero gravity” and feel very different, depending on the angle the backrest reaches and whether the legrest rises with it or separately.
@@ -2342,24 +2463,28 @@ Updated 16 December 2026
 Fourteen chairs, one table, and one price column. The figures are the same indicative FOB ranges published on each product page: they move with quantity band, carton specification and destination, so read them as the floor and the ceiling of the standard build rather than a quotation. Everything else on the table is fixed - the model number, the mechanism label each model carries, rated power, track, heat, folding, voice control, cabinet size and minimum order. Where a model does not state a value, the cell shows a dash rather than a guess.
 ## The table
 Rows are in the order they appear on the chairs listing. Each model name links to that model’s own page, which carries its full specification and a quotation form.
-Model | Price from
-USD, FOB, indicative | Model no. | Label | Rated power | Track | Heat | Folding | Voice | Product size | MOQ
-8D Zero Gravity SL Track Massage Chair | US$235-260 | - | 8D | 90 W | SL track | Yes | - | - | 117 × 74 × 107 cm | 1 unit
-8D Full Body Massage Chair Zero Gravity Leather | US$240-290 | - | 8D | - | SL track | Yes | - | Yes | - | 2 units
-Zero Gravity Full Body Massage Chair | US$199-265 | Q3 | - | 150 W | - | Yes | - | - | - | 2 units
-Luxury 4D Zero Gravity Massage Chair with 180° Reclining | US$420-450 | K9 | 4D | 120 W | SL track | Yes | - | Yes | 117 × 74 × 108 cm | 1 unit
-Luxury 4D Shiatsu Massage Chair | US$488-539 | F8 | 4D | 120 W | SL track | Yes | Yes | Yes | - | 1 unit
-Luxury 4D Leather Massage Chair | US$210-245 | A4 | 4D | 90 W | - | Yes | - | - | - | 2 units
-8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress | US$200-273 | - | 8D | 90 W | - | Yes | - | - | 119 × 74 × 104.5 cm | 1 unit
-8D Zero Gravity Electric Full Body Massage Chair | US$227-263 | Q8 | 8D | 90 W | - | Yes | Yes | - | - | 2 units
-8D Zero Gravity Shiatsu Roller Massage Chair | US$178-252 | A5 | 8D | 90 W | SL track | Yes | Yes | Yes | - | 1 unit
-4D Full Body Massage Chair Zero Gravity SL Track | US$379-430 | Q6 | - | 120 W | SL track | - | Yes | - | - | 1 unit
-Trending 4D Full Body Massage Chair | US$235-260 | A171 | 4D | 120 W | SL track | Yes | Yes | Yes | 116 × 73 × 109.5 cm | 1 unit
-Electric Full Body Massage Chair | US$261 | A174 | - | 120 W | SL track | Yes | Yes | Yes | - | 1 unit
-8D Zero Gravity Foldable Shiatsu Massage Chair | US$176-199 | Q1 | 8D | 90 W | - | Yes | Yes | Yes | 117 × 72 × 77 cm | 1 unit
-OEM Multifunctional Massage Chair | US$138-170 | - | - | 90 W | - | Yes | Yes | - | 113 × 76 × 69 cm | 1 unit
+Price, size, carton and container count come first; scroll the table sideways for the mechanism details. | | Model | Price from
+USD, FOB, indicative | Product size | Carton size
+cm, L × W × H | Carton
+m³ | 40HQ units
+at 68 m³ | MOQ | Model no. | Label | Rated power | Track | Heat | Folding | Voice
+8D Zero Gravity SL Track Massage Chair | US$235-260 | 117 × 74 × 107 cm | 117 × 80 × 111 | 1.039 | 65 | 1 unit | - | 8D | 90 W | SL track | Yes | - | -
+8D Full Body Massage Chair Zero Gravity Leather | US$240-290 | - | 124 × 85 × 125 | 1.317 | 51 | 2 units | - | 8D | - | SL track | Yes | - | Yes
+Zero Gravity Full Body Massage Chair | US$199-265 | - | 117 × 74 × 106 | 0.918 | 74 | 2 units | Q3 | - | 150 W | - | Yes | - | -
+Luxury 4D Zero Gravity Massage Chair with 180° Reclining | US$420-450 | 117 × 74 × 108 cm | 123 × 81 × 124 | 1.235 | 55 | 1 unit | K9 | 4D | 120 W | SL track | Yes | - | Yes
+Luxury 4D Shiatsu Massage Chair | US$488-539 | - | 132 × 83 × 122 | 1.337 | 50 | 1 unit | F8 | 4D | 120 W | SL track | Yes | Yes | Yes
+Luxury 4D Leather Massage Chair | US$210-245 | - | 117 × 72 × 77 | 0.649 | 104 | 2 units | A4 | 4D | 90 W | - | Yes | - | -
+8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress | US$200-273 | 119 × 74 × 104.5 cm | 119 × 74 × 105 | 0.925 | 73 | 1 unit | - | 8D | 90 W | - | Yes | - | -
+8D Zero Gravity Electric Full Body Massage Chair | US$227-263 | - | 120 × 80 × 77 | 0.739 | 91 | 2 units | Q8 | 8D | 90 W | - | Yes | Yes | -
+8D Zero Gravity Shiatsu Roller Massage Chair | US$178-252 | - | 115 × 75 × 100 | 0.863 | 78 | 1 unit | A5 | 8D | 90 W | SL track | Yes | Yes | Yes
+4D Full Body Massage Chair Zero Gravity SL Track | US$379-430 | - | 124 × 76 × 105 | 0.990 | 68 | 1 unit | Q6 | - | 120 W | SL track | - | Yes | -
+Trending 4D Full Body Massage Chair | US$235-260 | 116 × 73 × 109.5 cm | 117 × 80 × 111 | 1.039 | 65 | 1 unit | A171 | 4D | 120 W | SL track | Yes | Yes | Yes
+Electric Full Body Massage Chair | US$261 | - | 124 × 85 × 125 | 1.317 | 51 | 1 unit | A174 | - | 120 W | SL track | Yes | Yes | Yes
+8D Zero Gravity Foldable Shiatsu Massage Chair | US$176-199 | 117 × 72 × 77 cm | 117 × 72 × 77 | 0.649 | 104 | 1 unit | Q1 | 8D | 90 W | - | Yes | Yes | Yes
+OEM Multifunctional Massage Chair | US$138-170 | 113 × 76 × 69 cm | 135 × 64 × 84 | 0.726 | 93 | 1 unit | - | - | 90 W | - | Yes | Yes | -
+Carton figures are per unit, measured on the packed carton rather than on the chair. 40HQ counts divide 68 m³ of usable volume by the carton volume and round down; a mixed container loads fewer. Carton data supplied by the factory, December 2026.
 ## How to read this table
-A dash means the model’s own listing does not state it . It does not mean the chair lacks the feature. Our listings came from marketplace data with uneven fields, and we would rather show a gap than invent a number to fill it. If a dash sits on a value your decision depends on, ask and we will confirm it in writing for that model.
+A dash means the model’s own listing does not state it . It does not mean the chair lacks the feature. Our listings came from marketplace data with uneven fields, and we would rather show a gap than invent a number to fill it. If a dash sits on a value your decision depends on, ask and we will confirm it in writing for that model. The price column is the lowest tier for each model; what moves a massage chair price shows every band in the ladder and what the gap buys.
 Two more cautions about reading a specification table at all:
 - The label column is a label, not a ranking. 2D, 3D and 4D describe measurable differences in roller movement. Above 4D the vocabulary stops being technical, and two factories can both say 8D and mean different things. See 4D vs 8D: what the numbers actually mean .
 - Rated power is a size signal, not a quality signal. It tells you how much motor and mechanism the chair is built around. Higher is not automatically better; it also means more heat to dissipate and a heavier cabinet.
