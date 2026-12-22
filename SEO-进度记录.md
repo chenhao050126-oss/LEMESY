@@ -5,6 +5,44 @@
 
 ---
 
+## 2026-12-22 第二批 · 孤儿文章补链、about 加厚、新长文上线
+
+### 1. 两篇孤儿文章补内链（原来只有 blog.html 一个入口）
+- `blog-massage-chair-warranty-spare-parts.html`：入站 1 → **19**
+  - quality.html 新增「Warranty and spare parts」内容段（1 年电路板口径 + 备件随柜）
+  - chairs.html 供货段、wholesale 支付段 text-link、14 个椅子产品页底部 pdp-note（3 组锚文本轮换）
+- `blog-private-label-oem-odm.html`：入站 1 → **20**
+  - about.html 新段、oem-odm.html、chairs.html、cushions.html、4d-massage-chair.html、14 个产品页 pdp-note
+
+### 2. about.html 加厚：304 词 → 677 词
+新增两节：`What LEMESY manufactures`（厂址、5,000–10,000 m²、51–100 人、2018、六条产品线、14 款椅子 US$138–488、MOQ、ISO 证书号、TÜV 2026-08）与 `How we work with importers and brands`（OEM/ODM、30/70 T/T、FOB/CIF/EXW、15–20 / 25–35 天、保修口径、出口市场）。全部数字取自 factory-facts，未新造数据。
+
+### 3. 新长文：blog-massage-chair-price-factors.html（1,650 词，9 节）
+标题 *What Moves a Massage Chair Price: US$138 to US$488 from One Factory*
+- 14 款全价格表（首档 / 最低档 / 降幅 / MOQ / 40HQ 台数）
+- 论证「4D/8D 标签不决定价格」：4D US$210–488（5 款）、8D US$176–240（6 款），与 compare-4d-vs-8d 页口径一致
+- 价格真正买到的：滚轮机构、轨道长度、电机/气泵、气囊与加热、面料与车架
+- 几乎不影响价格的：logo/颜色/包装/说明书；ODM 开模才是成本项
+- 阶梯降幅 7%–29%；箱规 0.649–1.337 m³ → 40HQ 装 50–104 台，全部是体积限制（满载约 6.8 t vs 载重约 26 t）
+- 两价并排看报价的四项对齐；三个价格带对应渠道（138–199 / 200–261 / 379–488，与 wholesale 页一致）
+- 入站：blog.html 卡片（置顶第二）、chairs、comparison、wholesale、4d-massage-chair 五处
+- llms.txt 已加条目，llms-full.txt 已重建（14 篇，46,083 词）
+
+### 4. 价格口径统一（重要）
+全站「From US$…」用的是**最低档（阶梯顶端）**价格，不是首档。新文章按此口径写，并在正文点明这一点，避免与 chairs / factory-facts / compare 页打架。
+- 4D 标签：US$210–488（5 款）；8D 标签：US$176–240（6 款）
+- 三档：138–199（4 款）/ 200–261（7 款）/ 379–488（3 款）
+
+### 发布
+提交 `a59ff50`（内容）、`bfe9527`（sitemap 52 条）；Vercel 生产部署已 aliased；IndexNow 提交 12 个 URL：200 OK
+
+### 明天
+1. 新文章上线后 2–4 周看 GSC 是否有展现；先别改它
+2. 还剩：继续长文（可写「air freight vs sea freight」「pre-shipment inspection checklist」）
+3. 站外仍是唯一瓶颈（目录站、LinkedIn、视频）
+
+---
+
 ## 2026-12-22（周二）· 三件事落地：CE 内链、椅子页 FAQ 换血、靠垫词族
 
 ### 1. CE 认证指南补内链（9 页 → 27 页）
