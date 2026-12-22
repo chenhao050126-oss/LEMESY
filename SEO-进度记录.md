@@ -5,6 +5,43 @@
 
 ---
 
+## 2026-12-22（周二）· 三件事落地：CE 内链、椅子页 FAQ 换血、靠垫词族
+
+### 1. CE 认证指南补内链（9 页 → 27 页）
+- 14 个椅子产品页：在供货段落「ISO 9001:2015 quality management system.」后各加一句带链，4 组锚文本轮换（避免 14 条一模一样的锚文本）
+- 另加：quality.html、chairs.html、4d-massage-chair.html、wholesale-massage-chairs.html 各 1 条
+- 该文是全站最接近首页的页（8.8 位）
+
+### 2. 14 个椅子页 FAQ 换成型号专属
+- 原：14 页逐字相同的 10 条通用问答（425 词）
+- 现：每页 7–8 条，全部用该页自己的数据——40HQ 装柜数、外箱尺寸/毛重/体积、展开尺寸、额定功率、MOQ 与阶梯价、交期、付款与运输、样品、OEM/ODM、认证
+- 实测：14 页两两相似度 **76.1% → 51.2%**（最高 88.3% → 71.9%）；正文平均词数 1074 → 1063（基本持平，但独有内容从约 650 词升到约 1000 词）
+- FAQPage JSON-LD 全部按可见文本重建，14 页逐条比对一致
+- 通用 10 条搬到 `chairs.html` 新增小节「Massage chair terms explained」，chairs.html 的 FAQPage 从 5 条变 15 条（顺带修了旧 schema 里把 `&ndash;` 当文本写的问题）
+
+### 3. 靠垫页补词族
+- `product-seat-massage-cushion.html` 新增段落「A massage seat cushion for office chairs, sofas and home seating」（165×50 cm、折叠 75×44×21、USB 充电 12V/3A）
+- 新增 3 条问答，其中一条正面回答「Is this an ergonomic seat cushion or a massage cushion?」——写明它是按摩坐垫、不是矫形/姿势矫正垫
+- 依据：阿里原始标题是「Seat Massage Cushion Full Body Neck Head Waist Body Vibration Roller Massage Pad」，没有 ergonomic；所以只用问答覆盖该词，不做设计宣称
+- 该页 FAQ 7 → 10 条，schema 同步
+
+### 发布
+- 提交 `1a115e4` / `1263a41` / `1794512` / `14c4543` / `7cf3614`
+- Vercel 生产部署完成并 aliased 到 lemesy.com（首两批）
+- IndexNow 提交今天改动的 19 个 URL：200 OK
+
+### 发现的两个数据疑点（待工厂确认，我没动）
+1. `product-oem-multifunctional-chair.html` 毛重 **18.5 kg**，其余 13 款是 52–92 kg —— 不像按摩椅，可能是别的品类或填错
+2. `product-zero-gravity-shiatsu-chair.html` 的 Size 与纸箱尺寸完全相同（117×72×77）—— 疑似把箱规填进了展开尺寸，所以该页没写「展开尺寸」问答
+
+### 明天
+1. 两个孤儿博客补内链：blog-massage-chair-warranty-spare-parts、blog-private-label-oem-odm
+2. about.html 只有 280 词，偏薄
+3. 继续信息型长文
+4. 站外仍是唯一瓶颈（目录站、LinkedIn、视频），只能用户做
+
+---
+
 ## 明天从这里开始（12-22）· 12-21 收工版
 
 ### 12-21 已完成，明天不用重做
