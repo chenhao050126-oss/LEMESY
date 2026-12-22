@@ -533,20 +533,21 @@ See the full range of massage chairs · Request a wholesale quotation
 - Infrared Massage Mat
 - 8D Zero Gravity Massage Chair
 FAQ
-## Questions buyers ask about this model
-What is the minimum order quantity and price for this model?
-Can it be produced under our own brand?
-Yes. Logo and branding, colour and material options, packaging design, and function or programme settings are all handled under OEM. If you need a different shape, size or function, that becomes an ODM project - send us the requirement and we will confirm the route.
-Which certifications are available for this product?
-This model is covered by CE documentation for EMC Directive 2014/30/EU and RoHS 2011/65/EU. Test reports are issued per model, so ask us for the numbers that apply to the exact SKU and destination you are ordering for.
-What is the lead time and how is it shipped?
-Standard orders ship 15-20 days after the deposit is received; customized orders take 25-35 days, with a schedule confirmed per order. Shipping options are express courier (DHL, FedEx) for samples and small batches, air freight for urgent orders, and sea freight FCL or LCL for volume.
-Does it run on battery or mains power?
-Both. The boot is plug-in with an internal lithium battery pack, so it can run while charging or untethered. Tell us the destination market and we confirm the plug type, voltage and cord configuration before the order is placed - a unit tested for the EU is not automatically the right configuration for a 110 V market.
-Can we test one set before committing to a container?
-Yes. Sample sets ship before a bulk order, normally by express courier, so you can check the fit and the eight-chamber compression sequence. Small batches follow by air freight and volume orders by sea, FCL or LCL.
-How are the boots packed and labelled?
-Master carton quantity, carton dimensions and barcode format are confirmed in the quotation, so you can calculate container loading before you commit. Retail cartons, rating labels and manuals are produced to your artwork and language as part of the OEM scope.
+## Air Compression Wellness Boot - buyer questions
+How many units of the Air Compression Wellness Boot fit in a 40HQ?
+A single-model load takes 2,040 units in a 40HQ, on 68 m³ of usable space and a 0.033 m³ carton (43 × 31 × 25 cm, 2.6 kg gross). Mixed models lower the count; send the split and we will work out the load.
+What are the carton dimensions and weight for this model?
+Carton: 43 × 31 × 25 cm (L × W × H), 2.6 kg gross, 0.033 m³ per unit. Those are the figures to give a forwarder for a freight quote, and to check rack space at your end.
+What is the MOQ, price and lead time for the Air Compression Wellness Boot?
+MOQ is 5 units, and a sample can ship before a bulk order. Tiered pricing: US$51.00 at 5-9 units, US$49.00 at 10-49 units, US$47.00 at 50-99 units, US$45.00 from 100 units. Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+Can a single unit be sent as a sample first?
+Yes. A sample ships before a bulk order so the build, controls and finish can be checked before you commit to volume; the 5 units MOQ applies to the bulk order.
+Can the Air Compression Wellness Boot be produced under our own brand?
+Yes. OEM covers logo, colour, material and packaging on this model; ODM adds a new appearance, function development and a private mould. Product lines carry CE and RoHS test documentation, and the factory works to ISO 9001:2015 (certificate GXLH41025Q11354R0M).
+Which certification covers the Air Compression Wellness Boot?
+CE documentation under EMC Directive 2014/30/EU, plus RoHS Directive 2011/65/EU. Reports are issued per model and per voltage configuration, so the documents you receive name this product; ask us for the numbers that apply.
+Can the boots run without mains power?
+Yes. The boot is plug-in with an internal lithium battery, so it can run while charging or untethered. Eight chambers inflate in sequence from foot to thigh, with timing set on the control; confirm the plug type for your market with the quotation.
 
 ## 8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress
 
@@ -739,20 +740,21 @@ See the full range of massage chairs · Request a wholesale quotation
 - Seat Massage Cushion
 - 8D Zero Gravity Massage Chair
 FAQ
-## Questions buyers ask about this model
-What is the minimum order quantity and price for this model?
-Can it be produced under our own brand?
-Yes. Logo and branding, colour and material options, packaging design, and function or programme settings are all handled under OEM. If you need a different shape, size or function, that becomes an ODM project - send us the requirement and we will confirm the route.
-Which certifications are available for this product?
-This model is covered by CE documentation for EMC Directive 2014/30/EU and RoHS 2011/65/EU. Test reports are issued per model and per voltage configuration, so ask us for the numbers that apply to the exact SKU you are ordering.
-What is the lead time and how is it shipped?
-Standard orders ship 15-20 days after the deposit is received; customized orders take 25-35 days, with a schedule confirmed per order. Shipping options are express courier (DHL, FedEx) for samples and small batches, air freight for urgent orders, and sea freight FCL or LCL for volume.
-Can you build a version for our market's voltage?
-Voltage, plug type and cord are confirmed per destination before production - send us the country and we confirm the configuration in the quotation. Because testing follows the configuration, the report that covers a 220-240 V build does not automatically cover a 110 V one.
-Can this ship in the same container as massage chairs?
-Yes. Mixed models in one shipment are common for first orders, and the MOQ applies per model rather than per order. Send the full list and we confirm loading against the actual carton data.
-What do you need from us to quote freight?
-The destination port or city, the quantity per model, and whether you want FOB, CIF or EXW. Carton dimensions and gross weight come with the quotation, so freight is compared on real loading rather than per-unit price alone.
+## Foot & Calf Massager - buyer questions
+How many units of the Foot & Calf Massager fit in a 40HQ?
+A single-model load takes 374 units in a 40HQ, on 68 m³ of usable space and a 0.181 m³ carton (55 × 55 × 60 cm, 20 kg gross). Mixed models lower the count; send the split and we will work out the load.
+What are the carton dimensions and weight for this model?
+Carton: 55 × 55 × 60 cm (L × W × H), 20 kg gross, 0.181 m³ per unit. Those are the figures to give a forwarder for a freight quote, and to check rack space at your end.
+What is the MOQ, price and lead time for the Foot & Calf Massager?
+MOQ is 5 units, and a sample can ship before a bulk order. Tiered pricing: US$160.00 at 5-499 units, US$150.00 at 500-999 units, US$140.00 from 1,000 units. Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+Can a single unit be sent as a sample first?
+Yes. A sample ships before a bulk order so the build, controls and finish can be checked before you commit to volume; the 5 units MOQ applies to the bulk order.
+Can the Foot & Calf Massager be produced under our own brand?
+Yes. OEM covers logo, colour, material and packaging on this model; ODM adds a new appearance, function development and a private mould. Product lines carry CE and RoHS test documentation, and the factory works to ISO 9001:2015 (certificate GXLH41025Q11354R0M).
+Which certification covers the Foot & Calf Massager?
+CE documentation under EMC Directive 2014/30/EU, plus RoHS Directive 2011/65/EU. Reports are issued per model and per voltage configuration, so the documents you receive name this product; ask us for the numbers that apply.
+What does the foot and calf massager actually do?
+Roller kneading, vibration and hot compress across foot, calf and leg, in three modes with a built-in timer. It is built for home and commercial use, which is why it ships in a 55 × 55 × 60 cm carton at 20 kg.
 
 ## Infrared massage mattress — airbag, vibration and stretching
 
@@ -807,20 +809,21 @@ See the full range of massage chairs · Request a wholesale quotation
 - Shiatsu Neck Massage Pillow
 - 8D Zero Gravity Massage Chair
 FAQ
-## Questions buyers ask about this model
-What is the minimum order quantity and price for this model?
-Can it be produced under our own brand?
-Yes. Logo and branding, colour and material options, packaging design, and function or programme settings are all handled under OEM. If you need a different shape, size or function, that becomes an ODM project - send us the requirement and we will confirm the route.
-Which certifications are available for this product?
-This model is covered by CE documentation for EMC Directive 2014/30/EU and RoHS 2011/65/EU. Test reports are issued per model, so ask us for the numbers that apply to the exact SKU and destination you are ordering for.
-What is the lead time and how is it shipped?
-Standard orders ship 15-20 days after the deposit is received; customized orders take 25-35 days, with a schedule confirmed per order. Shipping options are express courier (DHL, FedEx) for samples and small batches, air freight for urgent orders, and sea freight FCL or LCL for volume.
-How much power does the mat draw?
-Rated power is 24 W. That matters in two places: the plug and cord configuration confirmed for your market, and the electrical test report that applies to this model.
-What are the size and weight for freight planning?
-The mat measures 184 × 60 cm, at 3 kg net and 3.3 kg gross. Master carton quantity and carton dimensions are confirmed in the quotation so you can calculate container loading before you commit.
-Can the manual and retail carton be in our language?
-Yes. Manuals, retail cartons and rating labels are produced to your artwork and language as part of the OEM scope. Changes to shape, function or a private mould move the project to ODM.
+## Infrared massage mattress - buyer questions
+How many units of the Infrared massage mattress fit in a 40HQ?
+A single-model load takes 1,850 units in a 40HQ, on 68 m³ of usable space and a 0.037 m³ carton (50 × 21 × 35 cm, 4.2 kg gross). Mixed models lower the count; send the split and we will work out the load.
+What are the carton dimensions and weight for this model?
+Carton: 50 × 21 × 35 cm (L × W × H), 4.2 kg gross, 0.037 m³ per unit. Those are the figures to give a forwarder for a freight quote, and to check rack space at your end.
+What is the MOQ, price and lead time for the Infrared massage mattress?
+MOQ is 2 units, and a sample can ship before a bulk order. Tiered pricing: US$29 at 2-99 units, US$28 at 100-999 units, US$26 at 1,000-4,998 units, US$21.40 from 4,999 units. Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+Can a single unit be sent as a sample first?
+Yes. A sample ships before a bulk order so the build, controls and finish can be checked before you commit to volume; the 2 units MOQ applies to the bulk order.
+Can the Infrared massage mattress be produced under our own brand?
+Yes. OEM covers logo, colour, material and packaging on this model; ODM adds a new appearance, function development and a private mould. Product lines carry CE and RoHS test documentation, and the factory works to ISO 9001:2015 (certificate GXLH41025Q11354R0M).
+Which certification covers the Infrared massage mattress?
+CE documentation under EMC Directive 2014/30/EU, plus RoHS Directive 2011/65/EU. Reports are issued per model and per voltage configuration, so the documents you receive name this product; ask us for the numbers that apply.
+How many massage heads does the mat have, and what do they cover?
+16 heads over the neck, back, shoulder, waist and buttock, with airbag pressure, vibration, stretching and infrared physiotherapy. The mat is 184 × 60 cm, 24 W, in mesh, flannel and ABS.
 
 ## Luxury 4D Leather Massage Chair
 
@@ -1152,20 +1155,21 @@ See the full range of massage chairs · Request a wholesale quotation
 - Foot & Calf Massager
 - 8D Zero Gravity Massage Chair
 FAQ
-## Questions buyers ask about this model
-What is the minimum order quantity and price for this model?
-Can it be produced under our own brand?
-Yes. Logo and branding, colour and material options, packaging design, and function or programme settings are all handled under OEM. If you need a different shape, size or function, that becomes an ODM project - send us the requirement and we will confirm the route.
-Which certifications are available for this product?
-This model is covered by CE documentation for LVD Directive 2014/35/EU and RoHS 2011/65/EU. Test reports are issued per model, so ask us for the numbers that apply to the exact SKU and destination you are ordering for.
-What is the lead time and how is it shipped?
-Standard orders ship 15-20 days after the deposit is received; customized orders take 25-35 days, with a schedule confirmed per order. Shipping options are express courier (DHL, FedEx) for samples and small batches, air freight for urgent orders, and sea freight FCL or LCL for volume.
-How long does it run before it stops?
-The P3 runs a 15-minute working cycle with panel key control and a built-in timer, at 380 × 140 × 260 mm and 1.16 kg net.
-Can we customise the colour at low volume?
-Colour customisation is handled under ODM, so it carries its own minimum. Standard colours ship from the MOQ of 5 units; tell us the target colour and we confirm the ODM minimum before you commit.
-Does the retail box carry our brand and language?
-Yes. Logo, retail carton and manual are part of the OEM scope and produced to your artwork and language, alongside the rating label required for your market.
+## Shiatsu Neck Massage Pillow P3 - buyer questions
+How many units of the Shiatsu Neck Massage Pillow P3 fit in a 40HQ?
+A single-model load takes 4,916 units in a 40HQ, on 68 m³ of usable space and a 0.014 m³ carton (38 × 14 × 26 cm, 2.2 kg gross). Mixed models lower the count; send the split and we will work out the load.
+What are the carton dimensions and weight for this model?
+Carton: 38 × 14 × 26 cm (L × W × H), 2.2 kg gross, 0.014 m³ per unit. Those are the figures to give a forwarder for a freight quote, and to check rack space at your end.
+What is the MOQ, price and lead time for the Shiatsu Neck Massage Pillow P3?
+MOQ is 5 units, and a sample can ship before a bulk order. Tiered pricing: US$14.00 at 5-499 units, US$13.00 at 500-2,999 units, US$12.00 at 3,000-4,999 units, US$11.50 from 5,000 units. Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+Can a single unit be sent as a sample first?
+Yes. A sample ships before a bulk order so the build, controls and finish can be checked before you commit to volume; the 5 units MOQ applies to the bulk order.
+Can the Shiatsu Neck Massage Pillow P3 be produced under our own brand?
+Yes. OEM covers logo, colour, material and packaging on this model; ODM adds a new appearance, function development and a private mould. Product lines carry CE and RoHS test documentation, and the factory works to ISO 9001:2015 (certificate GXLH41025Q11354R0M).
+Which certification covers the Shiatsu Neck Massage Pillow P3?
+CE documentation under LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU. Reports are issued per model and per voltage configuration, so the documents you receive name this product; ask us for the numbers that apply.
+How long is a session, and how is it started?
+15 minutes per cycle on a built-in timer, started from the panel keys. Shiatsu kneading covers the neck, back and waist, and the cycle stops on its own at the end. The unit is 380 × 140 × 260 mm at 1.16 kg net.
 
 ## OEM Multifunctional Massage Chair
 
@@ -1460,6 +1464,63 @@ Both. OEM changes logo, colour, material and packaging; ODM goes further into ap
 
 # Guides and articles
 
+## Air Freight or Sea Freight? How to Move a Massage Chair Order
+
+URL: https://lemesy.com/blog-air-freight-vs-sea-freight.html
+
+Home / Blog / Air freight or sea freight for massage chairs
+BUYER GUIDE · 9 MIN READ
+# Air Freight or Sea Freight? How to Move a Massage Chair Order
+Air freight bills a massage chair on the volume of its carton, not its weight - one 4D chair is 62 kg on a scale and 173 kg chargeable. Here is how to work out which mode fits an order, where the break-even sits, and why a lithium battery changes the paperwork.
+Updated 22 December 2026 · LEMESY engineering team
+## 1. The short answer
+Sea freight moves stock; air freight moves problems. If the order is a container it goes by sea, and the freight is a rounding error next to the FOB price. If what you need is a sample, a replacement for a damaged unit, or a top-up before a retail season, air or courier is the only mode that arrives in time - and it is charged on a number most buyers have never calculated: the volumetric weight of the carton.
+Both modes are available on every model we quote, and most first orders use both: a sample or two by courier, the balance by sea.
+## 2. What air freight actually charges
+Air freight bills the greater of actual weight and volumetric weight. Volumetric weight is the carton’s length × width × height in centimetres divided by a divisor - 6,000 for most air freight, 5,000 for many express couriers. A massage chair is large and light, so the volumetric figure wins by a wide margin.
+Model | Carton (cm) | Gross weight | Chargeable at 6,000
+Luxury 4D Shiatsu | 132 × 83 × 122 | 92 kg | 223 kg
+8D Full Body, Zero Gravity Leather | 124 × 85 × 125 | 66 kg | 220 kg
+Electric Full Body | 124 × 85 × 125 | 66 kg | 220 kg
+Trending 4D Full Body | 117 × 80 × 111 | 62 kg | 173 kg
+8D Zero Gravity SL Track | 117 × 80 × 111 | 62 kg | 173 kg
+8D Zero Gravity, Hot Compress | 119 × 74 × 105 | 66 kg | 154 kg
+8D Zero Gravity Foldable Shiatsu | 117 × 72 × 77 | 52 kg | 108 kg
+Seat massage cushion | 72 × 22 × 45 | 6 kg | 12 kg
+Air compression boot | 43 × 31 × 25 | 2.6 kg | 5.6 kg
+Neck massage pillow P3 | 38 × 14 × 26 | 2.2 kg | 2.3 kg
+Read the last two columns together: a Trending 4D Full Body chair weighs 62 kg on a scale and bills as 173 kg at 6,000. The ratio runs from roughly 2.5 to 3.5 across the chair range. Nothing about the chair changes that; the only lever is the carton, which is why a model with a smaller carton can be cheaper to fly even when its FOB price is higher.
+## 3. What sea freight charges
+Sea freight is sold by the container, not by the unit. A 40HQ gives about 68 m³ of usable space, which is why the same model loads anywhere between 50 and 104 units depending on its carton. Divide the container cost by the units and you have the per-unit figure - and it falls every time the carton gets smaller.
+Weight never becomes the constraint. The heaviest full load in our range comes to roughly 6.8 tonnes against a payload allowance near 26 tonnes, so a container of chairs fills up long before it weighs out. How a 40HQ is loaded has the model-by-model numbers.
+## 4. The arithmetic, with illustrative rates
+Two formulas are enough. Air: chargeable kilograms × your rate per kilogram. Sea: (container cost + origin and destination charges) ÷ units in the container. Use the same Incoterm for both, or the comparison is meaningless.
+Take the Trending 4D Full Body chair: 173 kg chargeable, 65 units per 40HQ. At an illustrative US$4 per chargeable kilogram, air is about US$690 per chair. At an illustrative US$2,400 for the container, sea is about US$37 per chair. Those rates are examples, not a quote - but the gap is roughly twenty-fold, and it is why air is reserved for samples and top-ups rather than stock. Ask your forwarder for both numbers against the same week and the same destination.
+## 5. Courier, air and sea are three different doors
+Courier (DHL, FedEx, UPS) is air freight with a different divisor, a minimum charge and a door-to-door service that often includes clearance. It is the right choice for one or two units, and the wrong choice for twenty. Air freight moves the same carton through a forwarder, usually cheaper per kilogram above a few hundred kilos but with more paperwork at both ends. Sea is the container.
+For a sample, price all three: on a single chair the courier minimum can make air freight look cheap, and on ten chairs the picture reverses.
+## 6. The battery exception
+Models with a lithium battery inside - the air compression boot is one - are regulated as dangerous goods when they fly. Expect to supply a UN38.3 test summary and a safety data sheet, and to see the Class 9 lithium battery mark on the carton; for batteries contained in equipment the usual packing instruction is PI 967. Sea freight carries fewer of these restrictions. Declare the battery before booking, not at the counter.
+## 7. Splitting an order
+A common pattern for a first order: one or two units by courier to approve the build, the container by sea, and any shortfall or damage replacement by air later. As a rule of thumb, LCL is worth pricing below about 15 m³ and a 40HQ becomes the cheaper option above roughly 55-60 m³ - but compare all-in quotes, because destination charges on LCL are where the surprises sit.
+## 8. What to ask your forwarder
+Question | Why it matters
+Chargeable weight at 6,000 or 5,000? | Air and courier use different divisors; on a chair that is about 20% of the bill
+Rate per kg, and any minimum charge? | Small shipments are often billed on a minimum, which changes the per-unit maths
+All-in for a 40HQ to my port? | Freight, origin charges and destination charges are three separate lines
+Transit time door to door? | Sea time plus the booking and inspection windows decides your stock date
+Is a battery declaration needed? | Applies to the air compression boot; sea is simpler
+## 9. Send us the destination and we will run both
+Tell us the model, the quantity and the destination port or city. We will return the carton data, the units per 40HQ and the loading plan, so your forwarder can quote air and sea against the same figures rather than against a guess.
+Ask for a freight comparison → Wholesale terms →
+## Related reading
+- How many massage chairs fit in a 40HQ
+- What moves a massage chair price
+- Payment terms for a first order
+- How minimum order quantity really works
+- Compare all 14 models
+- All buying guides
+
 ## Why Cheap Massage Chairs Feel Bad (And What to Check Instead)
 
 URL: https://lemesy.com/blog-cheap-massage-chairs.html
@@ -1658,6 +1719,7 @@ Request carton data → Read the sourcing guide →
 - SL track vs S track: what the difference means for buyers
 - Massage chairs: full range
 - All buying guides
+- Air freight or sea freight: how to move a massage chair order
 
 ## What CE Certifications Does a Massage Chair Need for the EU?
 
@@ -1795,6 +1857,8 @@ Request a quotation → Compare all 14 models →
 - Warranty and spare parts for importers
 - All 14 massage chairs
 - All buying guides
+- Air freight or sea freight: how to move an order
+- Pre-shipment inspection: the checklist
 
 ## Warranty and Spare Parts for Importers: Agree This Before the Container Ships
 
@@ -1885,6 +1949,7 @@ Request parts list and terms → See our quality process →
 - How many massage chairs fit in a 40HQ
 - Quality control and certification documentation
 - All buying guides
+- Pre-shipment inspection checklist for massage chairs
 
 ## How Minimum Order Quantity Really Works (And What a First Order Actually Costs)
 
@@ -2095,6 +2160,67 @@ Request terms and a PI sample → See our inspection process →
 - Quality control and certification documentation
 - OEM and ODM services
 - All buying guides
+- Air freight or sea freight for a massage chair order
+
+## Pre-Shipment Inspection for Massage Chairs: What to Check Before the Container Is Sealed
+
+URL: https://lemesy.com/blog-pre-shipment-inspection.html
+
+Home / Blog / Pre-shipment inspection checklist for massage chairs
+BUYER GUIDE · 11 MIN READ
+# Pre-Shipment Inspection for Massage Chairs: What to Check Before the Container Is Sealed
+Most claims start with something that was visible at the factory: a roller that stalls at the neck end, a stitch line, a plug for the wrong market. This is the checklist to agree before production and run before the container is sealed.
+Updated 22 December 2026 · LEMESY engineering team
+## 1. Fix the standard before production starts
+An inspection without an agreed standard produces a report nobody can act on. Before the deposit, write down three things: which defects are critical, which are major and which are minor; how many units are pulled and from where; and who signs the report. “AQL 2.5 for major defects” is the common shorthand for chairs, but the number only means something once you have said what a major defect is on this product - a stalled roller, a loose stitch line, a wrong plug.
+Agreeing it late is the expensive version. A defect that is a “minor” in the buyer’s head and a “that is how it is” at the factory is a shipment you cannot reject and cannot sell.
+## 2. Keep a signed golden sample
+One unit, approved in writing, stays with the factory and one stays with you. Every later question - colour, stitch density, roller feel, control response, carton artwork - is answered by opening the box, not by argument. This is also the sample the pre-shipment inspection compares against, which is why it has to be produced on the same line as the bulk order, not built by hand for the visit.
+## 3. Function: the tests that actually fail
+Most claims trace back to something mechanical, and most of it can be seen in a two-minute test per unit:
+Check | What a failure looks like
+Rollers run the full track | Stall or jerk at the neck end, or a track that stops short of the lower back
+Zero-gravity recline and return | Slow return, uneven sides, a frame that creeps back on its own
+Legrest motor | Noise under load, a legrest that will not hold position
+Airbags inflate and hold | A leak that only appears after the second cycle
+Heat and timers | Heat that never reaches temperature, or a timer that does not cut out
+Controls and remote | Buttons that need a second press, a remote that pairs late
+Noise | A chair that sounds different from the golden sample at the same programme
+Run the full programme on each pulled unit, not just the first one. A chair that passes on a short cycle and fails at minute fifteen is the most common way a defect reaches the container.
+## 4. Electrical and market-specific checks
+Plug type, voltage and cord length are confirmed per destination before production, and they are the first thing to check on the sample you pull: a chair with the wrong plug is a full container of returns. Check the rating label against the invoice, and the manual language against the market. Certification follows the same rule - CE documentation covering EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU, plus RoHS 2011/65/EU, issued per model and per voltage configuration. How we hold documentation sets out what is issued for which product line.
+## 5. Cosmetic and materials
+Upholstery and stitching are where a buyer’s judgement differs most from a factory’s. Compare against the golden sample under the same light: colour batch, stitch density at the seams, panel alignment around the armrests and the headrest, and the finish on the leather or PU. Smell the chair. A foam or adhesive odour that is obvious on the floor will be obvious in a retail box six weeks later.
+## 6. Packaging, labels and accessories
+Packaging decides more of your landed cost and return rate than most buyers expect. Confirm the carton specification and the drop-test expectation in the order, then check on the day: carton print and artwork against your file, barcode position, model and quantity marking, corner protection, and the accessory list - remote, power cord, manual, any spare parts box. The spare-parts box is worth its own line: it is far cheaper to ship with the first container than by courier after the first claim, as the warranty piece explains.
+## 7. Documents have to name the model
+Model names must match across the invoice, the carton marking, the rating label and the test report. A CE certificate for a neighbouring model is not documentation for the chair in the box; this is the single most common paperwork gap in this category. For the factory itself, check the ISO 9001:2015 certificate against the issuing body’s database or the CNCA public platform rather than accepting a screenshot - our own is GXLH41025Q11354R0M, valid until 8 September 2028.
+## 8. Loading supervision
+If the inspection is done before the container arrives, add a loading check: count against the packing list, look at the container condition and any previous cargo residue, confirm desiccant, watch the loading pattern so cartons are not crushed at the door, photograph the load, and record the seal number. A container that leaves with the wrong count is not a quality problem, but it costs the same to resolve.
+## 9. What a failed inspection should trigger
+Decide in advance what happens on a fail: sorting and rework at the factory, replacement of the failed units, a revised shipping date, or a discount. Put the remedy in the order confirmation rather than negotiating it while the container waits at the gate. A supplier who resists writing it down is telling you how the claim will go.
+## 10. What we do on our side
+Assembly, quality control and packing run under one roof in Fu’an, across twelve production stages from frame assembly to export cartoning, which is what makes a line-side inspection meaningful rather than a tour of a trading office. The quality management system is certified to GB/T 19001-2016 / ISO 9001:2015 for the production of massage chairs and portable massagers, and the site was assessed by TÜV Rheinland in August 2026 - a supplier assessment of the site, not a product certificate.
+What we cannot do is invent your standard. Send the critical, major and minor definitions, the AQL level and the name of the inspector, and we will confirm them against the model before production starts.
+## 11. The one-page checklist
+- Critical, major and minor defects defined in writing before the deposit
+- Signed golden sample held by both sides
+- Full programme run on every pulled unit, not just the first
+- Plug, voltage, cord, rating label and manual language checked against the destination
+- Colour, stitching, panel alignment and odour compared to the golden sample
+- Carton artwork, barcode, corner protection and accessory list verified
+- Model name consistent across invoice, carton, label and test report
+- ISO 9001 certificate checked at the issuing body, not from a screenshot
+- Loading count, container condition, desiccant, photos and seal number recorded
+- Remedy for a failed inspection written into the order confirmation
+Send your inspection standard → Quality and documentation →
+## Related reading
+- How to verify a massage chair factory
+- Quality, certificates and documentation
+- Warranty and spare parts for importers
+- Air freight or sea freight for a massage chair order
+- Payment terms for a first order
+- All buying guides
 
 ## Private Label, OEM or ODM: What the Three Words Actually Mean Before You Choose
 
@@ -2290,6 +2416,7 @@ Request the factory audit pack → See our factory →
 - OEM and ODM services
 - Inside the LEMESY factory
 - All buying guides
+- Pre-shipment inspection for massage chairs: what to check
 
 ## 4D vs 8D massage chair: what the numbers actually mean
 
@@ -2700,6 +2827,7 @@ Request a quotation → See massage chairs →
 - Inside the LEMESY factory
 - OEM and ODM services
 - Quality and documentation
+- Pre-shipment inspection for massage chairs
 
 # Contact
 
