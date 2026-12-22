@@ -7,6 +7,32 @@
 
 > 2026-12-22 记录：用户已在 GSC 对今天列的 14 个 URL 全部点了「请求编入索引」（3 篇新文章 + about + cushions + quality + chairs + 靠垫产品页 + blog + 枕头/气压靴/足疗机/红外垫 4 页 + oem-odm）。下一步只需观察，不要再改这些页面。
 
+## 2026-12-22 站外第一批 · LinkedIn 公司页建成（第一个站外信号）
+
+### 已上线
+- 公司页：https://www.linkedin.com/company/lemesy/ （页面 ID 144291421）
+- 由浏览器用用户已登录的 LinkedIn 会话创建：名称 Fujian Lemesy Electronics Co., Ltd.、行业 Health, Wellness & Fitness、51–200 人、2018 年、富安地址、+86 153 5913 2594、lemesy.com、tagline、1,500 字符 About、20 个 specialties、方形 logo（offsite/logo-square.png，400×400）
+- 只建页和填资料；未发帖、未邀请、未购买任何付费功能
+
+### 站点同步（已部署）
+- 全站 55 页页脚「LinkedIn」链接：个人主页 → 公司页（110 处）
+- Organization JSON-LD 的 sameAs：个人主页 → 公司页（现为 alibaba + linkedin/company/lemesy）
+- llms.txt 的 LinkedIn 条目：拆成公司页 + 销售个人页两条
+- 提交 `0938ef2`，Vercel 已 aliased；线上核对通过
+
+### 目录站核查结论（写入 offsite/directories.md）
+- matchory.com / revenuebase.ai：都是买方侧数据公司，靠抓取官网建库，**没有供应商自助登记**；能做的只有保持站上信息一致（已完成）
+- made-in-china.com：有免费 Join Free，需邮箱/手机验证码
+- globalsources.com：有供应商注册表，需短信验证码
+- 建议追加 Europages（官方帮助页写明可免费注册公司资料，欧盟买家常用）
+
+### 待用户
+1. 注册 made-in-china + globalsources 账号（验证码到 cynthiasu@lemesy.com / +86 153 5913 2594），之后由我补公司档案与产品列表（文案见 offsite/mic-listing-draft.md）
+2. YouTube：文案已写好（offsite/youtube.md），频道创建与上传需你本人 Google 登录
+3. 是否把 matchory 的英文询问邮件发出去
+
+---
+
 ## 2026-12-22 第三批 · 靠垫页纠错、四个小产品页 FAQ、两篇新长文
 
 ### 1. cushions.html 五处与产品不符的表述
