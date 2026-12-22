@@ -5,6 +5,19 @@
 
 ---
 
+## 2026-12-22 补 · about 页媒体换成首页的团队海报 + 公司视频
+
+用户反馈 about 页右侧两张图不对：用的是建站时的两张小图 `assets/team.webp`（539×217）和 `assets/oem.webp`（485×183，白底拼图），在右栏被放大发虚、oem 那张还被 contain 成白块。
+
+改法（媒体与首页完全一致，没有新造素材）：
+- 团队区块：整块换成首页同款 `.team-section` 全宽海报 `assets/team-banner.webp`（2056×765，带 640/960/1440 srcset），桌面显示海报、≤760px 显示 `.team-mobile` 文字兜底
+- OEM 区块：右栏换成首页同款 `<div class="oem-video">` 视频播放器，`poster=assets/oem-poster.webp`，`source=assets/oem-video.mp4?v=2`，保留 `.oem-video-fallback` 兜底图
+- 只改 `about.html`，未动 CSS（`.team-section/.team-banner/.team-mobile/.oem-video` 都是现成类）、未动任何图片文件
+
+验证：本地与线上 1440 宽截图，海报与视频正常；线上 HTML 已无 `assets/team.webp`，含 `team-banner.webp` 与 `oem-video.mp4`。提交 `d165460`、`bb57659`，已部署。
+
+---
+
 ## 2026-12-22 第二批 · 孤儿文章补链、about 加厚、新长文上线
 
 ### 1. 两篇孤儿文章补内链（原来只有 blog.html 一个入口）
