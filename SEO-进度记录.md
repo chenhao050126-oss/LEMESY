@@ -7,6 +7,44 @@
 
 > 2026-12-22 记录：用户已在 GSC 对今天列的 14 个 URL 全部点了「请求编入索引」（3 篇新文章 + about + cushions + quality + chairs + 靠垫产品页 + blog + 枕头/气压靴/足疗机/红外垫 4 页 + oem-odm）。下一步只需观察，不要再改这些页面。
 
+## 明天从这里开始（12-23）· 12-22 收工版
+
+### 12-22 一天做完的（明天不用重做）
+**站内**
+1. CE 认证指南补内链：9 页 → 27 页
+2. 14 个椅子页 FAQ 换血：通用 10 条 → 每页 7–8 条型号专属（相似度 76.1% → 51.2%）；通用 10 条搬到 chairs.html「Massage chair terms explained」，chairs schema 5 → 15
+3. 靠垫页：新增 office-chair 段落 + 3 条问答（含 ergonomic 问题的诚实回答）
+4. 两篇孤儿文章补链：warranty 1 → 19、private-label 1 → 20
+5. about 加厚 304 → 677 词；团队区块换首页海报 `team-banner.webp`，OEM 右栏换公司视频 `oem-video.mp4`
+6. 新长文《What Moves a Massage Chair Price》（1,608 词，14 款全价格表）
+7. 靠垫品类页 5 处与产品不符表述纠正（USB 充电 / 皮革 / 无线遥控 / 无绑带 / 尺寸）
+8. 四个小产品页 FAQ 换型号数据（相似度 54.9% → 52.1%）
+9. 两篇新长文：空运 vs 海运（1,152 词）、装柜前验货清单（1,222 词）
+10. llms.txt +2、llms-full 16 篇 48,834 词、sitemap 54 条；IndexNow 三批共 47 个 URL 全 200
+
+**站外**
+11. LinkedIn 公司页建成：https://www.linkedin.com/company/lemesy/（ID 144291421），资料填满；全站 55 页页脚 + sameAs + llms.txt 已改指向公司页
+
+### 明天第一件事
+等 GSC：12-22 请求编入索引的 14 个 URL 应该 1–3 天变「已编入索引」。先看网页报告里未收录数是否从 5 降到 3 以下，再看三篇新文章是否出现展现。**这 8 页两周内不要动。**
+
+### 只有用户能做（明天可以直接推）
+1. **made-in-china 注册**：https://membercenter.made-in-china.com/join/ ，验证码到 cynthiasu@lemesy.com / +86 153 5913 2594；账号建好我来补公司档案 + 产品列表（文案已备：`offsite/mic-listing-draft.md`）
+2. **globalsources 注册**：https://www.supplier-globalsources.com/RegisterSYP.jsp ，短信验证码
+3. **YouTube 频道**：需你的 Google 登录；文案在 `offsite/youtube.md`（频道名、简介、首条工厂参观视频全套）
+4. **Europages**：建议追加，免费注册公司资料，欧盟买家常用
+5. **matchory**：英文询问邮件在 `offsite/directories.md`，发不发你定
+
+### 我这边还能做的（等指令）
+- LinkedIn 公司页第一条帖子（factory-facts 页，文案在 `offsite/linkedin.md`）—— 属公开发布，要你点头
+- 工厂数据三项待确认：OEM 多功能椅 18.5 kg 毛重、折叠款 Size 与纸箱相同、11 个产品页缺展开尺寸
+
+### 不要做
+- 不要重复提交 Bing、不要做 Reddit、不要建多语言站
+- 两周内不要改：3 篇新文章、about、chairs、cushions、quality
+
+---
+
 ## 2026-12-22 站外第一批 · LinkedIn 公司页建成（第一个站外信号）
 
 ### 已上线
