@@ -9,6 +9,33 @@
 
 > 2026-12-23 记录：用户已对 factory.html、mats.html、product-4d-full-body-chair.html、massage-chair-comparison.html 四个 URL 点了「请求编入索引」。
 
+## 2026-12-23 追加 · 按 Reddit 调研写了两篇（A 渠道对比、B 落地成本）
+
+调研见工作区 `reddit-topic-research.md`（7 个话题簇，选 A/B 先写，因不依赖工厂新数据）。
+
+### A. blog-alibaba-store-or-factory-direct.html（1,221 词）
+- Alibaba 店铺 vs 工厂直采：8 节，含 7 行对比表、5 种情形的选择表、两渠道都要问的 7 个问题、红旗清单
+- 立场：我们两个渠道都做，所以能做平手比较（平台给托管/纠纷通道，工厂给箱规/定制/备件/技术答复）
+
+### B. blog-landed-cost-massage-chair.html（1,118 词）
+- 落地成本五条线 + 65 台 4D 全身算例（FOB 250 → 落地 314.01，+25.6%）
+- 运费按柜分摊表（104/73/65/50/953 台 → 23.08/32.88/36.92/48.00/2.52）
+- 关税只给公式与 HS 9019.10，**不报税率**，三处费率均标注 illustrative
+- 易忘的五条：样品、验货、备件、银行费、滞港费
+
+### 内链与索引
+- blog.html 两张新卡；price-factors、air-freight、container、verify-factory、private-label、official-channels、wholesale 各加入口
+- llms.txt +2；llms-full 302,261 字节 / 53,263 词；sitemap 58 条
+- IndexNow 10 个 URL 200；提交 c8d97d0 已部署，线上 200、三块 JSON-LD、卡片就位
+
+### 备选未写（等工厂数据）
+- C 备件清单（需工厂给可售备件/价格/MOQ）
+- D 投币/商用椅（需确认是否有商用配置与工作制）
+- E 900 vs 3000（与价格长文重叠，写需另找角度）
+- F 买家问题 hub（缺每款适用身高）
+
+---
+
 ## 2026-12-23 追加 · official-channels 页上线（对标 luxopack 的防冒名页）
 
 ### 背景
