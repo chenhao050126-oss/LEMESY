@@ -9,6 +9,30 @@
 
 > 2026-12-23 记录：用户已对 factory.html、mats.html、product-4d-full-body-chair.html、massage-chair-comparison.html 四个 URL 点了「请求编入索引」。
 
+## 2026-12-23 追加 · official-channels 页上线（对标 luxopack 的防冒名页）
+
+### 背景
+luxopack 有一个 `/official-channels`（Last updated 2026-12-22），内容是「我们只有一个官网 luxopack.com、官方邮箱/WhatsApp/社媒、哪些站不是我们」，并点名一个克隆站 luxopacks.com。这类页既防冒名，也给 AI 一个权威的实体出口。
+
+### 我们做了什么
+- 新页 `official-channels.html`：442 词，含官方渠道表（网站/邮箱/WhatsApp/阿里店/LinkedIn/询盘表单）、付款前四条核对、公司身份（证书号、TÜV 评估）、遇到冒充怎么办
+- 结构化数据：Organization（含 sameAs、contactPoint、address）+ BreadcrumbList
+- 全站 56 页页脚 Company 栏加 `Official channels` 入口
+- llms.txt +1 条；build_llms_full.py 增加「Tools and trust pages」段，把计算器和该页正文收进 llms-full（现 288,216 字节 / 50,724 词）
+- sitemap 56 条；IndexNow 提交 3 个 URL 200
+
+### 同时查到的 luxopack 情况（供参考）
+- 官网 209 URL / 85 篇博客 / AI visibility index / 两个计算器 / 15 行业页
+- Instagram @luxopackofficial 约 2 个月前才开（第一条 Hello Instagram）；YouTube @luxopack 只有 5 个订阅；X @LuxoPack
+- made-in-china、globalsources 都没找到店铺；有 EC21、go4worldbusiness 收录
+- 结论：他的流量不是靠 B2B 目录站，而是自有站内容 + 社媒（IG 新起）+ AI 引用
+
+### 待办（需要登录/验证码）
+- Instagram 账号：需手机验证码
+- YouTube 频道：需 Google 登录（已尝试用浏览器创建，见后续记录）
+
+---
+
 ## 2026-12-23 追加 · 装柜计算器上线（对标 luxopack 的 calculator 页）
 
 ### 页面
