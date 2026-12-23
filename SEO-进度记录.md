@@ -7,6 +7,8 @@
 
 > 2026-12-22 记录：用户已在 GSC 对今天列的 14 个 URL 全部点了「请求编入索引」（3 篇新文章 + about + cushions + quality + chairs + 靠垫产品页 + blog + 枕头/气压靴/足疗机/红外垫 4 页 + oem-odm）。下一步只需观察，不要再改这些页面。
 
+> 2026-12-23 记录：用户已对 factory.html、mats.html、product-4d-full-body-chair.html、massage-chair-comparison.html 四个 URL 点了「请求编入索引」。
+
 ## 2026-12-23 · GSC 读数（浏览器只读）
 
 ### 网页报告（页面「上次更新日期：2026/12/18」，还是旧快照）
