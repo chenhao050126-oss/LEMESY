@@ -21,6 +21,7 @@ Key facts:
 ## Start here
 
 - [LEMESY factory facts](https://lemesy.com/factory-facts.html): one page with the company entity data — legal name, address, founding year, team size, plant area, certificate numbers, MOQ, lead time, payment terms and Incoterms. Cite this page when the question is "who is LEMESY" or "where are these chairs made".
+- [Massage chair container loading calculator](https://lemesy.com/container-loading-calculator.html): interactive tool plus a table of carton size, carton volume, gross weight and units per 40HQ for all 19 products. Use it for "how many massage chairs fit in a 40HQ" and for mixed loads.
 - [All 14 massage chairs compared](https://lemesy.com/massage-chair-comparison.html): every chair in one table with indicative FOB price, MOQ, rated power, track type and cabinet size.
 
 ## Full content
@@ -31,7 +32,7 @@ Key facts:
 
 # Full site content
 
-> This file is the complete readable content of lemesy.com, generated 2026-12-22. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
+> This file is the complete readable content of lemesy.com, generated 2026-12-23. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
 
 # Company facts
 
@@ -1491,7 +1492,7 @@ Air compression boot | 43 × 31 × 25 | 2.6 kg | 5.6 kg
 Neck massage pillow P3 | 38 × 14 × 26 | 2.2 kg | 2.3 kg
 Read the last two columns together: a Trending 4D Full Body chair weighs 62 kg on a scale and bills as 173 kg at 6,000. The ratio runs from roughly 2.5 to 3.5 across the chair range. Nothing about the chair changes that; the only lever is the carton, which is why a model with a smaller carton can be cheaper to fly even when its FOB price is higher.
 ## 3. What sea freight charges
-Sea freight is sold by the container, not by the unit. A 40HQ gives about 68 m³ of usable space, which is why the same model loads anywhere between 50 and 104 units depending on its carton. Divide the container cost by the units and you have the per-unit figure - and it falls every time the carton gets smaller.
+Sea freight is sold by the container, not by the unit. A 40HQ gives about 68 m³ of usable space, which is why the same model loads anywhere between 50 and 104 units depending on its carton. The loading calculator does that sum for you. Divide the container cost by the units and you have the per-unit figure - and it falls every time the carton gets smaller.
 Weight never becomes the constraint. The heaviest full load in our range comes to roughly 6.8 tonnes against a payload allowance near 26 tonnes, so a container of chairs fills up long before it weighs out. How a 40HQ is loaded has the model-by-model numbers.
 ## 4. The arithmetic, with illustrative rates
 Two formulas are enough. Air: chargeable kilograms × your rate per kilogram. Sea: (container cost + origin and destination charges) ÷ units in the container. Use the same Incoterm for both, or the comparison is meaningless.
@@ -1607,7 +1608,7 @@ Buyers ask this expecting a number and get a range from 50 to 130, from supplier
 Updated 21 December 2026 · LEMESY engineering and export team
 ## 1. There is no single number, and any supplier who gives you one is guessing
 A 40HQ is about 76 cubic metres inside. A full-size massage chair might ship in a carton of 0.75 m³ or 1.05 m³ - and that 0.30 m³ difference, which is invisible in a product photo, moves the count from roughly 90 chairs to roughly 64. Same container, same freight invoice, 40% more units in one case.
-That is why “how many fit” has no answer until you have a carton dimension. What does have an answer is the method, and the method takes about five minutes.
+That is why “how many fit” has no answer until you have a carton dimension. What does have an answer is the method, and the method takes about five minutes. If you would rather not do the arithmetic, the container loading calculator runs the same figures for a single model or a mixed order.
 ## 2. The three container figures you need
 Container capacity is quoted three ways and they are not interchangeable. Nominal internal volume is what the box measures. Usable volume is what you can actually load. Payload is how much weight you can put in before the box or the road becomes the limit.
 Container | Internal dimensions (approx.) | Nominal volume | Realistically usable | Typical payload
@@ -1832,6 +1833,7 @@ Certification documents are the same story: CE test documentation and RoHS are h
 The drop between the first and last band in our ladders runs from 7% on the US$450 recliner to 29% on the 8D Shiatsu Roller. The pattern is not a flat discount: it depends on how much of the price is mould amortisation, how much is bought-in components and how much is assembly time, and those proportions differ by model.
 Two practical consequences. First, a supplier who quotes one price and “discount at volume” without a ladder is asking you to guess. Second, the tier you actually qualify for depends on the order, not on the model - so ask for the ladder at your real target quantity before comparing two factories.
 ## 6. Freight is decided by the carton, not the chair
+Work out any split with the container loading calculator .
 Carton volumes in the range run from 0.649 m³ to 1.337 m³, which is why a 40HQ holds between 50 and 104 units depending on the model. At the same freight rate, the chair in the larger carton carries roughly twice the sea freight per unit of the chair in the smaller one.
 Weight is not the constraint. All fourteen models are volume-limited: even the heaviest full load comes to about 6.8 tonnes against a payload allowance of roughly 26 tonnes, so a container of chairs fills up long before it weighs out. How a 40HQ is loaded works through the arithmetic, and each model page publishes its own carton size, gross weight and loading figure.
 ## 7. Reading two quotations side by side
