@@ -9,6 +9,30 @@
 
 > 2026-12-23 记录：用户已对 factory.html、mats.html、product-4d-full-body-chair.html、massage-chair-comparison.html 四个 URL 点了「请求编入索引」。
 
+## 2026-12-23 追加 · 装柜计算器上线（对标 luxopack 的 calculator 页）
+
+### 页面
+- `container-loading-calculator.html`，标题 Massage Chair Container Loading Calculator: 40HQ and 20GP
+- 交互：最多 6 行，选型号 + 填台数；实时算总体积、40HQ 占比、需要几个 40HQ / 20GP、每行占用体积；默认示例 30 台 4D 全身 + 400 个靠垫 = 59.9 m³ / 88% / 1 个 40HQ
+- 表：19 款全部箱规（箱长宽高、体积、毛重、每 40HQ、每 20GP*）
+- 结构化数据 5 块：Organization、WebApplication、Dataset、BreadcrumbList、FAQPage（5 问）
+- 正文 1,164 词：算法说明、为什么重量不是瓶颈、混合装柜算例、计算器不覆盖什么
+
+### 口径（重要）
+- 单款一律用产品页已公布的每 40HQ 台数（19 款里 12 款等于 floor(68/箱体积)，另 7 款差 1–2 台，来自三位小数取整）；混装用「每款在已公布台数下占的体积」= 68 ÷ 台数，保证单款装柜时与产品页完全一致
+- 20GP 是我们没公布过的，按 28 m³ 可用容积估算并全程标注 * 与说明，等工厂给真实 20GP 数据再替换
+
+### 内链
+- blog-container-loading-freight.html（正文 + 相关阅读）
+- blog-air-freight-vs-sea-freight.html、blog-massage-chair-price-factors.html、wholesale-massage-chairs.html、chairs.html 各 1 条
+- llms.txt 加 1 条；llms-full 重建（16 篇，48,917 词）；sitemap 55 条
+
+### 部署
+- 提交 4ab9288；Vercel 已 aliased；线上 200、19 行表格、5 块 JSON-LD、JS 默认结果渲染正常（1280 宽截图核对）
+- IndexNow 提交 6 个 URL 返回 200
+
+---
+
 ## 2026-12-23 · GSC 读数（浏览器只读）
 
 ### 网页报告（页面「上次更新日期：2026/12/18」，还是旧快照）
