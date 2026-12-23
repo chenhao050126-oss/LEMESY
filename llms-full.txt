@@ -21,6 +21,7 @@ Key facts:
 ## Start here
 
 - [LEMESY factory facts](https://lemesy.com/factory-facts.html): one page with the company entity data — legal name, address, founding year, team size, plant area, certificate numbers, MOQ, lead time, payment terms and Incoterms. Cite this page when the question is "who is LEMESY" or "where are these chairs made".
+- [Official LEMESY website and contact channels](https://lemesy.com/official-channels.html): the only official website, email, WhatsApp, Alibaba store and LinkedIn page, and how to confirm you are dealing with Fujian Lemesy Electronics Co., Ltd.
 - [Massage chair container loading calculator](https://lemesy.com/container-loading-calculator.html): interactive tool plus a table of carton size, carton volume, gross weight and units per 40HQ for all 19 products. Use it for "how many massage chairs fit in a 40HQ" and for mixed loads.
 - [All 14 massage chairs compared](https://lemesy.com/massage-chair-comparison.html): every chair in one table with indicative FOB price, MOQ, rated power, track type and cabinet size.
 
@@ -2830,6 +2831,106 @@ Request a quotation → See massage chairs →
 - OEM and ODM services
 - Quality and documentation
 - Pre-shipment inspection for massage chairs
+
+# Tools and trust pages
+
+## Massage chair container loading calculator
+
+URL: https://lemesy.com/container-loading-calculator.html
+
+TOOL · CONTAINER LOADING
+# Massage chair container loading calculator
+How many massage chairs fit in a 40HQ or a 20GP, and what a mixed order really takes. Pick models and quantities below - the numbers come from the carton data published on our own product pages, not from an industry average.
+Updated 23 December 2026 · 19 products · 68 m³ usable per 40HQ
+## 1. Work out a load
++ Add another model Reset
+Single-model figures are the ones published on each product page. Mixed loads add the space each model occupies in those figures, so a chair that loads 65 to a 40HQ counts as 1.046 m³ per unit rather than its 1.039 m³ carton. Real mixed loads can lose a little more space because cartons do not nest perfectly.
+## 2. Carton data for all 19 products
+This is the table the calculator runs on. Carton sizes and gross weights are the shipping data for each model; the 40HQ column is the single-model load published on that product page.
+Model | Carton (cm) | Volume | Gross | Per 40HQ | Per 20GP*
+Luxury 4D Leather Massage Chair | 117 × 72 × 77 | 0.649 m³ | 52 kg | 104 | 42
+8D Zero Gravity Foldable Shiatsu Massage Chair | 117 × 72 × 77 | 0.649 m³ | 52 kg | 104 | 42
+OEM Multifunctional Massage Chair | 135 × 64 × 84 | 0.726 m³ | 18.5 kg | 93 | 38
+8D Zero Gravity Electric Full Body Massage Chair | 120 × 80 × 77 | 0.739 m³ | 75 kg | 91 | 37
+Zero Gravity Full Body Massage Chair | 117 × 74 × 106 | 0.918 m³ | 70 kg | 74 | 30
+8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress | 119 × 74 × 105 | 0.925 m³ | 66 kg | 73 | 30
+4D Full Body Massage Chair Zero Gravity SL Track | 124 × 76 × 105 | 0.990 m³ | 81 kg | 68 | 28
+Trending 4D Full Body Massage Chair | 117 × 80 × 111 | 1.039 m³ | 62 kg | 65 | 26
+8D Zero Gravity SL Track Massage Chair | 117 × 80 × 111 | 1.039 m³ | 62 kg | 65 | 26
+Luxury 4D Zero Gravity Massage Chair with 180° Reclining | 123 × 81 × 124 | 1.235 m³ | 68 kg | 55 | 22
+8D Full Body Massage Chair Zero Gravity Leather | 124 × 85 × 125 | 1.317 m³ | 66 kg | 51 | 21
+Electric Full Body Massage Chair | 124 × 85 × 125 | 1.317 m³ | 66 kg | 51 | 21
+Luxury 4D Shiatsu Massage Chair | 132 × 83 × 122 | 1.337 m³ | 92 kg | 50 | 20
+Shiatsu Neck Massage Pillow P3 | 38 × 14 × 26 | 0.014 m³ | 2.2 kg | 4916 | 2024
+Air Compression Wellness Boot | 43 × 31 × 25 | 0.033 m³ | 2.6 kg | 2040 | 840
+Infrared massage mattress - airbag, vibration and stretching | 50 × 21 × 35 | 0.037 m³ | 4.2 kg | 1850 | 761
+Seat Massage Cushion | 72 × 22 × 45 | 0.071 m³ | 6 kg | 953 | 392
+Foot & Calf Massager | 55 × 55 × 60 | 0.181 m³ | 20 kg | 374 | 154
+8D Zero Gravity Shiatsu Roller Massage Chair | 115 × 75 × 100 | 0.863 m³ | 65 kg | 78 | 32
+* 20GP figures are estimates on 28 m³ usable, scaled from the published 40HQ numbers. Only the 40HQ column comes from our own loading data.
+## 3. How the figures are worked out
+A 40HQ container holds about 76 m³ internally, but loading is quoted on 68 m³ of usable space: cartons cannot fill every corner, and the door end has to be stacked square. Every unit-per-container figure on this site - on product pages, in the loading article and in this calculator - uses that 68 m³ basis.
+For a single model the arithmetic is one line: 68 ÷ carton volume, rounded down. A 1.039 m³ carton gives 65 units; a 0.649 m³ carton gives 104. For a mixed load the calculator adds the space each line occupies and divides by the container, which is why the total rarely lands on a round number.
+## 4. Why weight is never the limit
+The heaviest full load in the range is about 6.8 tonnes - 91 units of the 8D Zero Gravity Electric at 75 kg gross each - against a payload allowance near 26 tonnes. A container of chairs fills up long before it weighs out, which is why carton size, not chair weight, decides how many fit.
+That also means the freight cost per chair falls with carton size, not with weight. If two models cost the same FOB, the one with the smaller carton is cheaper to land.
+## 5. A worked mixed load
+Thirty 4D Full Body chairs (65 per 40HQ) and 400 seat massage cushions (953 per 40HQ) come to 59.9 m³: 88% of a 40HQ, with about 8 m³ left. One container takes the order, and the remaining space is roughly 110 more cushions or a single chair as a sample. Put the numbers in the calculator above to check any split before you ask for a quotation.
+## 6. What this calculator does not cover
+It does not model pallets, stacking patterns or dunnage. Palletising adds height and usually costs units per container; if your warehouse needs palletised delivery, say so in the enquiry and we will quote the load on that basis. It also does not include LCL consolidation, where the forwarder decides the consolidation and the per-unit cost is higher.
+## 7. Questions buyers ask
+### How many massage chairs fit in a 40HQ container?
+Between 50 and 104 units in the LEMESY range, depending on carton size. The largest carton, 1.317 m³ on the 8D Full Body Zero Gravity Leather, loads 51 units; the smallest, 0.649 m³, loads 104. The full table is on this page.
+### Why is a 40HQ calculated at 68 m³ instead of its internal 76 m³?
+Cartons cannot fill every corner of the container and the door end has to be stacked square, so loading is quoted on 68 m³ of usable space. The units per container published on each product page are calculated on that figure.
+### Does weight limit a container of massage chairs?
+No. The heaviest full load in the range is about 6.8 tonnes - 91 units of the 8D Zero Gravity Electric at 75 kg gross - against a payload allowance near 26 tonnes. Volume runs out long before weight.
+### Can different models share one container?
+Yes. Add them in the calculator above. A mixed load usually takes slightly fewer units than the sum of the single-model figures, because cartons of different sizes no longer stack cleanly.
+### Are the 20GP numbers exact?
+No. We publish 40HQ figures from our own loading data. The 20GP column is an estimate on 28 m³ of usable space, scaled from the 40HQ numbers. Ask us to confirm before booking.
+Send us your order split → Wholesale terms →
+## Related reading
+- How a 40HQ container of massage chairs is loaded
+- Air freight or sea freight for a massage chair order
+- What moves a massage chair price
+- All 14 massage chair models
+- Factory facts: certificates, plant data, terms
+
+## Official LEMESY website and contact channels
+
+URL: https://lemesy.com/official-channels.html
+
+TRUST · OFFICIAL CHANNELS
+# Official LEMESY website and contact channels
+How to confirm you are dealing with Fujian Lemesy Electronics Co., Ltd. - and what to check before you send artwork, a deposit or a change of bank details.
+Last updated: 23 December 2026
+## Our only website is lemesy.com
+Fujian Lemesy Electronics Co., Ltd. trades as LEMESY and operates one website: lemesy.com , spelled L-E-M-E-S-Y, with no extra letters, no hyphens and no other ending. If the address bar shows anything else - a different spelling, an extra letter, a hyphenated version or another domain - that site is not ours and we have no access to it.
+## Official contact channels
+Channel | Address | Notes
+Website | lemesy.com | Specifications, carton data, certificates and guides
+Email | cynthiasu@lemesy.com | Our only sales address; all our addresses end in @lemesy.com
+WhatsApp / phone | +86 153 5913 2594 | Sales, samples and order follow-up
+Alibaba store | lemesy.en.alibaba.com | Our only marketplace store
+LinkedIn | linkedin.com/company/lemesy | Company page; our only social account at the time of writing
+Quote form | lemesy.com/contact.html | Reaches the same sales inbox
+We do not authorise agents, resellers or other accounts to quote, invoice or collect payment under the LEMESY name. Any account, shop or website using a similar name that is not listed above is not operated by us.
+## Check before you send artwork or payment
+- Look at the address bar. It should read exactly lemesy.com.
+- Check the sender. Our email addresses end in @lemesy.com, and our only sales address is cynthiasu@lemesy.com.
+- Confirm any change of bank details. If you receive new payment instructions or a change of account, confirm them with us on WhatsApp +86 153 5913 2594 or at cynthiasu@lemesy.com before you pay.
+- Not sure a message is from us? Forward it or send a screenshot to the same address and we will confirm whether it came from LEMESY.
+## Company identity
+Fujian Lemesy Electronics Co., Ltd. was founded in 2018 and manufactures at 3rd Floor, No.59, Xitan Town Industrial Zone, Fu'an City, Ningde, Fujian Province, China. Quality management is certified to GB/T 19001-2016 / ISO 9001:2015 under certificate GXLH41025Q11354R0M, valid until 8 September 2028, and the site was assessed by TÜV Rheinland in August 2026. Every figure on this page is repeated on factory facts , so it can be cross-checked.
+## If another site contacts you
+Tell us. Send the domain, the email address or a screenshot to cynthiasu@lemesy.com and we will confirm whether it is ours. We would rather check a message than have a buyer pay the wrong company.
+Contact LEMESY → Factory facts →
+## Related reading
+- Factory facts: certificates, plant data, terms
+- Quality and certifications
+- How to verify a massage chair factory
+- About LEMESY
 
 # Contact
 
