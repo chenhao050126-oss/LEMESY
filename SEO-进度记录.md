@@ -27,6 +27,8 @@ luxopack 有一个 `/official-channels`（Last updated 2026-12-22），内容是
 - made-in-china、globalsources 都没找到店铺；有 EC21、go4worldbusiness 收录
 - 结论：他的流量不是靠 B2B 目录站，而是自有站内容 + 社媒（IG 新起）+ AI 引用
 
+> 2026-12-23 补记：YouTube 频道已存在（@lemesymassagechair，频道 ID UCRzLSkJpS9bR2BsI4ciu_hw，12-16 注册，已有 1 条 1:00 视频）。本次把资料补全：频道名改为 LEMESY Massage Chair Factory、上传方形 logo 头像、写入完整简介、加 lemesy.com 与 Alibaba 两条链接。@lemesy 被一个无关频道占用，handle 保持 @lemesymassagechair。国家/地区未设成（Studio 设置页报错）。站点 sameAs、official-channels 页、llms.txt 均已加 YouTube。
+
 ### 待办（需要登录/验证码）
 - Instagram 账号：需手机验证码
 - YouTube 频道：需 Google 登录（已尝试用浏览器创建，见后续记录）
