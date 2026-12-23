@@ -1522,6 +1522,65 @@ Ask for a freight comparison → Wholesale terms →
 - How minimum order quantity really works
 - Compare all 14 models
 - All buying guides
+- What a massage chair really costs to land
+
+## Alibaba store or factory direct: what changes when you buy a massage chair
+
+URL: https://lemesy.com/blog-alibaba-store-or-factory-direct.html
+
+Home / Blog / Alibaba store or factory direct
+BUYER GUIDE · 11 MIN READ
+# Alibaba store or factory direct: what changes when you buy a massage chair
+Both routes end at the same factory door. What differs is who holds the contract, who answers the technical questions, and how a problem gets settled - written by a supplier that sells through both.
+Updated 22 December 2026 · LEMESY engineering team
+## 1. The two routes at a glance
+Almost every buyer we quote ends up asking the same question in the first email: should we order through the Alibaba store or deal with the factory directly? We sell through both, so this is not a pitch for one of them. It is a list of what actually changes.
+What changes | Alibaba store | Factory direct
+Who you contract with | The company store on the platform, with the platform’s terms layered on top | The manufacturer, on our own quotation and invoice
+Payment | Platform escrow or the seller’s terms; the platform holds the money until you confirm | Bank transfer, 30% deposit and 70% before shipment
+If something goes wrong | Platform dispute process, order history, ratings as leverage | Negotiation with the person who owns the order, and whatever you wrote into the contract
+Technical answers | Through the store’s chat, usually fast on price, slower on engineering | Straight from the sales engineer; carton data, programme set, spare parts
+Customisation | Available, but each change is a new conversation on a platform thread | OEM or ODM discussed directly, with the tooling cost and lead time on the quote
+Paperwork | Platform-generated order and trade documents | Our invoice, packing list, certificate copies, loading plan
+Price | The ladder is the same; platform fees are the seller’s cost | The ladder published on this site, tiered by quantity
+## 2. What the marketplace actually gives you
+The value of an Alibaba order is not the price. It is the structure around the order. Payment sits in escrow until you confirm receipt, the order history is visible, and there is a dispute route if the goods do not match the description. For a first order with a supplier you have never met, that is worth something real.
+It also keeps several suppliers in one place. If you are assembling a range - chairs from one factory, cushions from another, a third for packaging - the platform is a convenient filing cabinet, and its chat history is a record you can search later.
+What it does not give you is engineering depth. Chat threads are good for “what is the price for 100 units” and bad for “which control board is in this model, and can you send two spares with the container”. Those answers live with the factory.
+## 3. What going direct gives you
+Direct means you are talking to the plant that builds the chair, and that changes the quality of the answers. Carton size, gross weight, units per 40HQ, the exact programme set, which parts are available as spares, how a colour change affects the lead time - these are all questions the sales office can answer in a day because the data comes from the floor, not from a listing.
+It also changes what can be agreed. A private label order, a mixed container, a spare parts kit, an inspection by a third party, a change to the legrest motor between the sample and the bulk run - none of that fits neatly into a platform order form. It fits into a quotation.
+The trade-off is that the protection is only as good as the paperwork. Direct orders are settled between two companies, so the quotation, the proforma invoice, the specification and the warranty terms are the contract. That is why we publish our terms rather than negotiating them per buyer: 30% deposit and 70% before shipment , FOB, CIF or EXW, 15-20 days standard and 25-35 days customised.
+## 4. Where the two overlap - and where they do not
+Because we run both channels, some things are identical either way: the same plant, the same cartons, the same certificates, the same tier pricing. The differences are procedural, not physical. You will not get a different chair because you ordered it through the store.
+Where they do differ is speed of change. A platform order is designed to be hard to alter once placed - that is a feature for a buyer who wants certainty. A direct order can be altered, which is useful when you are developing a private label and useless when you want a fixed price on a fixed model.
+## 5. How to choose
+Your situation | Better route
+First order, one model, one or two units as a sample | Marketplace - escrow and a dispute route matter more than a few dollars
+First container, standard model, no changes | Either; compare the all-in quote, not the unit price
+Private label, mixed container, spare parts kit | Factory direct - the conversation is the product
+Repeat orders after a good first container | Factory direct - fewer layers, faster answers
+Building a range across several suppliers | Marketplace for the filing, factory direct for the technical work
+## 6. The questions that matter in either channel
+- Certificate numbers, not the word “certified”: ISO 9001 certificate number and scope, CE directive and test report per model, RoHS per product line.
+- Carton size, gross weight, carton volume and units per 40HQ for the exact model, in writing.
+- Who holds spare parts, and what is in the first shipment: control board, hand controller, air pump, legrest motor.
+- Payment terms and who receives the money: a company account, not a personal one.
+- Lead time after deposit, and what happens to it if artwork is late.
+- Warranty: what is covered, for how long, and what is not - our position is one year on the control board and electronics .
+- Inspection: who checks, against what standard, and who pays for a re-check.
+## 7. Red flags that appear in both channels
+A price far below the ladder for the same specification. A seller who will copy any brand’s design without asking about patents. A refusal to give carton dimensions before an order. Payment requested to a personal account or a different company name. A certificate shown as a picture rather than a numbered document. And urgency - “this price is only valid today” is a sales technique, not a market condition.
+## 8. What we publish, whichever route you use
+Our certificate numbers, plant data and terms are on factory facts . Carton sizes and units per container are on every product page and in the loading calculator . Prices are tiered on the product pages. Our Alibaba store and this website belong to the same company - the legal name, address and phone number are on official channels , and they are the only ones we operate.
+If you are comparing us with another supplier, the useful comparison is not store versus direct. It is carton data, certificate numbers and spare parts, line by line. Ask both for the same sheet.
+Ask for a quotation either way → Wholesale terms →
+## Related reading
+- How to verify a massage chair factory before you pay
+- What a massage chair really costs to land
+- Payment terms for a first massage chair order
+- MOQ on massage chairs: what one unit really costs
+- Our official channels
 
 ## Why Cheap Massage Chairs Feel Bad (And What to Check Instead)
 
@@ -1722,6 +1781,68 @@ Request carton data → Read the sourcing guide →
 - Massage chairs: full range
 - All buying guides
 - Air freight or sea freight: how to move a massage chair order
+- What a massage chair really costs to land
+
+## What a massage chair really costs to land: FOB, freight, duty and delivery
+
+URL: https://lemesy.com/blog-landed-cost-massage-chair.html
+
+Home / Blog / What a massage chair costs to land
+BUYER GUIDE · 12 MIN READ
+# What a massage chair really costs to land: FOB, freight, duty and delivery
+The factory price is the smallest part of the number most importers end up paying. Here is the full cost sheet for one container of one model, line by line, with the two lines people forget.
+Updated 22 December 2026 · LEMESY engineering team
+## 1. The five lines on a landed cost sheet
+Buyers arrive at a quotation with one number in mind - the FOB price - and later find the invoice has five lines. A landed cost sheet has the same five, and only the first one is on our website.
+Line | What it is | Who quotes it
+FOB | The chair, packed and delivered to the port | Us, on the product page ladder
+Ocean freight | The container, from the port of loading to yours | Your forwarder, per 40HQ or per m³
+Insurance | Usually a small percentage of the CIF value | Your forwarder or broker
+Duty and import VAT/GST | Charged on the CIF value at your border | Your broker; the rate depends on HS code and country
+Clearance and delivery | Broker fees, port charges, trucking to your warehouse | Your forwarder or broker
+The lines that are not on that table are the ones people forget: sample freight, a third-party inspection, a spare parts kit, bank fees on the transfer, and demurrage if documents arrive late. Section 5 covers them.
+## 2. A worked example: 65 chairs of one model
+Take the Trending 4D Full Body : carton 117 × 80 × 111 cm, 1.039 m³, 65 units per 40HQ. At 65 units you sit in the 50-99 tier, so the FOB price is US$250 per unit.
+Line | Total (US$) | Per chair (US$) | Basis
+FOB, 65 units × US$250 | 16,250 | 250.00 | Our published ladder, 50-99 tier
+Ocean freight, one 40HQ | 2,400 | 36.92 | Illustrative rate , 2,400 ÷ 65
+Insurance at 0.4% of CIF | 74.60 | 1.15 | Illustrative percentage
+Duty at 5% of CIF | 936.20 | 14.40 | Illustrative rate - confirm your own
+Clearance and delivery | 750 | 11.54 | Illustrative , one shipment
+Landed | 20,411 | 314.01 | 25.6% above FOB
+The three italicised rates are placeholders, not quotes: freight, insurance and duty are set by your route, your broker and your customs territory. What the table shows is the shape of the answer. On this example the chair costs 26% more on the floor of your warehouse than it does at the factory gate, and freight and duty together are the reason.
+## 3. What moves the number most
+Carton volume. Freight is charged by the container, so a model with a smaller carton carries a lower freight share even at the same FOB. At the same illustrative US$2,400 per 40HQ:
+Model | Units per 40HQ | Freight per unit
+8D Zero Gravity Foldable Shiatsu | 104 | US$23.08
+8D Zero Gravity, Vibration and Hot Compress | 73 | US$32.88
+Trending 4D Full Body | 65 | US$36.92
+Luxury 4D Shiatsu | 50 | US$48.00
+Seat Massage Cushion | 953 | US$2.52
+The quantity tier. The ladder on each product page runs from the first tier to the lowest; the drop between them is between 7% and 29% across the range. What moves a massage chair price has the numbers.
+Mode. Below roughly 15 m³ an LCL shipment is usually priced per m³ at a much higher rate than a full container, and the destination charges are where the surprises sit. Air freight or sea freight compares the three modes on the same cartons.
+Payment structure. We quote 30% deposit and 70% before shipment by T/T. A different structure - longer credit, a letter of credit - changes the price, because it changes who carries the cost of waiting.
+## 4. Duty and HS code: what we can and cannot tell you
+Massage chairs are usually classified under HS heading 9019.10 (massage apparatus); the national subheading, the duty rate and any additional duties depend on where you import and on the origin rules that apply that year. We do not quote duty rates, because a rate we publish today can be wrong on the day your container lands, and because the classification is your broker’s call on the actual product.
+What we do supply is the paperwork a broker needs: the model name and description, carton dimensions and gross weight, the invoice and packing list, and certificate copies. Ask us for a proforma invoice with your HS code on it and your broker can usually confirm the duty in a day.
+Import VAT or GST is a separate line. In most places it is recoverable if you are registered for it, which makes it a cash-flow item rather than a cost - but it still has to be paid at the border.
+## 5. The lines people forget
+- Sample and its freight. A single chair by courier is charged on volumetric weight, which is far above its actual weight - see the chargeable-weight table .
+- Inspection. A third-party pre-shipment inspection is usually a few hundred dollars per man-day plus travel. What to check is the other half of that cost.
+- Spare parts. A distributor who cannot replace a control board will be buying one by air later at five times the cost. Put a spare parts box in the first container.
+- Bank charges. Two transfers, two sets of fees, and a poor exchange rate if you do not fix it.
+- Demurrage and detention. Free time at the port is short. Documents that arrive after the container do not.
+## 6. Turning landed cost into a retail price
+Once you have the landed figure, the rest is arithmetic: landed cost, your freight to the customer or your distributor’s margin, marketplace fees if you sell online, and the returns rate for a heavy item. A chair that lands at US$314 and sells at US$899 carries a 65% gross margin before those costs; the same chair at US$599 carries 48%. That gap, not the FOB price, is what decides whether a model is worth listing.
+## 7. What to send us to get a cost sheet started
+Send the models and quantities, the destination port or city, and whether you want FOB, CIF or EXW. We will return the carton data, the units per 40HQ and the loading plan in one file, which is what your forwarder needs to quote freight and your broker needs to quote duty. The loading calculator will do the first pass yourself.
+Send your destination for a cost sheet → Wholesale terms →
+## Related reading
+- Air freight or sea freight for a massage chair order
+- How a 40HQ container of massage chairs is loaded
+- What moves a massage chair price
+- Container loading calculator
+- Payment terms for a first order
 
 ## What CE Certifications Does a Massage Chair Need for the EU?
 
@@ -1862,6 +1983,8 @@ Request a quotation → Compare all 14 models →
 - All buying guides
 - Air freight or sea freight: how to move an order
 - Pre-shipment inspection: the checklist
+- Alibaba store or factory direct: what changes when you buy
+- What a massage chair really costs to land
 
 ## Warranty and Spare Parts for Importers: Agree This Before the Container Ships
 
@@ -2322,6 +2445,7 @@ See OEM and ODM scope → Start a project brief →
 - What CE certifications does a massage chair need for the EU?
 - Inside the LEMESY factory
 - All buying guides
+- Alibaba store or factory direct
 
 ## How to Verify a Massage Chair Factory Before You Order
 
@@ -2420,6 +2544,7 @@ Request the factory audit pack → See our factory →
 - Inside the LEMESY factory
 - All buying guides
 - Pre-shipment inspection for massage chairs: what to check
+- Alibaba store or factory direct
 
 ## 4D vs 8D massage chair: what the numbers actually mean
 
@@ -2932,6 +3057,7 @@ Contact LEMESY → Factory facts →
 - Quality and certifications
 - How to verify a massage chair factory
 - About LEMESY
+- Alibaba store or factory direct: what changes when you buy
 
 # Contact
 
