@@ -29,11 +29,13 @@ Key facts:
 
 - [llms-full.txt](https://lemesy.com/llms-full.txt): the complete readable text of every product page, sourcing guide, comparison and article on this site, in one file. Use it when you need the detail behind the summaries below.
 
+Last updated: 2026-12-24
+
 ---
 
 # Full site content
 
-> This file is the complete readable content of lemesy.com, generated 2026-12-23. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
+> This file is the complete readable content of lemesy.com, generated 2026-12-24. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
 
 # Company facts
 
@@ -163,7 +165,7 @@ Loading | 65 units per 40HQ at 68 m³ usable, single model - a mixed load will d
 Trending 4D Full Body Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$235 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Our guide to what CE certification a massage chair needs for the EU sets out what the EMC and LVD test reports actually cover. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 This model is one of five in our 4D massage chair range . For what the 4D label means next to an 8D one, read 4D vs 8D massage chair: what the numbers actually mean .
 ## Related models
 - Luxury 4D Shiatsu Massage Chair
@@ -233,7 +235,7 @@ Loading | 51 units per 40HQ at 68 m³ usable, single model - a mixed load will d
 8D Full Body Massage Chair Zero Gravity Leather is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 2 units, from US$240 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. If you check the paperwork before an order, the CE directives a massage chair has to meet are listed model by model in our guide. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 This model carries the 8D label. 4D vs 8D massage chair: what the numbers actually mean explains what that label does and does not define.
 ## Related models
 - 8D Zero Gravity Electric Massage Chair
@@ -304,7 +306,7 @@ Loading | 91 units per 40HQ at 68 m³ usable, single model - a mixed load will d
 8D Zero Gravity Electric Full Body Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 2 units, from US$227 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. For the detail behind those documents, read how CE (EMC and LVD) documentation is issued per model . Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 This model carries the 8D label. 4D vs 8D massage chair: what the numbers actually mean explains what that label does and does not define.
 ## Related models
 - 8D Zero Gravity Massage Chair with Vibration
@@ -381,7 +383,7 @@ Loading | 74 units per 40HQ at 68 m³ usable, single model - a mixed load will d
 Zero Gravity Full Body Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 2 units, from US$199 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Buyers who verify documents first usually start with CE certification for massage chairs, directive by directive . Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 ## Related models
 - 8D Full Body Leather Massage Chair
 - 8D Zero Gravity Electric Massage Chair
@@ -459,7 +461,7 @@ Specifications are confirmed for each order. Colours, materials and packaging ca
 8D Zero Gravity SL Track Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$235 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Our guide to what CE certification a massage chair needs for the EU sets out what the EMC and LVD test reports actually cover. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 This model carries the 8D label. 4D vs 8D massage chair: what the numbers actually mean explains what that label does and does not define.
 ## Related models
 - Zero Gravity Full Body Massage Chair
@@ -600,7 +602,7 @@ Loading | 73 units per 40HQ at 68 m³ usable, single model - a mixed load will d
 8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$200 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. If you check the paperwork before an order, the CE directives a massage chair has to meet are listed model by model in our guide. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 This model carries the 8D label. 4D vs 8D massage chair: what the numbers actually mean explains what that label does and does not define.
 ## Related models
 - Luxury 4D Leather Massage Chair
@@ -667,7 +669,7 @@ Loading | 51 units per 40HQ at 68 m³ usable, single model - a mixed load will d
 Electric Full Body Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$261 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. For the detail behind those documents, read how CE (EMC and LVD) documentation is issued per model . Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 ## Related models
 - Trending 4D Full Body Massage Chair
 - Luxury 4D Shiatsu Massage Chair
@@ -869,7 +871,7 @@ Loading | 104 units per 40HQ at 68 m³ usable, single model - a mixed load will 
 Luxury 4D Leather Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 2 units, from US$210 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Buyers who verify documents first usually start with CE certification for massage chairs, directive by directive . Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 This model is one of five in our 4D massage chair range . For what the 4D label means next to an 8D one, read 4D vs 8D massage chair: what the numbers actually mean .
 ## Related models
 - Luxury 4D Zero Gravity 180° Recliner
@@ -941,7 +943,7 @@ Loading | 50 units per 40HQ at 68 m³ usable, single model - a mixed load will d
 Luxury 4D Shiatsu Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$488 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Our guide to what CE certification a massage chair needs for the EU sets out what the EMC and LVD test reports actually cover. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 This model is one of five in our 4D massage chair range . For what the 4D label means next to an 8D one, read 4D vs 8D massage chair: what the numbers actually mean .
 ## Related models
 - OEM Multifunctional Massage Chair
@@ -1010,7 +1012,7 @@ Loading | 78 units per 40HQ at 68 m³ usable, single model - a mixed load will d
 8D Zero Gravity Shiatsu Roller Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$178 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. If you check the paperwork before an order, the CE directives a massage chair has to meet are listed model by model in our guide. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 This model carries the 8D label. 4D vs 8D massage chair: what the numbers actually mean explains what that label does and does not define.
 ## Related models
 - 4D Full Body SL Track Chair
@@ -1078,7 +1080,7 @@ Loading | 68 units per 40HQ at 68 m³ usable, single model - a mixed load will d
 4D Full Body Massage Chair Zero Gravity SL Track is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$379 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. For the detail behind those documents, read how CE (EMC and LVD) documentation is issued per model . Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 This model is one of five in our 4D massage chair range . For what the 4D label means next to an 8D one, read 4D vs 8D massage chair: what the numbers actually mean .
 ## Related models
 - Electric Full Body Massage Chair
@@ -1210,7 +1212,7 @@ Loading | 93 units per 40HQ at 68 m³ usable, single model - a mixed load will d
 OEM Multifunctional Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$138 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Buyers who verify documents first usually start with CE certification for massage chairs, directive by directive . Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 ## Related models
 - 8D Zero Gravity Massage Chair
 - Zero Gravity Full Body Massage Chair
@@ -1285,7 +1287,7 @@ Loading | 55 units per 40HQ at 68 m³ usable, single model - a mixed load will d
 Luxury 4D Zero Gravity Massage Chair with 180° Reclining is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$420 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Our guide to what CE certification a massage chair needs for the EU sets out what the EMC and LVD test reports actually cover. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 This model is one of five in our 4D massage chair range . For what the 4D label means next to an 8D one, read 4D vs 8D massage chair: what the numbers actually mean .
 ## Related models
 - 8D Foldable Zero Gravity Shiatsu Chair
@@ -1438,7 +1440,7 @@ Loading | 104 units per 40HQ at 68 m³ usable, single model - a mixed load will 
 8D Zero Gravity Foldable Shiatsu Massage Chair is manufactured at our own production site in Fu’an, Fujian. As a manufacturer and supplier rather than a trading company, we ship factory-direct to distributors, importers, retailers and private-label brands, and quote on FOB, CIF or EXW terms per destination.
 Minimum order is 1 unit, from US$176 per unit, with tiered pricing for bulk orders by quantity - ask for the current schedule at your volume. Sample units can ship before a container so the build can be validated.
 OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould. Product lines carry CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. If you check the paperwork before an order, the CE directives a massage chair has to meet are listed model by model in our guide. Standard orders ship 15-20 days after the deposit; customized orders take 25-35 days.
-See the full range of massage chairs · Request a wholesale quotation
+See the full range of massage chairs · Request a wholesale quotation · All eight SL track models
 This model carries the 8D label. 4D vs 8D massage chair: what the numbers actually mean explains what that label does and does not define.
 ## Related models
 - 8D Zero Gravity Shiatsu Roller Chair
@@ -1463,6 +1465,295 @@ How do payment and freight work on an order?
 30% deposit, 70% before shipment, by T/T. We quote FOB, CIF or EXW depending on your preference, and can ship by courier, air or sea, LCL or FCL.
 Do you offer OEM and ODM on this model?
 Both. OEM changes logo, colour, material and packaging; ODM goes further into appearance, function and private tooling. CE and RoHS test documentation is held per product line, and the quality system is ISO 9001:2015 (certificate GXLH41025Q11354R0M).
+
+# Collections
+
+## 4D Massage Chairs
+
+URL: https://lemesy.com/4d-massage-chair.html
+
+PRODUCT COLLECTION
+# 4D Massage Chairs
+LEMESY makes five 4D massage chairs for wholesale buyers, from US$210 to US$488 per unit FOB, with a minimum order of one unit per model and 15-20 days production after the deposit. The range covers an SL track body, a 180° zero gravity recliner, leather upholstery and a shiatsu programme. All five carry CE and RoHS test documentation and can be produced under your own brand. Our guide explains which CE directives a 4D massage chair has to meet .
+Updated 24 December 2026
+Search products
+## Categories All Products Massage Chairs Massage Cushions Massage Pillows Air Compression Foot Massagers Massage Mattresses
+5 product selections
+### Luxury 4D Leather Massage Chair
+OEM / ODM · Factory direct
+From US$210 · MOQ 2 units
+View Product Details →
+### Trending 4D Full Body Massage Chair
+OEM / ODM · Factory direct
+From US$235 · MOQ 1 unit
+View Product Details →
+### 4D Full Body Massage Chair Zero Gravity SL Track
+OEM / ODM · Factory direct
+From US$379 · MOQ 1 unit
+View Product Details →
+### Luxury 4D Zero Gravity Massage Chair with 180° Reclining
+OEM / ODM · Factory direct
+From US$420 · MOQ 1 unit
+View Product Details →
+### Luxury 4D Shiatsu Massage Chair
+OEM / ODM · Factory direct
+From US$488 · MOQ 1 unit
+View Product Details →
+## 4D massage chair supply at a glance
+A 4D massage chair has rollers that move up and down, side to side and in and out, with the speed of that in-and-out movement adjustable through a programme. LEMESY supplies five 4D massage chairs from US$210 to US$488 per unit FOB. Minimum order is one unit per model, and two units on the leather model. Standard orders ship 15-20 days after the deposit and customised orders take 25-35 days. Every model carries CE and RoHS test documentation and can be produced under your own brand. | Models in range | 5 - leather, full body, SL track, 180° zero gravity and shiatsu
+Price | From US$210 to US$488 per unit FOB, tiered by quantity
+Minimum order | 1 unit per model; 2 units on the leather model
+Lead time | 15-20 days after deposit; 25-35 days for customised orders
+Certification | CE and RoHS test documentation for this product line; ISO 9001:2015 at the factory
+Customisation | OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould
+Sample | Sample available before production
+## What is a 4D massage chair?
+“4D” describes roller movement, not a single feature. A 2D mechanism moves the rollers up and down the back and side to side. A 3D mechanism adds depth, so the rollers can push further into the back or pull away. The fourth dimension is variation in that depth over time - the rollers changing speed and pressure through a programme instead of holding one fixed depth.
+That difference matters commercially for one reason: “4D” is the word retail customers and importers search for. It is the term that has to appear in your listing, your carton and your manual if the chair is to be found at all. Whether a given mechanism deserves the label is a separate question, and it is worth settling with the factory before you print packaging. Our 4D vs 8D comparison covers how the two labels are used in this range.
+## 4D vs 8D massage chair: how the two labels compare
+4D vs 8D | 4D | 8D
+Defined by a standard | Yes - a measurable mechanism: the speed of the in-and-out roller movement can be adjusted | No standards body, no directive, no industry association - the term is set by each supplier
+What it tells the buyer | The rhythm can change during a programme | Whatever the factory decides it means: a longer track, more rollers, a wider range, or nothing mechanical at all
+Price in our 14-chair range | US$210-US$488, 5 models | US$176-US$240, 6 models
+What to ask instead | Is the in-and-out speed adjustable, and in which programmes? | Track length in centimetres, roller count, depth range, airbag count and placement
+In our own range the label does not track price: 4D models run from US$210 to US$488 and 8D models from US$176 to US$240. The full breakdown is in the 4D vs 8D massage chair comparison .
+## How to choose a 4D chair for your market
+Five models at five price points look like a wide choice and are in practice a narrow one. Work through these five questions and the shortlist usually falls out on its own.
+- Track type. An SL track follows the curve of the spine and continues under the seat; an S track stops at the lower back. SL costs more and is the feature buyers ask about by name. See SL track vs S track .
+- Recline and floor space. A chair that reclines to 180° needs clearance behind it. In a small apartment that clearance is the difference between a return and a complaint, so check the footprint against the market you sell into.
+- Upholstery and freight weight. Leather raises the retail price and the shipping cost with it. For containers priced by volume, confirm the packed dimensions before you commit to a leather range.
+- Controller language and programme names. Programme names appear on the controller, in the manual and in your marketing copy. They are part of the OEM scope, so decide the wording before the sample is built rather than after.
+- Voltage and plug. A unit configured for the EU is not automatically right for a 110 V market. Tell us the destination and we confirm plug, voltage and cord configuration.
+## Comparing the five models
+Each product page carries its own specification table. To compare across the whole chair range instead, the 14-chair specification table puts every model side by side on track type, programme count, recline and price.
+## MOQ, pricing and lead time
+Minimum order is one unit per model, and two units on the leather model, priced from US$210 to US$488 per unit FOB with tiered pricing at volume. Mixed orders are normal for a first shipment, and the MOQ applies per model rather than per order. The tier ladders for all five models are compared in what moves a massage chair price . Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+## OEM and private label
+OEM covers logo, colour, material and packaging - the chair ships as your product rather than a generic one. ODM goes further: new appearance, function development and a private mould, for buyers who want a shape that is not already on the market. Both routes are handled in-house at our Fu’an factory, and both start from an approved sample rather than a drawing. The difference between the three routes is set out in private label, OEM or ODM .
+## Packing and shipping
+Chairs ship in export cartons printed to your artwork, with a manual and label configuration set for the destination market. Carton dimensions and gross weight are confirmed per model in the quotation, so container loading can be calculated before you commit. Samples usually travel by express courier, small batches by air freight, and volume orders by sea freight, FCL or LCL.
+## Buying for a specific destination
+Most of the friction in a first chair order comes from four specification details that are easy to miss in a quotation.
+- Plug and voltage. Tell us the destination market and we confirm plug type, voltage and cord configuration.
+- Label and manual language. Rating labels, retail cartons and manuals are produced to your artwork and your language as part of the OEM scope.
+- Certificate per model. Test documentation is issued per model, so the certificate that applies to one SKU does not transfer to another.
+- Carton and barcode. Master carton quantity, dimensions and barcode format are confirmed in the quotation.
+## Questions buyers ask us
+What is a 4D massage chair? A 4D massage chair has rollers that move up and down, side to side and in and out, with the speed of that in-and-out movement adjustable through a programme. In this range it covers five models from US$210 to US$488.
+Can I order one unit? Yes. Minimum order is one unit per model, and two units on the leather model. A sample is available before production.
+What is the lead time? Standard orders ship 15-20 days after the deposit. Customised orders take 25-35 days.
+What is the difference between 4D and 8D? 4D describes an adjustable in-and-out roller movement. 8D is a marketing label with no industry standard, so its meaning changes from one factory to the next. In our range 4D chairs run from US$210 to US$488 and 8D chairs from US$176 to US$240. We confirm the exact mechanism on any model you shortlist.
+Can you put my brand on the chair? Yes. OEM covers logo, colour, material and packaging. ODM covers new appearance, function development and a private mould.
+What certification comes with a 4D chair? This product line carries CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Test documentation is issued per model, so a certificate for one SKU does not transfer to another.
+Can I mix models in one order? Yes. Mixed orders are common for first shipments, and the MOQ applies per model rather than per order.
+## Buying in volume?
+Planning a container rather than a single order? The massage chair sourcing guide walks through specification, per-model certification, factory verification, inspection and landed cost, step by step.
+
+## SL Track Massage Chairs
+
+URL: https://lemesy.com/sl-track-massage-chair.html
+
+PRODUCT COLLECTION
+# SL Track Massage Chairs
+LEMESY makes eight SL track massage chairs for wholesale buyers, from US$178 to US$539 per unit FOB, with a minimum order of one unit per model and two units on the leather model, and 15-20 days production after the deposit. Every model carries CE and RoHS test documentation and can be produced under your own brand. For how the SL track differs from S and L tracks, see SL track vs S track vs L track .
+Updated 24 December 2026
+Search products
+## Categories All Products Massage Chairs Massage Cushions Massage Pillows Air Compression Foot Massagers Massage Mattresses
+8 product selections
+### 8D Zero Gravity SL Track Massage Chair
+OEM / ODM · SL track
+From US$235 · MOQ 1 unit
+View Product Details →
+### 8D Full Body Massage Chair Zero Gravity Leather
+OEM / ODM · SL track
+From US$240 · MOQ 2 units
+View Product Details →
+### Luxury 4D Zero Gravity Massage Chair with 180° Reclining
+OEM / ODM · SL track
+From US$420 · MOQ 1 unit
+View Product Details →
+### Luxury 4D Shiatsu Massage Chair
+OEM / ODM · SL track
+From US$488 · MOQ 1 unit
+View Product Details →
+### 8D Zero Gravity Shiatsu Roller Massage Chair
+OEM / ODM · SL track
+From US$178 · MOQ 1 unit
+View Product Details →
+### 4D Full Body Massage Chair Zero Gravity SL Track
+OEM / ODM · SL track
+From US$379 · MOQ 1 unit
+View Product Details →
+### Trending 4D Full Body Massage Chair
+OEM / ODM · SL track
+From US$235 · MOQ 1 unit
+View Product Details →
+### Electric Full Body Massage Chair
+OEM / ODM · SL track
+From US$261 · MOQ 1 unit
+View Product Details →
+## SL track massage chair supply at a glance
+An SL track massage chair has rollers that run on one guide shaped like “SL”: the S curve follows the spine from the neck to the hips, and the L extension continues under the seat to the buttocks and upper thighs. LEMESY makes eight SL track models from US$178 to US$539 per unit FOB, with a minimum order of one unit per model and two units on the leather model. Standard orders ship 15-20 days after the deposit and customised orders take 25-35 days. Every model carries CE and RoHS test documentation and can be produced under your own brand. | Models in range | 8 - from the US$178 entry chair to the US$539 luxury 4D
+Price | From US$178 to US$539 per unit FOB, tiered by quantity
+Minimum order | 1 unit per model; 2 units on the leather model
+Lead time | 15-20 days after deposit; 25-35 days for customised orders
+Certification | CE and RoHS test documentation for this product line; ISO 9001:2015 at the factory
+Customisation | OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould
+Sample | Sample available before production
+## What is an SL track massage chair?
+An SL track is a single roller guide that combines two shapes: the S curve that follows the spine from the neck down to the hips, and the L extension that carries on under the seat to the buttocks and upper thighs. On a chair with an SL track the rollers travel the whole length, so one programme can work the neck, back, waist and glutes without a second mechanism.
+That reach is why buyers ask for it by name. An S track stops at the hips. An L track continues under the seat but gives up some of the upper-back contouring. An SL track is meant to do both - which is also why the label alone is not enough: ask for the track length in centimetres and confirm the travel reaches the glutes. Our SL track vs S track vs L track comparison sets out what to check before you order.
+In our range all eight models below are listed with an SL track. The other six chairs list no track designation; for those, ask us for the specification rather than assuming it from the name.
+## SL track vs S track vs L track
+Track | Path | Reaches | Typical use
+S track | An S-shaped guide that follows the spine | Neck to the lower back and hips | Standard home chairs
+L track | A longer guide that continues under the seat | Neck, glutes and upper thighs | Buyers who want glute and hamstring coverage
+SL track | The S curve at the top, the L extension at the bottom | Neck through to the buttocks and thighs | Most current mid-range and premium chairs
+Track shape is not the only thing that moves the price: upholstery, airbag count and mechanism do as much. Read the full comparison .
+## The eight SL track models side by side
+Prices are per unit FOB, indicative and tiered by quantity. Heat, folding and voice control are marked where the model carries them.
+Model | Price from | MOQ | Label | Power | Heat | Folding | Voice
+8D Zero Gravity SL Track Massage Chair | US$235-260 | 1 unit | 8D | 90 W | Yes | - | -
+8D Full Body Massage Chair Zero Gravity Leather | US$240-290 | 2 units | 8D | - | Yes | - | Yes
+Luxury 4D Zero Gravity Massage Chair with 180° Reclining | US$420-450 | 1 unit | 4D | 120 W | Yes | - | Yes
+Luxury 4D Shiatsu Massage Chair | US$488-539 | 1 unit | 4D | 120 W | Yes | Yes | Yes
+8D Zero Gravity Shiatsu Roller Massage Chair | US$178-252 | 1 unit | 8D | 90 W | Yes | Yes | Yes
+4D Full Body Massage Chair Zero Gravity SL Track | US$379-430 | 1 unit | - | 120 W | - | Yes | -
+Trending 4D Full Body Massage Chair | US$235-260 | 1 unit | 4D | 120 W | Yes | Yes | Yes
+Electric Full Body Massage Chair | US$261 | 1 unit | - | 120 W | Yes | Yes | Yes
+To compare every chair in the range on carton volume, 40HQ loading and power, use the 14-chair specification table .
+## How to choose an SL track chair for your market
+- Ask for the track length in centimetres. SL track says the shape, not how far the rollers travel. Two SL chairs can differ by 20 cm, and the difference shows as whether the chair reaches the glutes at all.
+- Recline and floor space. A chair that reclines to 180° needs clearance behind it. In a small apartment that clearance is the difference between a return and a complaint, so check the footprint against the market you sell into.
+- Upholstery and freight weight. Leather raises the retail price and the shipping cost with it. For containers priced by volume, confirm the packed dimensions before you commit to a leather range.
+- Controller language and programme names. Programme names appear on the controller, in the manual and in your marketing copy. They are part of the OEM scope, so decide the wording before the sample is built rather than after.
+- Voltage and plug. A unit configured for the EU is not automatically right for a 110 V market. Tell us the destination and we confirm plug, voltage and cord configuration.
+## MOQ, pricing and lead time
+Minimum order is one unit per model, and two units on the leather model, priced from US$178 to US$539 per unit FOB with tiered pricing at volume. Mixed orders are normal for a first shipment, and the MOQ applies per model rather than per order. The tier ladders are explained in what moves a massage chair price and how the minimum order requirement works . Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
+## OEM and private label
+OEM covers logo, colour, material and packaging - the chair ships as your product rather than a generic one. ODM goes further: new appearance, function development and a private mould, for buyers who want a shape that is not already on the market. Both routes are handled in-house at our Fu’an factory, and both start from an approved sample rather than a drawing. The difference between the three routes is set out in private label, OEM or ODM .
+## Questions buyers ask us
+What is an SL track massage chair? An SL track massage chair has rollers that run on one guide shaped like an “SL”: the S curve follows the spine from the neck to the hips, and the L extension continues under the seat to the buttocks and upper thighs.
+Is SL track better than S track or L track? It reaches further than an S track and keeps the upper-back contouring an L track gives up. Whether that matters depends on your customers: if they expect glute and thigh coverage, specify SL and confirm the track length in centimetres.
+How many SL track models do you make, and what do they cost? Eight models, from US$178 to US$539 per unit FOB, tiered by quantity. Seven carry a one-unit MOQ and the leather model two units.
+Can I order one unit of an SL track chair as a sample? Yes. A sample unit is available before production on every model, and samples usually travel by express courier.
+Can you produce an SL track chair under my own brand? Yes. OEM covers logo, colour, material and packaging. ODM covers new appearance, function development and a private mould. Both routes start from an approved sample.
+Do the SL track chairs carry CE and RoHS documentation? Yes. This product line carries CE and RoHS test documentation, and the factory operates an ISO 9001:2015 quality management system. Test documentation is issued per model, so a certificate for one SKU does not transfer to another.
+## Buying in volume?
+Planning a container rather than a single order? The massage chair sourcing guide walks through specification, per-model certification, factory verification, inspection and landed cost, step by step.
+
+## Massage chair manufacturer and wholesale supplier, direct from the factory
+
+URL: https://lemesy.com/wholesale-massage-chairs.html
+
+MASSAGE CHAIR MANUFACTURER
+# Massage chair manufacturer and wholesale supplier, direct from the factory
+Fourteen models from US$138 to US$488 per unit FOB, minimum order from one unit per model, 15-20 days after deposit. Made on our own line in Fu’an, Fujian - not bought in from a third-party workshop - for importers, distributors and private-label brands.
+Get a tiered quotation →
+Compare all 14 massage chairs side by side →
+Updated 24 December 2026
+## Wholesale pricing by band
+Price depends on the model and on quantity, so a single number would be misleading. The range splits into three bands; the quotation confirms the per-model price for your quantity.
+Band | Models | Price per unit, FOB | What it is for
+Entry | 4 models | US$138-199 | First orders and price-led listings. Two of these are foldable, which keeps freight per unit down.
+Core | 7 models | US$200-261 | The range most distributors carry. 4D, SL track and zero gravity all appear inside this band.
+Flagship | 3 models | US$379-488 | Showroom and premium retail: the 4D SL track model and the two luxury 4D chairs.
+All prices are per unit, FOB, indicative and tiered by quantity. Freight, insurance, duties and destination charges are quoted separately.
+What moves a massage chair price, model by model →
+## How the minimum order actually works
+- The minimum sits on each model, not on the order. One unit on ten of the fourteen models, two units on four - the two leather models and two 8D full-body models.
+- Mixing models is normal. A first shipment often carries four or five models; because the minimum is per model, mixing does not raise it.
+- Price steps down with quantity. The tier is agreed in the quotation, per model, so a large run on one chair does not change the price of another.
+- Samples come before the run. One unit is enough to check the mechanism, the upholstery and the packaging before committing to a quantity.
+## What the price includes
+- Unit price, FOB, per model and per quantity tier
+- Export carton as specified in the quotation
+- OEM logo, colour, material and packaging when specified
+- CE and RoHS documentation for the product line
+## What it does not include
+- Sea or air freight, insurance and destination charges
+- Import duties and local taxes
+## Shipping and lead time
+Samples usually travel by express courier, small batches by air freight, and volume orders by sea freight, FCL or LCL. Standard orders ship 15-20 days after deposit; customised orders take 25-35 days.
+Carton dimensions and gross weight are confirmed per model in writing rather than averaged into a table, because they change with the carton specification. That is also why we do not publish one capacity figure for the whole range.
+How a 40HQ container is loaded →
+Air freight or sea freight for a first order →
+Container loading calculator →
+What a massage chair really costs to land →
+Alibaba store or factory direct →
+## Payment terms
+30% deposit to start production and 70% before shipment, by T/T. The balance is released against a bill of lading copy and a pre-shipment inspection, so neither side is out of pocket on the other’s word.
+Payment terms on a first order →
+Warranty and spare parts on a first order →
+## Certification
+ISO 9001:2015 under certificate GXLH41025Q11354R0M, plus CE test documentation (EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU) and RoHS Directive 2011/65/EU documentation, held per product line. The site was assessed by TÜV Rheinland in August 2026.
+What CE certification a massage chair needs for the EU →
+Every verifiable factory figure on one page →
+Search products
+## Categories All Products Massage Chairs Massage Cushions Massage Pillows Air Compression Foot Massagers Massage Mattresses
+14 product selections
+### 8D Zero Gravity SL Track Massage Chair
+OEM / ODM · Factory direct
+From US$235 · MOQ 1 unit
+View Product Details →
+### Zero Gravity Full Body Massage Chair
+OEM / ODM · Factory direct
+From US$199 · MOQ 2 units View Product Details →
+### 8D Full Body Massage Chair Zero Gravity Leather
+OEM / ODM · Factory direct
+From US$240 · MOQ 2 units View Product Details →
+### 8D Zero Gravity Electric Full Body Massage Chair
+OEM / ODM · Factory direct
+From US$227 · MOQ 2 units View Product Details →
+### 8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress
+OEM / ODM · Factory direct
+From US$200 · MOQ 1 units View Product Details →
+### Luxury 4D Leather Massage Chair
+OEM / ODM · Factory direct
+From US$210 · MOQ 2 units View Product Details →
+### Luxury 4D Zero Gravity Massage Chair with 180° Reclining
+OEM / ODM · Factory direct
+From US$420 · MOQ 1 units View Product Details →
+### 8D Zero Gravity Foldable Shiatsu Massage Chair
+OEM / ODM · Factory direct
+From US$176 · MOQ 1 units View Product Details →
+### 8D Zero Gravity Shiatsu Roller Massage Chair
+OEM / ODM · Factory direct
+From US$178 · MOQ 1 units View Product Details →
+### 4D Full Body Massage Chair Zero Gravity SL Track
+OEM / ODM · Factory direct
+From US$379 · MOQ 1 units View Product Details →
+### Electric Full Body Massage Chair
+OEM / ODM · Factory direct
+From US$261 · MOQ 1 unit View Product Details →
+### Trending 4D Full Body Massage Chair
+OEM / ODM · Factory direct
+From US$235 · MOQ 1 units View Product Details →
+### Luxury 4D Shiatsu Massage Chair
+OEM / ODM · Factory direct
+From US$488 · MOQ 1 units View Product Details →
+### OEM Multifunctional Massage Chair
+OEM / ODM · Factory direct
+From US$138 · MOQ 1 units View Product Details →
+## Massage chair manufacturer, not a trading company
+LEMESY is a massage chair manufacturer with its own production site in Fu’an, Ningde, Fujian, China. The factory was founded in 2018, runs on 5,000-10,000 m² with 51-100 staff, and builds all fourteen chair models on the same line that ships wholesale orders - we do not buy finished chairs from a third-party workshop.
+The quality system is ISO 9001:2015 (certificate GXLH41025Q11354R0M, valid until 8 September 2028) covering the production of massage chairs and portable massagers. The site was assessed by TÜV Rheinland on 12 August 2026. Product compliance is CE and RoHS test documentation held per product line.
+As a wholesale supplier we quote FOB, CIF or EXW per destination, ship to importers, distributors, retailers and private-label brands, and list the same figures on the factory facts page so you can check them line by line.
+## Questions buyers ask before a wholesale order
+What is the minimum order for wholesale massage chairs?
+One unit per model on ten of the fourteen models, and two units on four. The minimum applies per model, not per order, so it does not grow when you mix models.
+Can I mix models in one order?
+Yes. Mixed orders are common for a first shipment. Because the minimum sits on each model rather than on the order, adding models does not raise it.
+What do the chairs cost?
+From US$138 to US$488 per unit FOB, quoted per model and tiered by quantity. The band table above shows which models sit where; the exact price for your quantity is confirmed in the quotation.
+What are the payment terms?
+30% deposit to start production and 70% before shipment, by T/T, with the balance released against a bill of lading copy and a pre-shipment inspection.
+What is the lead time?
+15-20 days after deposit for standard orders, and 25-35 days for customised orders.
+Can you put my brand on the chairs?
+Yes. OEM covers logo, colour, material and packaging on an existing model. ODM covers new appearance, function development and a private mould, which is a separate project with its own timeline. Are you a massage chair manufacturer or a trading company?
+A manufacturer. LEMESY has its own production site in Fu’an, Ningde, Fujian, founded in 2018, and builds all fourteen chair models in-house. The quality system is ISO 9001:2015 (certificate GXLH41025Q11354R0M). Do you make OEM massage chairs for private-label brands?
+Yes. OEM covers logo, colour, material and packaging on an existing model, and ODM covers new appearance, function development and a private mould. Both routes start from an approved sample unit.
 
 # Guides and articles
 
@@ -2085,7 +2376,14 @@ Home / Blog / How minimum order quantity really works
 BUYER GUIDE · 11 MIN READ
 # How Minimum Order Quantity Really Works (And What a First Order Actually Costs)
 Most MOQ conversations start in the wrong place. Buyers ask “what is your MOQ” as if it were one number, and suppliers answer “1 unit” or “50 units” as if that settled it. It does not. MOQ is at least three different numbers, and the one that decides what your first order costs is usually not the one printed in the listing.
-Updated 9 December 2026 · LEMESY engineering team
+Updated 24 December 2026 · LEMESY engineering team
+## What is the minimum order requirement?
+The minimum order requirement at LEMESY is one unit per model on most massage chairs, two units on four of the fourteen chairs, and five units on cushions, pillows, foot massagers and compression boots. The minimum applies to each model rather than to the order total, so several models can be combined in one shipment without raising it. A sample unit can be ordered before production on every model.
+MOQ per model | What it covers | Examples | Price from, FOB
+1 unit | 10 of the 14 massage chairs | 8D Zero Gravity SL Track (US$235-260), Luxury 4D Zero Gravity 180° (US$420-450), Luxury 4D Shiatsu (US$488-539) | US$138 (OEM Multifunctional chair)
+2 units | 4 massage chairs and the infrared mat | Luxury 4D Leather (US$210-245), 8D Full Body Leather (US$240-290), 8D Zero Gravity Electric (US$227-263), Zero Gravity Full Body (US$199-265); Infrared Massage Mattress (US$21.40-29) | US$199 (chair) · US$21.40 (mat)
+5 units | Cushions, pillows, foot massager and compression boots | Seat Massage Cushion (US$34-38), Shiatsu Neck Massage Pillow (US$11.50-14), Foot & Calf Massager (US$140-160), Air Compression Leg Recovery Boots (US$45-51) | US$11.50 (pillow)
+Prices are per unit, FOB, indicative and tiered by quantity. The table above is the published minimum on each model; the tier a given order lands in is settled in the quotation. For the model-by-model price ladder, see the 14-chair specification table or the wholesale range .
 ## 1. MOQ is three numbers, not one
 When a supplier quotes an MOQ, ask which of these three they mean - the answers are often very different:
 - Per model - the smallest quantity of one SKU the line will run.
@@ -2179,6 +2477,12 @@ What deposit percentage, and what document releases the balance? | Ties each pay
 - A price that does not move between 10 and 1,000 units - either the tiers are decorative or the cheap end is not actually available.
 - An MOQ that changes after the deposit is paid - the clearest possible signal about how the rest of the order will go.
 None of these are fatal on their own. Together they describe a supplier whose quoted numbers are not derived from their own material costs - and a first order is the worst place to find that out.
+## Questions buyers ask
+What is the minimum order requirement? One unit per model on ten of the fourteen massage chairs, two units on four chairs and on the infrared massage mattress, and five units on cushions, pillows, the foot and calf massager and compression boots. The minimum applies per model, not per order.
+Can I order a sample before a bulk order? Yes. A sample unit is available before production on every model, and samples usually travel by express courier.
+Can I mix models in one order? Yes. Because the minimum sits on each model rather than on the order, several models can be combined in one order or one container without raising it.
+Does a custom logo or packaging change the MOQ? The figures above apply to stock colours and stock packaging. Once colour, logo or packaging changes, the constraint moves to the printed carton or the material roll, and the quantity is confirmed per model in the quotation.
+What deposit and lead time apply? 30% deposit to start production and 70% before shipment by T/T. Standard orders ship 15-20 days after the deposit; customised orders take 25-35 days.
 ### Want the ladder and lead time for a specific model?
 We manufacture massage chairs, cushions, pillows and compression products in Ningde, Fujian - MOQ from 1 unit on chairs, 30% deposit, 15-20 day lead time, OEM and ODM, CE and RoHS documentation per product line.
 See massage chairs → Request a tier ladder →
@@ -2623,7 +2927,7 @@ URL: https://lemesy.com/compare-sl-track-vs-s-track.html
 COMPARISON
 # SL track vs S track vs L track: what the difference means for buyers
 An S track follows the spine to the hips, an L track continues under the seat, an SL track does both. Coverage, cost and what to confirm before ordering.
-Updated 28 November 2026
+Updated 24 December 2026
 An S track follows the curve of the spine from the neck down to the hips. An L track continues past the hips and under the seat, reaching the glutes and upper thighs. An SL track combines both: the S curve at the top, the L extension at the bottom. What a buyer actually feels is how far down the massage reaches. In our own range the eight chairs listed with an SL track run from US$178 to US$539; the six with no track listed run from US$138 to US$273.
 ## The three track shapes
 The track is the guide the rollers ride on. Its shape decides which part of the body the mechanism can reach - and that is a more consequential decision than how many Ds the maker prints on the box.
@@ -2632,6 +2936,17 @@ S track | An S-shaped guide that follows the spine | Neck to the lower back and 
 L track | A longer guide that continues under the seat | Neck, glutes and upper thighs | Buyers who want glute and hamstring coverage
 SL track | The S curve at the top, the L extension at the bottom | Neck through to the buttocks and thighs | Most current mid-range and premium chairs
 In a chair we supply, an SL track means the rollers ride on a guide shaped like an “SL”: they start around the neck and travel down to the buttocks and upper thighs. A pure S track stops at the hips; a pure L track trades some of the upper-back contouring for the extra reach below.
+## L track massage chair: what it reaches and what it gives up
+An L track keeps the S-shaped guide at the top and adds a longer run that continues past the hips and under the seat. In use, the rollers reach the lower back, the glutes and the upper thighs - the area most S-track chairs leave out. That extra reach is what buyers mean when they ask for an L track massage chair.
+The trade-off sits at the other end. Because the guide is built for reach below the seat rather than for a tight curve at the top, an L track gives up some of the upper-back contouring an S track can be tuned for. If your customers buy for neck and shoulder relief, S or SL usually suits them better; if they buy for glutes and hamstrings, L track is the shape to ask for.
+What it decides | S track | L track | SL track
+Path | Follows the spine to the hips | Follows the spine, then continues under the seat | Both: S curve at the top, L extension at the bottom
+Where the rollers reach | Neck to the lower back and hips | Lower back, glutes and upper thighs | Neck to the buttocks and upper thighs
+Upper-back contouring | Strongest, tuned to the spine curve | Less than S or SL | Keeps the S curve
+Best for | Neck and shoulder relief | Glute and hamstring coverage | Buyers who want both
+In our 14-chair range | Not listed as S track on any model | None currently listed | Eight models, US$178-539
+Three questions settle whether a chair really delivers it: how long the track is in centimetres, whether the rollers visibly travel under the seat in a video demo, and whether the travel shortens when the backrest is fully reclined. Ask for all three before you compare quotes.
+None of the fourteen chairs in our current range is listed as a pure L track; eight are SL track, which keeps the under-seat reach and adds the S curve at the top. See the eight SL track models , or ask us for the track specification on any model.
 ## Why the track matters more than the number of Ds
 The D count describes how the rollers move. The track describes where they can move at all. A 4D mechanism on a short track still works a small area; a 3D mechanism on a long SL track works a much larger one. If you are comparing two chairs and can only get one data point, ask for the track.
 This is also where the specification sheets get vague. “SL track” alone tells you the shape, not the length. Two SL-track chairs can differ by 20 cm of roller travel, and that difference shows up immediately in a demo - usually as whether the chair reaches the glutes at all.
@@ -2645,6 +2960,7 @@ This is also where the specification sheets get vague. “SL track” alone tell
 Our chairs run from US$138 to US$488, and the models are not priced by track alone - upholstery, airbag count and mechanism all move the number. Two examples where the track is stated explicitly:
 - The 8D Zero Gravity SL Track Massage Chair at US$235 is built on an SL track, which is where its glute and thigh coverage comes from.
 - The Luxury 4D Zero Gravity Massage Chair with 180° reclining at US$420 uses an extended SL track alongside AI body detection and wave airbags.
+All eight SL track models, with price, MOQ and label, are listed on the SL track massage chair page .
 For any other model, ask us for the track specification rather than assuming it from the name. We would rather send the sheet than have you plan a container around a guess.
 ## Questions buyers ask
 Is SL track better than S track? It reaches further, not necessarily deeper. An SL track continues past the hips to the glutes and upper thighs, while an S track stops at the hips. If your customers expect glute coverage, SL is the specification to ask for; if the chair is positioned on upper-back relief, an S track can be tuned more tightly.
@@ -2652,10 +2968,12 @@ What does SL track actually mean? The rollers ride on a guide shaped like an “
 Does a longer track cost more? Usually, but not on its own. In our range chairs run from US$138 to US$488, and upholstery, airbag count and mechanism move the price as much as the track does.
 How do I check the track without sitting on the chair? Ask for the track length in centimetres and a video of the roller travel in a full programme. The travel should visibly continue past the seat into the glute area.
 Can the track be customised for an OEM order? The track is part of the mechanism, so changing it is a development project rather than a branding option. Logo, colour, material and packaging are standard OEM scope; mechanism changes are quoted as ODM work.
+What is an L track massage chair? An L track is a roller guide that follows the spine and then continues under the seat, so the rollers reach the lower back, the glutes and the upper thighs. It gives up some of the upper-back contouring an S track can be tuned for.
 ### Need the track specification for a specific model?
 Tell us which chairs you are shortlisting and we will send the track type, track length and roller travel for each, alongside MOQ and current pricing at your volume.
 See massage chairs → Request specifications →
 ## Related reading
+- SL track massage chairs: the eight models, prices and MOQ
 - Massage chair sourcing guide: start to container
 - 4D vs 8D: what the numbers mean
 - Is zero gravity worth it?

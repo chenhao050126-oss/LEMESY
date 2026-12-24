@@ -29,6 +29,8 @@ Key facts:
 
 - [llms-full.txt](https://lemesy.com/llms-full.txt): the complete readable text of every product page, sourcing guide, comparison and article on this site, in one file. Use it when you need the detail behind the summaries below.
 
+Last updated: 2026-12-24
+
 ## Products
 
 - [8D Zero Gravity SL Track Massage Chair](https://lemesy.com/product-8d-massage-chair.html): 8D massage mechanism with SL track, zero gravity recline. From US$235, MOQ 1 unit.
@@ -55,6 +57,9 @@ Key facts:
 
 - [All products](https://lemesy.com/products.html)
 - [Massage chairs](https://lemesy.com/chairs.html)
+- [4D massage chairs](https://lemesy.com/4d-massage-chair.html): five 4D models, US$210-488 FOB, MOQ 1 unit per model, OEM/ODM
+- [SL track massage chairs](https://lemesy.com/sl-track-massage-chair.html): eight SL track models, US$178-539 FOB, MOQ 1 unit per model, OEM/ODM
+- [Wholesale massage chairs](https://lemesy.com/wholesale-massage-chairs.html): wholesale price bands, MOQ per model, payment terms, lead time and OEM/ODM
 - [Massage cushions](https://lemesy.com/cushions.html)
 - [Massage pillows](https://lemesy.com/pillows.html)
 - [Air compression](https://lemesy.com/compression.html)
@@ -67,6 +72,7 @@ Key facts:
 - [Factory](https://lemesy.com/factory.html): production site in Ningde, Fujian
 - [OEM & ODM](https://lemesy.com/oem-odm.html): customization scope — logo and branding, colours and materials, appearance design, packaging, function and programme development, private mould development
 - [Quality](https://lemesy.com/quality.html): CE and RoHS certification coverage per product line
+- [Factory facts](https://lemesy.com/factory-facts.html): verifiable company facts - founded 2018, 51-100 staff, 5,000-10,000 m2, ISO 9001:2015 certificate GXLH41025Q11354R0M, TUV Rheinland onsite check 12 August 2026
 - [Contact](https://lemesy.com/contact.html): inquiry form, email and WhatsApp
 
 ## Official storefronts
@@ -83,7 +89,7 @@ Key facts:
 ## Comparison and buying guides
 
 - [4D vs 8D Massage Chair: What the Numbers Actually Mean](https://lemesy.com/compare-4d-vs-8d-massage-chair.html): 2D, 3D and 4D describe how the rollers move. 8D does not. What each term means, why the label does not track price, and the five specifications to compare instead.
-- [SL Track vs S Track: What the Difference Means for Buyers](https://lemesy.com/compare-sl-track-vs-s-track.html): An S track stops at the hips, an L track continues under the seat, an SL track does both. What each reaches, what it costs, and the number to ask for before ordering.
+- [SL Track vs S Track vs L Track Massage Chair: What to Compare](https://lemesy.com/compare-sl-track-vs-s-track.html): S, L and SL track compared - what each reaches, the upper-back and glute trade-off, what to confirm in centimetres, and the track type on all 14 LEMESY chairs.
 - [Is Zero Gravity Worth It on a Massage Chair?](https://lemesy.com/compare-zero-gravity-massage-chair.html): What the position actually does, where the feature earns its price, where it does not, and the wall-clearance figure to check before planning a showroom or a container.
 - [All 14 Massage Chairs Compared: Specification Table](https://lemesy.com/massage-chair-comparison.html): every chair in the range in one table - model number, mechanism label, rated power, track, heat, folding, voice control, cabinet size and MOQ; what is identical across all 14, what the table deliberately leaves out, and four filters for shortlisting.
 
