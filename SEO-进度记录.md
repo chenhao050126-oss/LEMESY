@@ -60,6 +60,15 @@
 
 > 2026-12-25 Bing 补提交：用 URL Submission 再提交 41 条（12-15 清单外、尚未在已索引明细里的 URL），返回 Success: 41 URLs submitted；今日共提交 45 条、配额剩 55，Submitted Urls 列表已覆盖 59 条。下次看 Bing 索引是否从 19 往上走。
 
+> 2026-12-25 GBP 尝试：浏览器用 fjlms6251@gmail.com 在 business.google.com 走完名称/类别（选中「制造商」）/地址（福建省→宁德市→福安市，街道 `3rd Floor, No.59, Xitan Town Industrial Zone`），点「下一步」后页面红字提示「依据国际制裁的规定，我们不能接受该地区的商家。」（两次提交同一提示）。未进入电话/网站/简介/验证步骤；该账号后台显示「您尚未添加任何商家」。截图 outputs-gbp/。
+
+> 2026-12-25 Bing Places（用户 12:20 重新授权后继续）：用 fjlms6251@gmail.com 的 Google 账号登录 bingplaces.com；搜 "Fujian Lemesy Electronics" / "LEMESY" 无已有条目 → 新建。三步向导已提交，档案已保存但状态是「需要验证 / 立即验证以发布列表」。管理链接 https://www.bing.com/forbusiness/singleEntity?bizid=6a273b35-a3fb-4479-b462-d5854df48a8e （bizid 6a273b35-a3fb-4479-b462-d5854df48a8e）。
+> - 类别（中文下拉，无 massage chair 项）：主要=家具制造商；其他=批发商、家具批发商。
+> - 地址被接受，页面显示为 `3rd Floor, No.59, Xitan Town Industrial Zone, Fu'an City, Ningde, Fujian Province 355000, 中国`；**邮编 355000 是页面必填、子代理按福安市补填的，未从官网核实**。电话 +86 153 5913 2594、网站 https://lemesy.com/ 已保存。
+> - 验证：第 3 步「验证企业列表」问「你希望我们如何发送你的验证 PIN?」，可选项只有「邮件」，按钮「重新开始」「请求 PIN」，下方「无法立即验证? 稍后验证」。已点「稍后验证」，未请求 PIN。
+> - 未验证前描述/照片/营业时间全部禁用（页面提示「商业验证通过后，你将能够添加或更新商业信息。」）。文案包里的描述 591 字符 > 页面 500 上限，验证后要截断再填。
+> - 截图 32 张：outputs-bingplaces/（01…32）。
+
 > 2026-12-22 记录：用户已在 GSC 对今天列的 14 个 URL 全部点了「请求编入索引」（3 篇新文章 + about + cushions + quality + chairs + 靠垫产品页 + blog + 枕头/气压靴/足疗机/红外垫 4 页 + oem-odm）。下一步只需观察，不要再改这些页面。
 
 > 2026-12-23 记录：用户已对 factory.html、mats.html、product-4d-full-body-chair.html、massage-chair-comparison.html 四个 URL 点了「请求编入索引」。
