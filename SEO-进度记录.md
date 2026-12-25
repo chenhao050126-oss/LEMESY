@@ -69,6 +69,8 @@
 > - 未验证前描述/照片/营业时间全部禁用（页面提示「商业验证通过后，你将能够添加或更新商业信息。」）。文案包里的描述 591 字符 > 页面 500 上限，验证后要截断再填。
 > - 截图 32 张：outputs-bingplaces/（01…32）。
 
+> 2026-12-25 Crunchbase 尝试：浏览器对 fjlms6251@gmail.com 点 「Log in with Google」→ 页面 `Login error / Login failed! Please register an account first or log in with an email/password if you have an existing Crunchbase account`（该 Google 账号还没有 Crunchbase 账号）；改点 「Register with Google」授权后页面同时弹出 `Oops! There was a problem!` 与 Cloudflare `Please Verify You're a Human`（Turnstile 控件，Ray ID a6f5f7a64b35c4f6-LAX）。按边界停住，未输入密码/验证码，未进入 Add a company，公司页未创建。截图 outputs-crunchbase/01–03。等用户手动过人机验证后再继续。
+
 > 2026-12-22 记录：用户已在 GSC 对今天列的 14 个 URL 全部点了「请求编入索引」（3 篇新文章 + about + cushions + quality + chairs + 靠垫产品页 + blog + 枕头/气压靴/足疗机/红外垫 4 页 + oem-odm）。下一步只需观察，不要再改这些页面。
 
 > 2026-12-23 记录：用户已对 factory.html、mats.html、product-4d-full-body-chair.html、massage-chair-comparison.html 四个 URL 点了「请求编入索引」。
