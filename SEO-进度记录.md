@@ -69,7 +69,10 @@
 > - 未验证前描述/照片/营业时间全部禁用（页面提示「商业验证通过后，你将能够添加或更新商业信息。」）。文案包里的描述 591 字符 > 页面 500 上限，验证后要截断再填。
 > - 截图 32 张：outputs-bingplaces/（01…32）。
 
-> 2026-12-25 Crunchbase 尝试：浏览器对 fjlms6251@gmail.com 点 「Log in with Google」→ 页面 `Login error / Login failed! Please register an account first or log in with an email/password if you have an existing Crunchbase account`（该 Google 账号还没有 Crunchbase 账号）；改点 「Register with Google」授权后页面同时弹出 `Oops! There was a problem!` 与 Cloudflare `Please Verify You're a Human`（Turnstile 控件，Ray ID a6f5f7a64b35c4f6-LAX）。按边界停住，未输入密码/验证码，未进入 Add a company，公司页未创建。截图 outputs-crunchbase/01–03。等用户手动过人机验证后再继续。
+> 2026-12-25 Crunchbase（用户手动过了 Cloudflare 人机验证后创建成功）：公司页 https://www.crunchbase.com/organization/fujian-lemesy-electronics-co-ltd 。登录账号 fjlms6251@gmail.com（页面显示 Welcome back, FJLMS）。已保存：名称 Fujian Lemesy Electronics Co., Ltd.；网站 lemesy.com；LinkedIn；总部 Fuan, Fujian, China；Founded 2018（公开页对未登录访客显示 obfuscated）；员工 51-100；行业 Consumer Goods、Health Care、Manufacturing（Furniture 没落库）；Operating Status Active；类型显示 Private（表单无 Manufacturer 选项）。
+> - 平台限制：Short description 上限 140 字符，实际保存 137 字符（…plus cushions, pillows, compression boots.）；Full Description 619 字符版被拒（`The current input is invalid because it fails one or more business validations`），最终 531 字符版保存成功（缺 ISO/CE 句）。
+> - 随后又提交一版 501 字符、含 `ISO 9001:2015 certified; CE and RoHS documentation per model.` 的 Full Description，保存页显示 `Edit successfully made! Your edits have been submitted. They may take a few minutes to appear.`；但未登录 web_fetch 公开页两次（编辑后约 2 分钟内）仍返回旧版 About 文本，是否已生效待复查。
+> - 截图 outputs-crunchbase/ 01–13。
 
 > 2026-12-22 记录：用户已在 GSC 对今天列的 14 个 URL 全部点了「请求编入索引」（3 篇新文章 + about + cushions + quality + chairs + 靠垫产品页 + blog + 枕头/气压靴/足疗机/红外垫 4 页 + oem-odm）。下一步只需观察，不要再改这些页面。
 
