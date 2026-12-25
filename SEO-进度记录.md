@@ -5,6 +5,55 @@
 
 ---
 
+## 2026-12-24 收工版 · Semrush 对标 + 4D/MOQ/SL 轨道/wholesale 改造 + AI 推荐流量批次
+
+### 一、Semrush 三家对标（只读，共享席位每日限额）
+- 被限额挡住：Organic Research、Top Pages、Keyword Overview（「每天的报告有限」）；可用：Compare Domains、Keyword Gap、Keyword Magic、Traffic Analytics。
+- 三家自然流量几乎为 0（估算）：lhwell 1–3 次/月（AS 6、16–23 词）、massagechair8 0（AS 2、1 词）、yimixchair 无数据（US 库 0 词）、lemesy 0（AS 2、3 词）。
+- lhwell 靠玉石床 / L 轨道 / 枕头床垫工厂词拿排名；massagechair8 只 1 词（commercial massage chair for airports #54）；lemesy 已排 3 词：what is a 4d massage chair #72、minimum order requirement #86、sl track #60。
+- 高意图词：sl track massage chair 210/KD3；l track massage chair 260/KD14；massage chair l track 90/KD4；what is a 4d massage chair 90/KD7；sl track 50/KD4；minimum order requirement 50/KD7；massage chair manufacturers 70/KD14；massage chair supplier 40/KD38；factory 簇 370、manufacturer 簇 310、supplier 簇 220、wholesale 簇 210、OEM 30。
+- 产出：`Semrush对标-关键词与页面优化方案.md`、截图 `outputs-semrush/`。
+
+### 二、站内改造（全部已上线，GitHub 推送触发 Vercel 自动部署；Vercel CLI token 已失效改用 GitHub）
+1. **4d-massage-chair.html**：首段加定义；H2 改 What is a 4D massage chair?（锚点 guide-what 保留）；新增 4D vs 8D 对比表（表头 1 行 + 4 行 × 3 列）；FAQ 6→7 条（新增定义问答、改 4D vs 8D 答案、修 JSON-LD 的 &ndash;）；og:title/twitter:title 从 Massage Cushions 改回；meta description 以问句开头。提交 ff51082 + sitemap 62a4c4b；线上自检 7=7。
+2. **blog-minimum-order-quantity.html**：新增 H2 What is the minimum order requirement? + 首段直答 + MOQ 分层表（1 台 10 款 / 2 台 4 款 + 红外垫 / 5 台 4 个小件，含起价）；可见 FAQ 5 条 + FAQPage schema 5 条；title 改 Minimum Order Requirement for Massage Chairs | LEMESY；日期 2026-12-24。
+3. **compare-sl-track-vs-s-track.html**：新增 H2 L track massage chair: what it reaches and what it gives up + 3 段 + S/L/SL 对比表（5 行 × 4 列：S 轨 0 款、L 轨 0 款、SL 轨 8 款 US$178–539）；新增 SL 页链接 3 处；FAQ 5→6 条（加 What is an L track massage chair?）；title 改为含 L track。
+4. **新建 sl-track-massage-chair.html**：8 张 SL 型号卡（8D SL Track $235、8D Leather $240 MOQ2、Luxury 4D 180° $420、Luxury 4D Shiatsu $488、8D Shiatsu Roller $178、4D SL Track $379、Trending 4D $235、Electric $261）；3 张表（概览 / 轨道对比 / 8 款并排）；FAQ 6 条 + schema；ItemList 8；breadcrumb；title SL Track Massage Chair Manufacturer & Wholesale | LEMESY。
+5. **wholesale-massage-chairs.html**（12-23 已有，不是新建）：title 改 Massage Chair Manufacturer & Wholesale Supplier | LEMESY；H1 改为 Massage chair manufacturer and wholesale supplier, direct from the factory（eyebrow 同改）；新增小节「Massage chair manufacturer, not a trading company」（2018 成立、5,000–10,000 ㎡、51–100 人、ISO 9001 GXLH41025Q11354R0M、TÜV Rheinland 2026-08-12，均取自 factory-facts）；FAQ 6→8 + schema 8。
+6. **index.html** title 改 Massage Chair Manufacturer & OEM/ODM Wholesale | LEMESY + meta description；H1 未动（怕影响海报版式）。
+7. 内链：chairs.html 加 SL 集合页入口；14 个椅子产品页 pdp-note 加 All eight SL track models。
+8. 提交 a291569（21 文件）+ sitemap ba68c44；IndexNow 6 URL 200；线上 5 URL 核对通过。
+
+### 三、AI 推荐流量（AEO）批次
+- **robots.txt**：显式放行 8 个 AI 爬虫（GPTBot / OAI-SearchBot / ChatGPT-User / ClaudeBot / PerplexityBot / Google-Extended / Applebot-Extended / CCBot），均 Allow: / + Disallow: /api/，保留 Sitemap 行（39 行）。
+- **llms.txt**：分类区加 4D / SL track / Wholesale 三条；公司区加 factory-facts；SL 对比页条目改含 L track；末尾 Last updated: 2026-12-24。
+- **build_llms_full.py** 加 COLLECTIONS 区块（4d / sl-track / wholesale 全文）；llms-full.txt 重建 332,903 字符 / 59,020 词。
+- **15 个核心页**（index、products、chairs、4d、sl-track、wholesale、oem-odm、factory、quality、about、cushions、pillows、compression、foot、mats）加可见 `Updated 24 December 2026` + WebPage JSON-LD dateModified 2026-12-24；全站 17 页带 2026-12-24 日期。
+- sitemap 59 条（lastmod 更新）；**IndexNow 全量 59 条 200 OK**；提交 58943bd + 7fb73f6；线上抽查 5 页通过。
+
+### 四、交付文件
+- `按摩椅独立站对标清单20家.md`（13 家中国工厂站 + 7 家品牌站，全站已打开核验）
+- `Semrush对标-关键词与页面优化方案.md`
+- `AI提及监测-20问与记录表.md`（4 类 × 5 题，月度记录表）
+
+### 明天从这里开始（12-25）
+**只有用户能做（可直接推）**
+1. GSC 请求编入索引（每天约 10 条）：sl-track-massage-chair.html、blog-minimum-order-quantity.html、compare-sl-track-vs-s-track.html、wholesale-massage-chairs.html；4d-massage-chair.html 若 12-24 没点也一起点。
+2. Bing Webmaster：查已索引 vs 已提交（12-15 时 48 提交只 16 收录），提交上面几个新 URL；确认 www 旧版是否还在索引里。
+3. 建 Google Business Profile（Manufacturer、20 张实拍、10 条 Q&A）+ Bing Places；注册 Crunchbase。
+4. 可选：跑第一轮 AI 20 问（或留到每月 5 日固定跑）。
+
+**我这边还能做（等指令）**
+- LinkedIn 公司页 Pulse 第一篇（把哪篇站内文章改写成 Pulse 版，建议 4D vs 8D 或 MOQ）
+- 已发 YouTube 视频补章节时间戳 + 描述区规格/交期 + 官网 UTM 链接
+- Crunchbase 公司档案文案、Europages / Kompass / EC21 注册资料包
+- Bing 收录跟踪记录
+
+**红线**
+- 不要重复提交已收录 URL；不买外链；不要为流量做没有的产品页（jade bed / airport 投币椅除非乐美斯自己生产）。
+
+---
+
 > 2026-12-22 记录：用户已在 GSC 对今天列的 14 个 URL 全部点了「请求编入索引」（3 篇新文章 + about + cushions + quality + chairs + 靠垫产品页 + blog + 枕头/气压靴/足疗机/红外垫 4 页 + oem-odm）。下一步只需观察，不要再改这些页面。
 
 > 2026-12-23 记录：用户已对 factory.html、mats.html、product-4d-full-body-chair.html、massage-chair-comparison.html 四个 URL 点了「请求编入索引」。
