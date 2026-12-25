@@ -5,6 +5,54 @@
 
 ---
 
+## 2026-12-25 收工版 · GSC 4 URL + Bing 45 URL 提交 + 站外实体三平台（Crunchbase 成、GBP 拒、Bing Places 停）
+
+### 一、搜索结果提交
+1. **GSC**：用户已对 4 个 URL 点「请求编入索引」——blog-minimum-order-quantity.html、compare-sl-track-vs-s-track.html、4d-massage-chair.html、wholesale-massage-chairs.html（sl-track-massage-chair 页已被抓取，未点）。1–3 天后看是否变「已编入索引」。
+2. **Bing 站长工具**（只读核对）：Indexed 19 / Error 0 / Warning 1 / Excluded 2；Clicks 2、Impressions 11、Backlinks 2；sitemap 上次抓取 12-23，发现 58 条；Search Performance 仍有 1 条 www 旧 URL（https://www.lemesy.com/compare-sl-track-vs-s-track.html，Indexed successfully）；首页提示 "Your site does not have enough inbound links from high quality domains."
+3. **Bing 提交**：URL Submission 共提交 45 条（4 + 41），返回 `Success: 41 URLs submitted Succesfully`；今日提交 45、配额剩 55、Submitted Urls 列表覆盖 59 条。提交≠收录，等 1–2 周看索引数是否从 19 上升；若两周后 www 旧 URL 还在，用 Block URL 清理。
+
+### 二、站外实体三平台（账号 fjlms6251@gmail.com）
+1. **Google Business Profile**：未创建。走完名称/类别（选中「制造商」）/地址（福建省→宁德市→福安市，街道 `3rd Floor, No.59, Xitan Town Industrial Zone`），点「下一步」后页面红字 `依据国际制裁的规定，我们不能接受该地区的商家。`（两次同一提示）；该账号后台显示「您尚未添加任何商家」。未进入电话/网站/简介/验证步骤。截图 outputs-gbp/。
+2. **Bing Places**：档案已保存但**未验证、未发布**。`https://www.bing.com/forbusiness/singleEntity?bizid=6a273b35-a3fb-4479-b462-d5854df48a8e`
+   - 类别（中文下拉无 massage chair）：主要 `家具制造商`；其他 `批发商`、`家具批发商`。
+   - 地址被接受，页面显示 `3rd Floor, No.59, Xitan Town Industrial Zone, Fu'an City, Ningde, Fujian Province 355000, 中国`；**邮编 355000 是必填项、按福安补填，官网未写**。电话、网站已存。
+   - 验证：`/forbusiness/verification` 只有「邮件」一个选项，选中后（DOM value=Post）页面写「请确认你的通讯地址 / 我们将在 5-6 个工作日内将验证 PIN 邮寄到此地址。」→ 是**实体邮寄**，没有邮箱/短信方式。验证前描述/照片/营业时间都禁用。
+   - **用户决定不做**（「算了，不要了，这么麻烦」）：未点「请求 PIN」，没有信件寄出；此项关闭，不再跟进。
+3. **Crunchbase**：✅ 已创建并公开 https://www.crunchbase.com/organization/fujian-lemesy-electronics-co-ltd
+   - 已保存：名称、网站 lemesy.com、LinkedIn、总部 Fuan/Fujian/China、Founded 2018（公开页未登录显示 obfuscated）、员工 51-100、行业 Consumer Goods + Health Care + Manufacturing（Furniture 没落库）、Operating Status Active、类型 Private（表单无 Manufacturer 选项）、无融资/投资者。
+   - 限制：Short description 上限 140 字符 → 存 137 字符 `Massage chair manufacturer in Fu'an, Fujian, China: 14 models (4D, 8D, SL track, zero gravity) plus cushions, pillows, compression boots.`；Full Description 619 字符版被拒（`fails one or more business validations`）→ 531 字符版存成功（缺 ISO 句）→ 再提交 501 字符含 `ISO 9001:2015 certified; CE and RoHS documentation per model.` 版，保存页 `Edit successfully made!`，但未登录 web_fetch 两次仍显示旧版 About（到 `…function development.` 止）→ 待复查是否生效。
+   - 注册过程：Google 登录报 `Login failed! Please register an account first…`；Register with Google 后弹 Cloudflare Turnstile `Please Verify You're a Human`，用户手动完成验证后成功。
+
+### 三、文件
+- `LEMESY-三平台公司档案文案包.md`（更新：Bing Places 状态 + 453 字符简介；Crunchbase 实际字段与最终 501 字符全文；NAP 不变）
+- `gbp-photos\`（10 张 JPG，GBP/Bing 备用）
+- 截图：`outputs-gbp\`、`outputs-bingplaces\`（01–38）、`outputs-crunchbase\`（01–13）、`outputs-bing\`
+- 提交：9c27f00、ee436cb、d44f5b6、d24cae1、2db52ad（均只改 SEO-进度记录.md，不进线上）
+
+### 四、更正：箱规数据早已落地（12-21）
+- 工作区那份 `LEMESY-14款椅子箱规填报表.xlsx` 是**空模板**；用户 12-21 填回的数据已应用：19 个产品页均有 `Carton size / Gross weight / Carton volume / Loading`，对比表与装柜长文也用真实箱规。今天错说「箱规表还空着」，已向用户更正。
+- 实际还缺：**8 款椅子的产品展开尺寸（Size）**——product-4d-robotic-chair($240)、product-4d-zero-gravity-chair($199)、product-luxury-4d-shiatsu-chair($488)、product-luxury-4d-leather-chair($210)、product-4d-shiatsu-thai-chair($227)、product-modern-4d-track-recliner($178)、product-multifunctional-zero-gravity-chair($379)、product-electric-full-body-chair($261)；另有 3 小件缺 Size（坐垫、气压靴、足疗机）。目前 19 页里只有 8 页有 Size 行，对比表 14 行中 8 行 Product size 为「—」。
+- 两个箱规疑点仍待用户确认（12-21 起）：① Q1($176) 与 A4($194/210 档) 箱规完全相同 117×72×77 / 52 kg，且 Q1 产品页 Size 与箱规一字不差，疑似把产品尺寸当箱规；② A171(8D SL Track) 与 A174(8D 皮革) 各两两共用箱规，确认即可。（OEM Multifunctional $138 的 18.5 kg 用户已确认属实。）
+
+### 明天从这里开始（12-26）
+**只有用户能做**
+1. 给 8 款椅子（+3 小件）的**产品展开尺寸**（长×宽×高 cm），一行一款发我即可。
+2. 确认两个箱规疑点（Q1/A4 是否同尺寸；A171/A174 共用箱规）。
+3. GSC 看 12-25 那 4 个 URL 是否变「已编入索引」（只读，1–3 天）。
+4. 可选：跑第一轮 AI 20 问（AI提及监测-20问与记录表.md），或留到下月。
+
+**我这边可接（等指令）**
+- 收到 8 个尺寸后：填 8 个产品页 Size 行 + 对比表 Product size 8 行 + （sitemap / llms 如有变化）IndexNow
+- LinkedIn 公司页 Pulse 第一篇（4D vs 8D 或 MOQ 改写）
+- 已发 YouTube 视频的描述 + 章节时间戳 + UTM 链接
+- 复查 Crunchbase About 是否已刷新出 ISO 句
+- Bing 索引跟踪（19 → ?）
+
+**红线**：不再碰 GBP / Bing Places（用户已放弃）；不买外链；不重复提交已收录 URL；不编造未确认数字（邮编 355000 只存在 Bing Places 档案里，别搬到官网）。
+
+---
+
 ## 2026-12-24 收工版 · Semrush 对标 + 4D/MOQ/SL 轨道/wholesale 改造 + AI 推荐流量批次
 
 ### 一、Semrush 三家对标（只读，共享席位每日限额）
