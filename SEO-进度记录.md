@@ -65,7 +65,7 @@
 > 2026-12-25 Bing Places（用户 12:20 重新授权后继续）：用 fjlms6251@gmail.com 的 Google 账号登录 bingplaces.com；搜 "Fujian Lemesy Electronics" / "LEMESY" 无已有条目 → 新建。三步向导已提交，档案已保存但状态是「需要验证 / 立即验证以发布列表」。管理链接 https://www.bing.com/forbusiness/singleEntity?bizid=6a273b35-a3fb-4479-b462-d5854df48a8e （bizid 6a273b35-a3fb-4479-b462-d5854df48a8e）。
 > - 类别（中文下拉，无 massage chair 项）：主要=家具制造商；其他=批发商、家具批发商。
 > - 地址被接受，页面显示为 `3rd Floor, No.59, Xitan Town Industrial Zone, Fu'an City, Ningde, Fujian Province 355000, 中国`；**邮编 355000 是页面必填、子代理按福安市补填的，未从官网核实**。电话 +86 153 5913 2594、网站 https://lemesy.com/ 已保存。
-> - 验证：第 3 步「验证企业列表」问「你希望我们如何发送你的验证 PIN?」，可选项只有「邮件」，按钮「重新开始」「请求 PIN」，下方「无法立即验证? 稍后验证」。已点「稍后验证」，未请求 PIN。
+> - 验证：第 3 步「验证企业列表」问「你希望我们如何发送你的验证 PIN?」，可选项只有「邮件」，按钮「重新开始」「请求 PIN」，下方「无法立即验证? 稍后验证」。已点「稍后验证」，未请求 PIN。12-25 下午复查：点「立即验证」进入 /forbusiness/verification?bizid=…&verEntryPoint=3，选中该「邮件」选项（DOM value=Post）后页面显示「请确认你的通讯地址 / 我们将在 5-6 个工作日内将验证 PIN 邮寄到此地址。」（地址即工厂地址带 355000）——是**实体邮寄**，不是电子邮件；全页没有邮箱地址。未点「请求 PIN」，等用户决定是否走邮寄。账号菜单邮箱 = fjlms6251@gmail.com（档案页「电子邮件」栏为空）。截图 37、38。
 > - 未验证前描述/照片/营业时间全部禁用（页面提示「商业验证通过后，你将能够添加或更新商业信息。」）。文案包里的描述 591 字符 > 页面 500 上限，验证后要截断再填。
 > - 截图 32 张：outputs-bingplaces/（01…32）。
 
