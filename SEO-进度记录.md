@@ -33,6 +33,9 @@
 
 对照手册补齐 §4A：产出 `LEMESY-导流位与UTM清单-2026-12-26.md`（工作区根）+ `lemesy-utm-links.csv`（15 条）+ `utm-qr\`（4 张 564×564 二维码）+ `email-signature-lemesy.html`。UTM 枚举 11 个（新增登记 `quotation`）；7 个导流位：邮件签名→wholesale-massage-chairs、报价单/PI 页脚→massage-chair-comparison、WhatsApp 5 条话术（chairs / price-factors / MOQ / factory-facts / calculator）、PDF 目录→chairs、阿里店铺→wholesale、包裹插页→chairs、展会→wholesale（每场换 campaign）。15 条链接全部实测 200；带 UTM 时 canonical 仍为干净 URL。**未改站内任何文件**，待用户把链接接入各自渠道。
 
+- 12-26 傍晚：用户自己把 `https://lemesy.com/` 填进阿里国际站「公司资料 → 公司网址」栏并提交（截图里两行：`https://lemesy.en.alibaba.com/` + `https://lemesy.com/`；裸首页、未带 UTM）。曾有一版浏览器任务（D-28）尝试代填带 utm 的落地页，被用户「暂停」打断并 aborted，之后改为用户手填。
+- 12-26 交付 `LEMESY-LinkedIn-Pulse-01-8D-vs-4D.md`（公司页 Pulse 第一篇，765 词，标题三选一 + 首评 + 个人号短帖版 + 发布清单；链接带 utm_source=linkedin&utm_campaign=pulse-2027-01），待用户发布。
+
 ---
 ## 2026-12-25 收工版 · GSC 4 URL + Bing 45 URL 提交 + 站外实体三平台（Crunchbase 成、GBP 拒、Bing Places 停）
 
