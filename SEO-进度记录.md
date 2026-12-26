@@ -29,6 +29,11 @@
 
 ---
 
+## 2026-12-26 下午 · §4A 存量导流开闸（UTM 清单）
+
+对照手册补齐 §4A：产出 `LEMESY-导流位与UTM清单-2026-12-26.md`（工作区根）+ `lemesy-utm-links.csv`（15 条）+ `utm-qr\`（4 张 564×564 二维码）+ `email-signature-lemesy.html`。UTM 枚举 11 个（新增登记 `quotation`）；7 个导流位：邮件签名→wholesale-massage-chairs、报价单/PI 页脚→massage-chair-comparison、WhatsApp 5 条话术（chairs / price-factors / MOQ / factory-facts / calculator）、PDF 目录→chairs、阿里店铺→wholesale、包裹插页→chairs、展会→wholesale（每场换 campaign）。15 条链接全部实测 200；带 UTM 时 canonical 仍为干净 URL。**未改站内任何文件**，待用户把链接接入各自渠道。
+
+---
 ## 2026-12-25 收工版 · GSC 4 URL + Bing 45 URL 提交 + 站外实体三平台（Crunchbase 成、GBP 拒、Bing Places 停）
 
 ### 一、搜索结果提交
