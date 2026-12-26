@@ -3125,7 +3125,7 @@ Listed functions: Zero Gravity, Foldable, Vibration, Foot Massage, Healthcare.
 90 W · folding · heat · MOQ 1 unit
 Listed functions: Zero Gravity, Foot Massage, Eco-Friendly, Foldable.
 ## Questions this table usually raises
-Why is there no price column? Because a single FOB figure would be misleading in both directions. A 40HQ order at the top quantity tier and a five-unit sample order for the same chair do not share a price, and neither does the same chair shipped to Rotterdam versus Lagos. Send the model and volume and you get a real number for your case.
+Why are the prices shown as a range? Because a single FOB figure would be misleading in both directions. A 40HQ order at the top quantity tier and a five-unit sample order for the same chair do not share a price, and neither does the same chair shipped to Rotterdam versus Lagos. The range in the table runs from the lowest listed quantity tier to the highest, shown as indicative; send the model and volume and you get a real number for your case.
 Which model is the best seller? The four with the lowest minimum order and the 90 W builds see the most sample orders, because they let a new brand test a market cheaply. That is a statement about who buys them, not about which is better built.
 Can I mix models in one order? Yes. Mixed containers are normal on this range, and the lead time is driven by the slowest model in the mix rather than by the quantity. Customised mixed orders run to the 25-35 day band.
 What is not on this page that I should ask for? Carton dimensions and gross weight per model, airbag chamber count and placement for the configuration you want, recline angle and required wall clearance, and the spare-parts kit for the model. All four are confirmed per model in writing.
