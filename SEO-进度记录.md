@@ -1,5 +1,25 @@
 # lemesy.com SEO 进度记录
 
+## 2026-12-26 收工版 · 下周一（12-28）从这里开始
+
+**今天做完的四件事**
+1. 阿里国际站「公司资料 → 公司网址」已由用户填好并提交（两行：lemesy.en.alibaba.com + lemesy.com 裸首页，未带 UTM；之后不再改动该栏）。
+2. LinkedIn 公司页 Pulse 第一篇已发布（Cynthia Su 账号 / 公司页身份）：https://www.linkedin.com/pulse/8d-4d-number-massage-chair-what-14-models-taught-us-lemesy-vaklc ；稿子 `LEMESY-LinkedIn-Pulse-01-8D-vs-4D.md` + `LEMESY-LinkedIn-Pulse-01-直发版.txt`。个人号转发短帖 + 首评还没做。
+3. ChatGPT 20 问 AI 提及基线跑完（6.2 Sol High，网页搜索，每题新对话）：提到 LEMESY 11/20，引用 lemesy.com 7/20（全为首页），仅阿里 2/20（Q9 第 1 推荐、Q14 第 1 家），未提到 9/20（Q1–5 选型、Q10/16/18/19 流程）；内页引用 0。原始记录 `ai-mention-2026-12\chatgpt.md`，汇总 `ChatGPT-20问结果-2026-12.md`，截图 `shots\` 12 张。
+4. 记录表 `AI提及监测-20问与记录表.md` 已填 ChatGPT 20 行 + 每月汇总，并导出 `AI提及监测-20问与记录表-已填ChatGPT-2026-12.pdf`（工作区根；桌面那份 12-24 的 PDF 是空白模板，别再用）。
+
+**下周一优先做（按顺序）**
+1. **Bing 收录核查**（ChatGPT 搜索的地基；12-25 时 Bing Indexed 19 vs Google 45）。进 Bing Webmaster → URL 检查这 5 个页面是否已编入索引：compare-4d-vs-8d-massage-chair、compare-sl-track-vs-s-track、container-loading-calculator、blog-minimum-order-quantity、wholesale-massage-chairs。没收录就「提交 URL」（配额约 10/天）；顺手看 `www.lemesy.com` 旧 URL 是否还在索引、是否要 Block URL。
+2. **站内优化（待用户点头后动手，方案已跟用户讲过）**：① 上述 5 个内页顶部加 Short answer 块（40–60 词，带数字；目前 5 页有 FAQPage schema 但无 Short answer 块，container-loading-calculator 还缺 dateModified）；② 统一三处口径：ISO 9001 证书号 GXLH41025Q11354R0M 用纯文本写清（Q8 称「未能独立确认」）、TÜV Rheinland 评估日期 2026-08 属评估日非到期日（Q11/Q12）、交期口径 15–20 天 / 25–35 天（Q17 市场答案是 25–40 天）；③ 改完重建 llms-full + IndexNow。
+3. 可选：Perplexity / Gemini 补跑同一批 20 问（记录表这两列还空着）；Google 搜同一批题看 AI Overviews。
+
+**还挂在用户那边、没做的**
+- GSC 对 4 个「已发现-尚未编入索引」URL 点请求编入索引：factory-facts、factory、mats、product-4d-full-body-chair。
+- §4A 导流位：`email-signature-lemesy.html` 填姓名后贴进 Gmail 签名；报价单/PI 页脚加 `massage-chair-comparison` 链接；WhatsApp 5 条话术入库；PDF 目录 / 包裹插页 / 展会二维码交印（`utm-qr\`）。
+- LinkedIn：个人号转发短帖版 + 文章首评（文案在 `LEMESY-LinkedIn-Pulse-01-8D-vs-4D.md` 后半段）。
+
+---
+
 - 12-26 晚：ChatGPT 20 问 AI 提及基线跑完（6.2 Sol High，网页搜索，每题新对话）。读数：提到 LEMESY 11/20、引用 lemesy.com 7/20（**全部是首页**）、仅引用阿里档案 2/20（Q9、Q14）、未提到 9/20（Q1–5 选型 + Q10/16/18/19 流程）。内页引用 0 次。AI 主动写出三条存疑表述：Q8「未能独立确认 ISO 9001」、Q11/Q12「TÜV 评估 2026-08 到期」、Q11「无法独立访问官网」（实测 ChatGPT-User UA 抓首页/内页均 200，robots 放行，非站点拦截）。产出 `ai-mention-2026-12\chatgpt.md`（原始逐题记录）、`ChatGPT-20问结果-2026-12.md`（汇总）、`shots\` 12 张截图。Perplexity / Gemini 未跑。
 
 > 用法：每次收工前在顶部追加一节「YYYY-MM-DD」，并更新「明天从这里开始」。
