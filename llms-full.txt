@@ -35,7 +35,7 @@ Last updated: 2026-12-24
 
 # Full site content
 
-> This file is the complete readable content of lemesy.com, generated 2026-12-24. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
+> This file is the complete readable content of lemesy.com, generated 2026-12-26. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
 
 # Company facts
 
@@ -3037,24 +3037,24 @@ Fourteen chairs, one table, and one price column. The figures are the same indic
 ## The table
 Rows are in the order they appear on the chairs listing. Each model name links to that model’s own page, which carries its full specification and a quotation form.
 Price, size, carton and container count come first; scroll the table sideways for the mechanism details. | | Model | Price from
-USD, FOB, indicative | Product size | Carton size
+USD, FOB, indicative | Carton size
 cm, L × W × H | Carton
 m³ | 40HQ units
 at 68 m³ | MOQ | Model no. | Label | Rated power | Track | Heat | Folding | Voice
-8D Zero Gravity SL Track Massage Chair | US$235-260 | 117 × 74 × 107 cm | 117 × 80 × 111 | 1.039 | 65 | 1 unit | - | 8D | 90 W | SL track | Yes | - | -
-8D Full Body Massage Chair Zero Gravity Leather | US$240-290 | - | 124 × 85 × 125 | 1.317 | 51 | 2 units | - | 8D | - | SL track | Yes | - | Yes
-Zero Gravity Full Body Massage Chair | US$199-265 | - | 117 × 74 × 106 | 0.918 | 74 | 2 units | Q3 | - | 150 W | - | Yes | - | -
-Luxury 4D Zero Gravity Massage Chair with 180° Reclining | US$420-450 | 117 × 74 × 108 cm | 123 × 81 × 124 | 1.235 | 55 | 1 unit | K9 | 4D | 120 W | SL track | Yes | - | Yes
-Luxury 4D Shiatsu Massage Chair | US$488-539 | - | 132 × 83 × 122 | 1.337 | 50 | 1 unit | F8 | 4D | 120 W | SL track | Yes | Yes | Yes
-Luxury 4D Leather Massage Chair | US$210-245 | - | 117 × 72 × 77 | 0.649 | 104 | 2 units | A4 | 4D | 90 W | - | Yes | - | -
-8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress | US$200-273 | 119 × 74 × 104.5 cm | 119 × 74 × 105 | 0.925 | 73 | 1 unit | - | 8D | 90 W | - | Yes | - | -
-8D Zero Gravity Electric Full Body Massage Chair | US$227-263 | - | 120 × 80 × 77 | 0.739 | 91 | 2 units | Q8 | 8D | 90 W | - | Yes | Yes | -
-8D Zero Gravity Shiatsu Roller Massage Chair | US$178-252 | - | 115 × 75 × 100 | 0.863 | 78 | 1 unit | A5 | 8D | 90 W | SL track | Yes | Yes | Yes
-4D Full Body Massage Chair Zero Gravity SL Track | US$379-430 | - | 124 × 76 × 105 | 0.990 | 68 | 1 unit | Q6 | - | 120 W | SL track | - | Yes | -
-Trending 4D Full Body Massage Chair | US$235-260 | 116 × 73 × 109.5 cm | 117 × 80 × 111 | 1.039 | 65 | 1 unit | A171 | 4D | 120 W | SL track | Yes | Yes | Yes
-Electric Full Body Massage Chair | US$261 | - | 124 × 85 × 125 | 1.317 | 51 | 1 unit | A174 | - | 120 W | SL track | Yes | Yes | Yes
-8D Zero Gravity Foldable Shiatsu Massage Chair | US$176-199 | 117 × 72 × 77 cm | 117 × 72 × 77 | 0.649 | 104 | 1 unit | Q1 | 8D | 90 W | - | Yes | Yes | Yes
-OEM Multifunctional Massage Chair | US$138-170 | 113 × 76 × 69 cm | 135 × 64 × 84 | 0.726 | 93 | 1 unit | - | - | 90 W | - | Yes | Yes | -
+8D Zero Gravity SL Track Massage Chair | US$235-260 | 117 × 80 × 111 | 1.039 | 65 | 1 unit | - | 8D | 90 W | SL track | Yes | - | -
+8D Full Body Massage Chair Zero Gravity Leather | US$240-290 | 124 × 85 × 125 | 1.317 | 51 | 2 units | - | 8D | - | SL track | Yes | - | Yes
+Zero Gravity Full Body Massage Chair | US$199-265 | 117 × 74 × 106 | 0.918 | 74 | 2 units | Q3 | - | 150 W | - | Yes | - | -
+Luxury 4D Zero Gravity Massage Chair with 180° Reclining | US$420-450 | 123 × 81 × 124 | 1.235 | 55 | 1 unit | K9 | 4D | 120 W | SL track | Yes | - | Yes
+Luxury 4D Shiatsu Massage Chair | US$488-539 | 132 × 83 × 122 | 1.337 | 50 | 1 unit | F8 | 4D | 120 W | SL track | Yes | Yes | Yes
+Luxury 4D Leather Massage Chair | US$210-245 | 117 × 72 × 77 | 0.649 | 104 | 2 units | A4 | 4D | 90 W | - | Yes | - | -
+8D Zero Gravity Full Body Massage Chair with Vibration and Hot Compress | US$200-273 | 119 × 74 × 105 | 0.925 | 73 | 1 unit | - | 8D | 90 W | - | Yes | - | -
+8D Zero Gravity Electric Full Body Massage Chair | US$227-263 | 120 × 80 × 77 | 0.739 | 91 | 2 units | Q8 | 8D | 90 W | - | Yes | Yes | -
+8D Zero Gravity Shiatsu Roller Massage Chair | US$178-252 | 115 × 75 × 100 | 0.863 | 78 | 1 unit | A5 | 8D | 90 W | SL track | Yes | Yes | Yes
+4D Full Body Massage Chair Zero Gravity SL Track | US$379-430 | 124 × 76 × 105 | 0.990 | 68 | 1 unit | Q6 | - | 120 W | SL track | - | Yes | -
+Trending 4D Full Body Massage Chair | US$235-260 | 117 × 80 × 111 | 1.039 | 65 | 1 unit | A171 | 4D | 120 W | SL track | Yes | Yes | Yes
+Electric Full Body Massage Chair | US$261 | 124 × 85 × 125 | 1.317 | 51 | 1 unit | A174 | - | 120 W | SL track | Yes | Yes | Yes
+8D Zero Gravity Foldable Shiatsu Massage Chair | US$176-199 | 117 × 72 × 77 | 0.649 | 104 | 1 unit | Q1 | 8D | 90 W | - | Yes | Yes | Yes
+OEM Multifunctional Massage Chair | US$138-170 | 135 × 64 × 84 | 0.726 | 93 | 1 unit | - | - | 90 W | - | Yes | Yes | -
 Carton figures are per unit, measured on the packed carton rather than on the chair. 40HQ counts divide 68 m³ of usable volume by the carton volume and round down; a mixed container loads fewer. Carton data supplied by the factory, December 2026.
 ## How to read this table
 A dash means the model’s own listing does not state it . It does not mean the chair lacks the feature. Our listings came from marketplace data with uneven fields, and we would rather show a gap than invent a number to fill it. If a dash sits on a value your decision depends on, ask and we will confirm it in writing for that model. The price column is the lowest tier for each model; what moves a massage chair price shows every band in the ladder and what the gap buys.
