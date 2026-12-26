@@ -5,6 +5,27 @@
 
 ---
 
+## 2026-12-26（周六）· 索引核对（浏览器已连上，只读）
+
+**前置**：Chrome 里 Accio Browser Relay 扩展开关一度 Offline 弹回；桌面端实际监听 127.0.0.1:9236，用户在桌面端完成「使用此浏览器/连接指南」后 browser_user 变为 ready 才查到数据。
+
+**GSC（Pages 报告，数据统计截至 12-21）**：已编入索引 **45**、未编入索引 **10**（备用网页 1 + 已抓取-尚未编入索引 5 + 已发现-尚未编入索引 4）。sitemap 上次更新 12/21。
+
+**12-25 请求索引的 4 个 URL：全部「网址已收录到 Google」** —— 4d-massage-chair（上次抓取 12-24）、blog-minimum-order-quantity（12-11）、compare-sl-track-vs-s-track（12-23）、wholesale-massage-chairs（12-19）。
+
+**未编入索引的 10 条**：
+- 备用网页（正常）：index.html
+- 已抓取-尚未编入索引：container-loading-calculator、blog-massage-chair-price-factors、blog-pre-shipment-inspection、blog-air-freight-vs-sea-freight、massage-chair-comparison
+- 已发现-尚未编入索引：factory-facts、factory、mats、product-4d-full-body-chair
+
+**站内入链自检**（都不缺内链，非孤儿）：container-loading-calculator 8、price-factors 10、pre-shipment-inspection 7、air-freight 10、massage-chair-comparison 24、factory-facts 72、factory 68、mats 131、product-4d-full-body-chair 14。→ 属抓取优先级/质量评估，不用改结构，等 1–2 周。
+
+**Bing**：Indexed 19 / Error 0 / Warning 1 / Excluded 2（22 URL），首页 last crawled 16 Dec；12-25 提交 45 条后暂未变化。
+
+**今天可做**：用户在 GSC 对 4 个「已发现-尚未编入索引」URL 点请求编入索引（factory-facts / factory / mats / product-4d-full-body-chair）；其余等。仍缺用户的 8 款椅子展开尺寸 + 2 个箱规确认。
+
+---
+
 ## 2026-12-25 收工版 · GSC 4 URL + Bing 45 URL 提交 + 站外实体三平台（Crunchbase 成、GBP 拒、Bing Places 停）
 
 ### 一、搜索结果提交
