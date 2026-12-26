@@ -24,6 +24,8 @@
 
 **今天可做**：用户在 GSC 对 4 个「已发现-尚未编入索引」URL 点请求编入索引（factory-facts / factory / mats / product-4d-full-body-chair）；其余等。仍缺用户的 8 款椅子展开尺寸 + 2 个箱规确认。
 
+**12-26 决定**：用户「不要这个产品展开尺寸了」→ 8 款椅子的产品展开尺寸不再追；对比表 Product size 列保留 8 个「—」。箱规两个疑点（Q1/A4 同箱规、A171/A174 共用）也不主动再提。
+
 ---
 
 ## 2026-12-25 收工版 · GSC 4 URL + Bing 45 URL 提交 + 站外实体三平台（Crunchbase 成、GBP 拒、Bing Places 停）
