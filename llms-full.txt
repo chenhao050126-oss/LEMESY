@@ -1682,6 +1682,7 @@ Air freight or sea freight for a first order →
 Container loading calculator →
 What a massage chair really costs to land →
 Alibaba store or factory direct →
+Same chair, different name: how to tell →
 ## Payment terms
 30% deposit to start production and 70% before shipment, by T/T. The balance is released against a bill of lading copy and a pre-shipment inspection, so neither side is out of pocket on the other’s word.
 Payment terms on a first order →
@@ -1873,6 +1874,8 @@ Ask for a quotation either way → Wholesale terms →
 - Payment terms for a first massage chair order
 - MOQ on massage chairs: what one unit really costs
 - Our official channels
+- Same chair, different name
+- The questions buyers ask, answered with numbers
 
 ## Why Cheap Massage Chairs Feel Bad (And What to Check Instead)
 
@@ -2135,6 +2138,53 @@ Send your destination for a cost sheet → Wholesale terms →
 - What moves a massage chair price
 - Container loading calculator
 - Payment terms for a first order
+- Same chair, different name
+- The questions buyers ask, answered with numbers
+
+## The massage chair questions buyers actually ask, answered with numbers
+
+URL: https://lemesy.com/blog-massage-chair-buyer-questions.html
+
+Home / Blog / Buyer questions answered
+BUYER GUIDE · 10 MIN READ
+# The massage chair questions buyers actually ask, answered with numbers
+Fourteen questions come up again and again in the inbox. Here they are with the figures we publish - container counts, MOQ, lead times, certificate numbers and prices - so the answer is on the page rather than in a reply.
+Updated 22 December 2026 · LEMESY engineering team
+## 1. How many massage chairs fit in a 40HQ?
+Between 50 and 104 chairs, depending on the model. The arithmetic is 68 m³ of usable space divided by the carton volume: a 1.317 m³ carton gives 51 chairs, a 0.649 m³ carton gives 104. A 20GP takes roughly 20 to 42 on the same basis. The loading calculator does mixed loads too.
+## 2. Is a container limited by weight or by volume?
+Volume, always. The heaviest full load in our range is about 6.8 tonnes - 91 units of the 8D Zero Gravity Electric at 75 kg gross each - against a payload allowance near 26 tonnes. A container of chairs fills up long before it weighs out, so carton size, not chair weight, decides how many fit.
+## 3. What is the minimum order?
+One unit on ten of the fourteen chairs, two units on the other four and on the infrared mat, and five units on cushions, pillows, foot and calf massagers and air compression boots. One unit means a sample can start the relationship rather than a container.
+## 4. What does a chair cost from the factory?
+US$138 to US$488 per unit FOB across the 14 models. Chairs labelled 4D run US$210-488 and chairs labelled 8D run US$176-240, so the label does not set the price. What moves a massage chair price explains the ladder and the 7-29% spread between the first and last tier.
+## 5. How long is production?
+15-20 days after the deposit for a standard model, 25-35 days for a customised order. The clock starts when the deposit clears and the artwork is approved, whichever is later, which is usually the artwork.
+## 6. What are the payment terms?
+30% deposit and 70% before shipment, by T/T. We quote FOB, CIF or EXW. Payment terms covers the alternatives and what a letter of credit costs in time.
+## 7. Can I order one chair as a sample?
+Yes, and on ten of the fourteen models the MOQ is already one unit. Expect the sample to fly on volumetric weight: the 4D Full Body weighs 62 kg on a scale and bills as 173 kg chargeable at a 6,000 divisor, so courier is charged on the box, not the chair.
+## 8. Which certificates come with the chair?
+CE test documentation covering EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU, plus RoHS Directive 2011/65/EU documentation, issued per product line. The factory holds GB/T 19001-2016 / ISO 9001:2015 under certificate GXLH41025Q11354R0M, issued 9 September 2025 and valid until 8 September 2028, for the production of massage chairs and portable massagers.
+## 9. What does the warranty cover?
+One year on the control board and the electronics we supply. Mechanism, motors, frame and upholstery are handled through priced spare parts rather than a blanket multi-year promise. Warranty and spare parts sets out the full position and what to write into the proforma invoice.
+## 10. Can the chair be produced under our brand?
+Yes. OEM covers logo, colour, material and packaging on an existing model; ODM adds a new appearance, function development and a private mould. OEM and ODM lists what each route includes and private label, OEM or ODM explains where the three words differ.
+## 11. What does freight add per chair?
+On an illustrative US$2,400 per 40HQ, between US$23 and US$48 per chair depending on the carton - US$23.08 on the 104-unit foldable, US$48.00 on the 50-unit Luxury 4D Shiatsu, and US$2.52 on the cushion at 953 units per container. The landed cost sheet adds duty, clearance and delivery.
+## 12. Do 4D and 8D mean anything?
+2D, 3D and 4D describe how the rollers move. 8D has no published definition, and in our own range the cheapest 8D chair at US$176 is cheaper than the cheapest 4D chair at US$210. What the labels mean compares the mechanisms.
+## 13. Do you make a coin-operated or vending model?
+Not at present. Our chairs are built for home and showroom use. If you are fitting out a vending or rental fleet, tell us the duty cycle you need and we will say plainly whether any model in the range suits it.
+## One more: how do I compare two quotations?
+Send both suppliers the same nine fields - carton size, volume, gross weight, rated power, programme count, airbag zones, warranty terms, certificate numbers and commercial terms. Same chair, different name explains why the carton usually settles whether two quotations are the same platform.
+Ask a question not on this list → Factory facts →
+## Related reading
+- Same chair, different name: how to tell
+- What a massage chair really costs to land
+- MOQ on massage chairs
+- Container loading calculator
+- Factory facts: certificates, plant data, terms
 
 ## What CE Certifications Does a Massage Chair Need for the EU?
 
@@ -2277,6 +2327,8 @@ Request a quotation → Compare all 14 models →
 - Pre-shipment inspection: the checklist
 - Alibaba store or factory direct: what changes when you buy
 - What a massage chair really costs to land
+- Same chair, different name: how to tell
+- The questions buyers ask, answered with numbers
 
 ## Warranty and Spare Parts for Importers: Agree This Before the Container Ships
 
@@ -2498,6 +2550,7 @@ See massage chairs → Request a tier ladder →
 - Seat massage cushion
 - OEM and ODM services
 - All buying guides
+- The questions buyers ask, answered with numbers
 
 ## Payment Terms for a First Order from a Chinese Factory: T/T, L/C and Escrow
 
@@ -2753,6 +2806,63 @@ See OEM and ODM scope → Start a project brief →
 - All buying guides
 - Alibaba store or factory direct
 
+## Same chair, different name: how to tell whether two quotations are the same massage chair
+
+URL: https://lemesy.com/blog-same-massage-chair-different-name.html
+
+Home / Blog / Same chair, different name
+BUYER GUIDE · 11 MIN READ
+# Same chair, different name: how to tell whether two quotations are the same massage chair
+Identical carton, identical weight - and a different price. Three pairs in our own range ship in the same box, which makes them a useful test case for the question every importer asks: am I comparing two suppliers, or one chair with two labels?
+Updated 22 December 2026 · LEMESY engineering team
+## 1. Why the same chair turns up under five names
+Massage chairs are built on platforms. A factory designs a shell, a roller carriage, a track and a programme set; distributors then buy that platform with their own logo, colour and remote. By the time the chair reaches a marketplace it may appear as three listings from three sellers at three prices, and a buyer comparing them has no way to tell whether they are looking at one machine or three.
+The question matters because the answer changes what you are negotiating. If two quotations are the same platform, the only difference is service, warranty and price. If they are different platforms, the difference is the chair.
+## 2. Five checks, cheapest first
+You can settle most of this without opening the chair, using data any supplier can give you in one email.
+Check | What to ask for | What a difference means
+Carton size and volume | L × W × H in cm, and m³ per unit | 3 cm on any side is usually a different shell or a different packing method
+Gross weight | kg per carton | More than about 2 kg apart and the internals differ - frame, motors or padding
+Rated power | Watts | The quietest difference. Same box, same price, 120 W against 90 W, is two different machines
+Control and remote | Photos, button count, screen size | A different controller means a different board and a different programme set
+Programmes and airbag map | Number of auto programmes; which zones have airbags | The part of the specification buyers forget to compare and resellers forget to check
+Then one document check: the CE test report and the ISO 9001 certificate should name the model or the scope they cover. A certificate with no model reference tells you about the factory, not about the chair in the quotation.
+## 3. Three pairs in our own range that share a carton
+We publish the carton data for all 14 chairs, so our own range makes a useful test case. Three pairs ship in an identical carton at an identical gross weight.
+Pair | Carton | Gross | Rated power | FOB from
+Trending 4D Full Body | 117 × 80 × 111 cm | 62 kg | 120 W | US$235
+8D Zero Gravity SL Track | 117 × 80 × 111 cm | 62 kg | 90 W | US$235
+8D Full Body, Zero Gravity Leather | 124 × 85 × 125 cm | 66 kg | - | US$240
+Electric Full Body | 124 × 85 × 125 cm | 66 kg | 120 W | US$261
+Luxury 4D Leather | 117 × 72 × 77 cm | 52 kg | 90 W | US$210
+8D Zero Gravity Foldable Shiatsu | 117 × 72 × 77 cm | 52 kg | 90 W | US$176
+Read the first two rows together. Identical carton, identical weight, identical price ladder - and 120 W against 90 W. That is the clearest possible demonstration that the box tells you the platform, not the build. The last two rows are the opposite lesson: same carton, same power, and a US$34 gap at the bottom of the ladder, which is where upholstery, programme set and brand positioning start to show.
+## 4. What sharing a platform does not buy you
+Two suppliers selling the same platform can still be very different to buy from. Warranty terms are set by the seller, not by the factory: what is covered, for how long, and what is excluded are three separate answers, and you should get all three in writing. Spare parts may be stocked, or may have to be ordered with the next container. The inspection standard, the packing, the lead time after deposit and the willingness to change a colour all vary.
+The price of the chair is one line on the landed cost sheet. Freight, duty and clearance decide the rest, and they do not care whose logo is on the remote.
+## 5. The comparison sheet to send both suppliers
+Send the same nine fields to every supplier quoting the same chair. The replies make the decision for you.
+Field | Why it separates them
+Model / platform name | Two sellers may use different names for one platform
+Carton L × W × H, m³ | The cheapest way to spot a different shell
+Gross weight | Frame and motor differences show up here
+Rated power | Catches the same box, different build case
+Programme count, airbag zones | What the buyer feels, and what resellers advertise
+Track type and roller mechanism | S, L or SL; 3D, 4D or a label with no definition
+Warranty terms in writing | What is covered, for how long, what is excluded
+Certificate numbers | ISO 9001 number and scope; CE report per model
+MOQ, lead time, payment terms | The commercial half of the comparison
+## 6. When this matters most
+Three situations. Comparing quotes for a first order, where two of the three sellers will be reselling the same platform. Briefing a private-label project, where the platform you approve becomes the chair you defend for years. And switching suppliers mid-range, where the carton data tells you in one minute whether the new quotation is the chair you already tested or a different one wearing the same label.
+Our own figures are published model by model on the chairs page , with carton sizes, loadings and the price ladder; the loading calculator turns them into a container plan.
+Ask for the nine fields on any model → All 14 models →
+## Related reading
+- What moves a massage chair price
+- Private label, OEM or ODM: what changes
+- How to verify a massage chair factory
+- What a massage chair really costs to land
+- 4D vs 8D: what the labels mean
+
 ## How to Verify a Massage Chair Factory Before You Order
 
 URL: https://lemesy.com/blog-verify-massage-chair-factory.html
@@ -2922,6 +3032,7 @@ See massage chairs → Request specifications →
 - Why cheap massage chairs feel bad
 - How to verify a massage chair factory
 - All buying guides
+- Same chair, different name
 
 ## SL track vs S track vs L track: what the difference means for buyers
 
@@ -2984,6 +3095,7 @@ See massage chairs → Request specifications →
 - Massage chairs: full range
 - How to verify a massage chair factory
 - All buying guides
+- The questions buyers ask, answered with numbers
 
 ## Is zero gravity worth it on a massage chair?
 
