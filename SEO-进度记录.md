@@ -61,6 +61,8 @@
 ---
 > 2026-12-28 P1：wholesale-massage-chairs.html 标题由 Massage Chair Manufacturer & Wholesale Supplier 改为复数 Massage Chair Manufacturers & Wholesale Supplier（title / og:title / twitter:title / JSON-LD name 共 4 处）。正文未动，H1 未动。提交 86b7c83 已部署，IndexNow 200。
 
+> 2026-12-28 P2：新建 massage-chairs-for-gyms.html（1,236 词），title Massage Chairs for Gyms, Recovery Rooms and Health Clubs | LEMESY。内容：Short answer + 六点场景差异 + 三款 SL 对照表（8D SL Track /65台、Electric Full Body /51台、Luxury 4D 180° /55台）+ 腿部件单列（Zero Gravity Full Body /150W/74台，注明不属 SL）+ 下单六项 + 不做投币款 + 4 条常见问题。blog 卡片 + 5 篇相关阅读 + wholesale text-link；llms +1；sitemap 63；IndexNow 200；提交 aea2fab 已上线（线上 200、1236 词）。
+
 ## 2026-12-28 追加 · P0「How do massage chairs work」上线（对标三家同行词表）
 
 ### 依据
