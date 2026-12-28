@@ -59,6 +59,8 @@
 - 12-26 交付 `LEMESY-LinkedIn-Pulse-01-8D-vs-4D.md`（公司页 Pulse 第一篇，765 词，标题三选一 + 首评 + 个人号短帖版 + 发布清单；链接带 utm_source=linkedin&utm_campaign=pulse-2027-01），已于 12-26 由 Cynthia Su 账号以公司页身份发布（文章入口 `linkedin.com/article/new/?author=urn:li:fsd_company:144291421`）：https://www.linkedin.com/pulse/8d-4d-number-massage-chair-what-14-models-taught-us-lemesy-vaklc （已 web_fetch 公开可见；副标题因编辑器无副标题栏放在正文第一段；未加封面图；小标题为纯文本段落）。截图 outputs-linkedin\。
 
 ---
+> 2026-12-28 P1：wholesale-massage-chairs.html 标题由 Massage Chair Manufacturer & Wholesale Supplier 改为复数 Massage Chair Manufacturers & Wholesale Supplier（title / og:title / twitter:title / JSON-LD name 共 4 处）。正文未动，H1 未动。提交 86b7c83 已部署，IndexNow 200。
+
 ## 2026-12-28 追加 · P0「How do massage chairs work」上线（对标三家同行词表）
 
 ### 依据
