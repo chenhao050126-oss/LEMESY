@@ -59,6 +59,28 @@
 - 12-26 交付 `LEMESY-LinkedIn-Pulse-01-8D-vs-4D.md`（公司页 Pulse 第一篇，765 词，标题三选一 + 首评 + 个人号短帖版 + 发布清单；链接带 utm_source=linkedin&utm_campaign=pulse-2027-01），已于 12-26 由 Cynthia Su 账号以公司页身份发布（文章入口 `linkedin.com/article/new/?author=urn:li:fsd_company:144291421`）：https://www.linkedin.com/pulse/8d-4d-number-massage-chair-what-14-models-taught-us-lemesy-vaklc （已 web_fetch 公开可见；副标题因编辑器无副标题栏放在正文第一段；未加封面图；小标题为纯文本段落）。截图 outputs-linkedin\。
 
 ---
+## 2026-12-28 追加 · P0「How do massage chairs work」上线（对标三家同行词表）
+
+### 依据
+Semrush 三家同行（vdgroupcn AS6、forrestmassager AS2、rongqin AS2，自然流量均 0–3）词表并集，选出
+how do massage chairs work（70/KD17）、how does a massage chair work（40/KD26）、
+difference between 3d and 4d massage chairs（70/KD3）；这三个词我们此前 0 覆盖，SERP 几乎全带 AI 概览。
+
+### 页面
+- `blog-how-do-massage-chairs-work.html`，1009 词，12 节
+- Short answer 块（55 词）：滚轮+轨道+气囊一句讲清；2D/3D/4D/8D 定义
+- 表：2D/3D/4D/8D 对照；S/L/SL 轨道；四系统对比（滚轮/轨道/气囊/功率/程序）
+- 数据：14 款里 8 款 SL、无纯 L；额定功率 90–150 W（13 款有标注）；4D US$210–488、8D US$176–240
+- 结尾一节「What a chair does not do」：不写医疗疗效，避免合规风险
+
+### 集成
+- blog.html 新卡（EXPLAINER 标签）；compare-4d、compare-sl、same-chair、buyer-questions、price-factors 各加入口
+- chairs.html 术语区顶部加一句引导链到本文
+- llms.txt +1；llms-full 353,454 字节 / 62,415 词；sitemap 62 条
+- 提交 e3a043c 已部署，线上 200，卡片与 chairs 链接就位；IndexNow 5 个 URL 200
+
+---
+
 ## 2026-12-28 追加 · 又按 Reddit 选题写两篇（同箱规/换名 + 买家问答）
 
 ### A. blog-same-massage-chair-different-name.html（1,011 词）
