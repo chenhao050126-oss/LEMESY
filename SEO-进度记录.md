@@ -59,6 +59,32 @@
 - 12-26 交付 `LEMESY-LinkedIn-Pulse-01-8D-vs-4D.md`（公司页 Pulse 第一篇，765 词，标题三选一 + 首评 + 个人号短帖版 + 发布清单；链接带 utm_source=linkedin&utm_campaign=pulse-2027-01），已于 12-26 由 Cynthia Su 账号以公司页身份发布（文章入口 `linkedin.com/article/new/?author=urn:li:fsd_company:144291421`）：https://www.linkedin.com/pulse/8d-4d-number-massage-chair-what-14-models-taught-us-lemesy-vaklc （已 web_fetch 公开可见；副标题因编辑器无副标题栏放在正文第一段；未加封面图；小标题为纯文本段落）。截图 outputs-linkedin\。
 
 ---
+## 2026-12-28 追加 · 又按 Reddit 选题写两篇（同箱规/换名 + 买家问答）
+
+### A. blog-same-massage-chair-different-name.html（1,011 词）
+- "Same chair, different name: how to tell whether two quotations are the same massage chair"
+- 5 个检查项（箱规/毛重/额定功率/控制器/程序与气囊），一张对照表用自己站内三对同箱规型号举例：
+  - Trending 4D（117×80×111，62 kg，120 W）vs 8D SL Track（同箱同重，90 W）→ 同箱同价不同功率
+  - 8D Leather vs Electric Full Body（124×85×125，66 kg）
+  - Luxury 4D Leather vs 8D Foldable Shiatsu（117×72×77，52 kg，价差 US$34）
+- 结论落在"箱规只告诉你平台，不告诉你内部配置"；结尾给九栏比价表
+
+### B. blog-massage-chair-buyer-questions.html（852 词）
+- 14 个买家最常问的问题，每个都带数字：40HQ 50–104 台 / 最重满载 6.8 t / MOQ 1-2-5 / 价格 138–488 /
+  交期 15–20 与 25–35 / 30-70 / 样品计费重 173 kg / ISO 证书号 / 保修口径 / 私标 / 运费 23–48 /
+  4D-8D 标签无定义 / 无投币款 / 九栏比价
+- 每个问答都链到对应详情页或长文
+
+### 集成
+- blog.html 两张卡片插在 pillar 之后；price-factors、landed-cost、alibaba-vs-factory、compare-4d、compare-sl、MOQ、wholesale 各加入口
+- llms.txt +2、llms-full 347,481 字节 / 61,319 词、sitemap 61 条
+- IndexNow 4 个 URL 200；提交 9d89581 已部署；线上 200 且字数一致
+
+### 未写（缺工厂数据）
+- 备件清单（要工厂的可售备件与价格）、投币/商用配置（要确认有无）、900 vs 3000（与价格长文重叠）
+
+---
+
 ## 2026-12-28 追加 · 站内三处修改（Short answer 块 + 证书号 + TÜV 口径）
 
 ### 1. 五个内页顶部加 Short answer 块
