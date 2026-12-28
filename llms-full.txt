@@ -2078,6 +2078,53 @@ Request carton data → Read the sourcing guide →
 - Air freight or sea freight: how to move a massage chair order
 - What a massage chair really costs to land
 
+## How do massage chairs work? Rollers, track, airbags and what 3D, 4D and 8D change
+
+URL: https://lemesy.com/blog-how-do-massage-chairs-work.html
+
+Home / Blog / How do massage chairs work
+BUYER GUIDE · 12 MIN READ
+# How do massage chairs work? Rollers, track, airbags and what 3D, 4D and 8D change
+Every massage chair is four systems in a frame: a roller carriage on a track, airbags and a pump, actuators, and a control board. Here is what each one does - and which numbers on a spec sheet actually describe it.
+Updated 22 December 2026 · LEMESY engineering team
+Short answer. A massage chair pushes rollers along a rail behind the upholstery while airbags compress the arms, hips and calves. 2D rollers move up and down the back; 3D adds depth; 4D varies speed as well; 8D has no standard definition. The track - S, L or SL - decides how far down the rollers reach.
+## 1. The four parts that do the work
+Strip the upholstery off any massage chair and four systems remain: the roller carriage and its track, the airbags and their pump, the actuators that move the frame, and the control board that runs the programmes. Everything a catalogue calls a feature is one of those four, described in marketing language.
+Understanding them in that order is useful because it is also the order of cost. Rollers and track are the expensive part; airbags are cheap; actuators sit in between; the board determines what the chair can be told to do.
+## 2. The rollers: what 2D, 3D, 4D and 8D mean
+The roller carriage carries two or four rollers that press into the back and move along the track. What changes between labels is how many directions that carriage can move in.
+Label | What the carriage does | Practical difference
+2D | Moves up and down the back at a fixed depth | Kneading and rolling, same pressure everywhere
+3D | Adds in-and-out depth adjustment | Pressure can follow a shoulder blade and ease off over the spine
+4D | Adds variable speed and timing to the depth movement | The same stroke can be slow and deep, then quick and light - closer to a therapist
+8D | No published definition | A marketing label; its meaning changes from one factory to the next
+Two things follow. First, 4D is the highest label with a technical meaning most manufacturers agree on; it is not a synonym for “better”, because the mechanism behind the label varies. Second, the label does not track price: in our own 14-chair range chairs labelled 4D run US$210-488 and chairs labelled 8D run US$176-240. 4D against 8D goes through this with the full table.
+## 3. The track: S, L and SL
+The track is the rail the roller carriage runs on, and it is the part buyers underestimate. An S track curves to follow the spine and stops at the hips. An L track continues forward under the seat, so the rollers reach the buttocks and upper thighs. An SL track does both: the curve up the back, then the straight run under the seat.
+Of the 14 chairs we make, eight are SL track and none is a pure L track. The rest are S track. A longer rail costs more, weighs more and needs a longer carton - which is why it shows up in the container count as well as the price. S track against SL track has the comparison.
+## 4. Airbags, heat and zero gravity
+Airbags sit where the rollers cannot reach: shoulders, arms, hips, calves and feet. A small pump inflates and deflates them in sequence, which is what produces the squeeze a buyer describes as “the chair hugging you”. The number of airbag zones is a real specification, and one of the first things to compare between two quotations.
+Heat is usually a carbon-film or jade element under the roller carriage, added as a warm compress to the same stroke. Zero gravity is a frame position - the back reclines and the legs lift so the body is tilted with knees above the heart - and it depends on the actuators, not on the roller mechanism, so a cheap chair can offer it.
+## 5. Programmes and the controller
+The control board runs a fixed number of auto programmes (relax, shiatsu, stretch and similar) plus manual modes, each of which is a sequence of roller depth, speed, track range and airbag timing. Two chairs with the same mechanism but a different board can feel quite different, which is why the programme count and the controller layout are worth asking about in writing. Across our own range, rated power runs from 90 W to 150 W - the figure to check when a market regulates what a household appliance may draw.
+## 6. Putting the four together: what a buyer should compare
+Spec | Where it comes from | Why it matters
+Roller type (2D/3D/4D) | Carriage mechanism | The feel of the massage
+Track (S/L/SL) | Rail length | How far down the body the rollers reach
+Airbag zones | Pump and bag layout | Compression coverage; a visible cost difference
+Rated power | Motor and heat load | 90-150 W in our range; a compliance figure in some markets
+Programme count | Control board | What the chair can actually be told to do
+None of these is on the outside of the carton. They are on the specification sheet, which is why we publish carton size, gross weight and rated power for every model - and why two quotations for the same platform can still describe different chairs.
+## 7. What a chair does not do
+It does not diagnose, treat or cure anything, and a manufacturer should not describe it as doing so. What a massage chair does is mechanical: it applies pressure to soft tissue along a programme, warms it, and compresses the limbs. Any claim beyond that belongs to the buyer’s regulatory environment, not to this page.
+See the 14 models and their specs → Ask a technical question →
+## Related reading
+- 4D vs 8D massage chairs: what the labels mean
+- SL track vs S track
+- Same chair, different name: how to tell
+- What moves a massage chair price
+- All 14 massage chairs
+
 ## What a massage chair really costs to land: FOB, freight, duty and delivery
 
 URL: https://lemesy.com/blog-landed-cost-massage-chair.html
@@ -2185,6 +2232,7 @@ Ask a question not on this list → Factory facts →
 - MOQ on massage chairs
 - Container loading calculator
 - Factory facts: certificates, plant data, terms
+- How do massage chairs work
 
 ## What CE Certifications Does a Massage Chair Need for the EU?
 
@@ -2329,6 +2377,7 @@ Request a quotation → Compare all 14 models →
 - What a massage chair really costs to land
 - Same chair, different name: how to tell
 - The questions buyers ask, answered with numbers
+- How do massage chairs work
 
 ## Warranty and Spare Parts for Importers: Agree This Before the Container Ships
 
@@ -2862,6 +2911,7 @@ Ask for the nine fields on any model → All 14 models →
 - How to verify a massage chair factory
 - What a massage chair really costs to land
 - 4D vs 8D: what the labels mean
+- How do massage chairs work
 
 ## How to Verify a Massage Chair Factory Before You Order
 
@@ -3033,6 +3083,7 @@ See massage chairs → Request specifications →
 - How to verify a massage chair factory
 - All buying guides
 - Same chair, different name
+- How do massage chairs work: rollers, track, airbags
 
 ## SL track vs S track vs L track: what the difference means for buyers
 
@@ -3096,6 +3147,7 @@ See massage chairs → Request specifications →
 - How to verify a massage chair factory
 - All buying guides
 - The questions buyers ask, answered with numbers
+- How do massage chairs work
 
 ## Is zero gravity worth it on a massage chair?
 
