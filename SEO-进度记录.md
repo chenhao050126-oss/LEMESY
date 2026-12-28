@@ -59,6 +59,31 @@
 - 12-26 交付 `LEMESY-LinkedIn-Pulse-01-8D-vs-4D.md`（公司页 Pulse 第一篇，765 词，标题三选一 + 首评 + 个人号短帖版 + 发布清单；链接带 utm_source=linkedin&utm_campaign=pulse-2027-01），已于 12-26 由 Cynthia Su 账号以公司页身份发布（文章入口 `linkedin.com/article/new/?author=urn:li:fsd_company:144291421`）：https://www.linkedin.com/pulse/8d-4d-number-massage-chair-what-14-models-taught-us-lemesy-vaklc （已 web_fetch 公开可见；副标题因编辑器无副标题栏放在正文第一段；未加封面图；小标题为纯文本段落）。截图 outputs-linkedin\。
 
 ---
+## 2026-12-28（周一）· Bing 收录核查 + www 旧地址处理
+
+### 1. Bing 站长工具读数
+- Site Explorer：Indexed **19**、Error 0、Warning 1、Excluded 2；URLs 22；近 6 个月 Clicks 2 / Impressions 11 / Backlinks 2
+- 已提交 URL 59 条；sitemap 1 个、Status Success、发现 59 个 URL、0 错误
+- URL 检查：compare-4d-vs-8d、compare-sl-track-vs-s-track 已 Indexed；container-loading-calculator、blog-minimum-order-quantity、wholesale-massage-chairs 均 Discovered but not crawled（发现日 12-23 / 12-09 / 12-19）
+- wholesale 全站有 66 条内链仍不被抓 → 不是链接问题，是 Bing 给新站的抓取配额
+
+### 2. 提交 3 个未抓 URL
+- URL Submission 提交 container-loading-calculator、blog-minimum-order-quantity、wholesale-massage-chairs
+- 页面计数：URLs submitted today 0 → 3，配额 100 → 97（17 小时后重置）
+
+### 3. www 旧地址处理（新的处理结论）
+- 新版 Bing 控制台已无 Site Move 工具：左侧菜单无该项，直连 /webmasters/sitemove 返回 No pages found（社区 2024-08 也有同样答复）
+- 改用 CONFIGURATION → Block URLs，把 8 个 www 地址加入屏蔽：
+  www 根、compare-zero-gravity、contact、blog-cheap-massage-chairs、products、factory、compare-4d-vs-8d、compare-sl-track-vs-s-track
+- Block type 选 **URL & Cache**（默认 Cache only 不从搜索隐藏），每条提示 `Block request got added successfully for 90 days`
+- 列表确认：Active blocks **8**，Blocked on 12/28/2026，Expiring in 90 days（约 2027-03-28）
+- Bing 规则原文：90 天后若爬虫访问仍返回 200 才会重新出现；我们的 www 是 308 跳转，不是 200，所以到期也不应回来
+
+### 待观察
+- 1–2 周后复查：Bing 已收录是否去掉 www 副本、3 个新提交 URL 是否被抓
+
+---
+
 ## 2026-12-25 收工版 · GSC 4 URL + Bing 45 URL 提交 + 站外实体三平台（Crunchbase 成、GBP 拒、Bing Places 停）
 
 ### 一、搜索结果提交
