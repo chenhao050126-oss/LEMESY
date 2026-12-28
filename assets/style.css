@@ -494,3 +494,7 @@ footer{padding-top:46px}
 @media(min-width:761px){.footer-cta{justify-content:flex-end}.footer-cta .button{flex:0 0 auto;min-width:230px;padding:13px 26px;gap:10px}}
 /* ---- reserve room under the footer so the fixed WhatsApp pill cannot cover the legal links (2026-12-18) ---- */
 @media(min-width:761px) and (max-width:1725px){footer{padding-bottom:78px}}
+
+.short-answer{border-left:4px solid #ff5b0a;background:#fff6f0;padding:14px 18px;margin:16px 0 24px;border-radius:0 10px 10px 0}
+.short-answer p{margin:0;font-size:1.02rem;line-height:1.65}
+.short-answer b{color:#1e1e1e}

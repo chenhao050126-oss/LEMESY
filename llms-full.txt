@@ -35,7 +35,7 @@ Last updated: 2026-12-24
 
 # Full site content
 
-> This file is the complete readable content of lemesy.com, generated 2026-12-26. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
+> This file is the complete readable content of lemesy.com, generated 2026-12-28. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
 
 # Company facts
 
@@ -1504,7 +1504,7 @@ A 4D massage chair has rollers that move up and down, side to side and in and ou
 Price | From US$210 to US$488 per unit FOB, tiered by quantity
 Minimum order | 1 unit per model; 2 units on the leather model
 Lead time | 15-20 days after deposit; 25-35 days for customised orders
-Certification | CE and RoHS test documentation for this product line; ISO 9001:2015 at the factory
+Certification | CE and RoHS test documentation for this product line; ISO 9001:2015 at the factory (certificate GXLH41025Q11354R0M)
 Customisation | OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould
 Sample | Sample available before production
 ## What is a 4D massage chair?
@@ -1597,7 +1597,7 @@ An SL track massage chair has rollers that run on one guide shaped like “SL”
 Price | From US$178 to US$539 per unit FOB, tiered by quantity
 Minimum order | 1 unit per model; 2 units on the leather model
 Lead time | 15-20 days after deposit; 25-35 days for customised orders
-Certification | CE and RoHS test documentation for this product line; ISO 9001:2015 at the factory
+Certification | CE and RoHS test documentation for this product line; ISO 9001:2015 at the factory (certificate GXLH41025Q11354R0M)
 Customisation | OEM covers logo, colour, material and packaging; ODM covers new appearance, function development and private mould
 Sample | Sample available before production
 ## What is an SL track massage chair?
@@ -1652,6 +1652,7 @@ Fourteen models from US$138 to US$488 per unit FOB, minimum order from one unit 
 Get a tiered quotation →
 Compare all 14 massage chairs side by side →
 Updated 24 December 2026
+Short answer. Fourteen chair models, US$138-488 per unit FOB, MOQ 1-2 units. 30% deposit and 70% before shipment by T/T; lead time 15-20 days after deposit, 25-35 days customised; 50-104 chairs per 40HQ. ISO 9001:2015 certificate GXLH41025Q11354R0M; TÜV Rheinland site assessment, 12 August 2026.
 ## Wholesale pricing by band
 Price depends on the model and on quantity, so a single number would be misleading. The range splits into three bands; the quotation confirms the per-model price for your quantity.
 Band | Models | Price per unit, FOB | What it is for
@@ -1686,7 +1687,7 @@ Alibaba store or factory direct →
 Payment terms on a first order →
 Warranty and spare parts on a first order →
 ## Certification
-ISO 9001:2015 under certificate GXLH41025Q11354R0M, plus CE test documentation (EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU) and RoHS Directive 2011/65/EU documentation, held per product line. The site was assessed by TÜV Rheinland in August 2026.
+ISO 9001:2015 under certificate GXLH41025Q11354R0M, plus CE test documentation (EMC Directive 2014/30/EU and, where applicable, LVD Directive 2014/35/EU) and RoHS Directive 2011/65/EU documentation, held per product line. The site was assessed by TÜV Rheinland on 12 August 2026 - a point-in-time assessment of the site, not a product certificate and not a document with an expiry date.
 What CE certification a massage chair needs for the EU →
 Every verifiable factory figure on one page →
 Search products
@@ -2377,6 +2378,7 @@ BUYER GUIDE · 11 MIN READ
 # How Minimum Order Quantity Really Works (And What a First Order Actually Costs)
 Most MOQ conversations start in the wrong place. Buyers ask “what is your MOQ” as if it were one number, and suppliers answer “1 unit” or “50 units” as if that settled it. It does not. MOQ is at least three different numbers, and the one that decides what your first order costs is usually not the one printed in the listing.
 Updated 24 December 2026 · LEMESY engineering team
+Short answer. MOQ is 1 unit on 10 of the 14 chairs, 2 units on the other four and on the infrared mat, and 5 units on cushions, pillows, foot massagers and compression boots. Prices run US$11.50-539 per unit FOB; lead time 15-20 days, 25-35 days customised.
 ## What is the minimum order requirement?
 The minimum order requirement at LEMESY is one unit per model on most massage chairs, two units on four of the fourteen chairs, and five units on cushions, pillows, foot massagers and compression boots. The minimum applies to each model rather than to the order total, so several models can be combined in one shipment without raising it. A sample unit can be ordered before production on every model.
 MOQ per model | What it covers | Examples | Price from, FOB
@@ -2630,7 +2632,7 @@ If the inspection is done before the container arrives, add a loading check: cou
 ## 9. What a failed inspection should trigger
 Decide in advance what happens on a fail: sorting and rework at the factory, replacement of the failed units, a revised shipping date, or a discount. Put the remedy in the order confirmation rather than negotiating it while the container waits at the gate. A supplier who resists writing it down is telling you how the claim will go.
 ## 10. What we do on our side
-Assembly, quality control and packing run under one roof in Fu’an, across twelve production stages from frame assembly to export cartoning, which is what makes a line-side inspection meaningful rather than a tour of a trading office. The quality management system is certified to GB/T 19001-2016 / ISO 9001:2015 for the production of massage chairs and portable massagers, and the site was assessed by TÜV Rheinland in August 2026 - a supplier assessment of the site, not a product certificate.
+Assembly, quality control and packing run under one roof in Fu’an, across twelve production stages from frame assembly to export cartoning, which is what makes a line-side inspection meaningful rather than a tour of a trading office. The quality management system is certified to GB/T 19001-2016 / ISO 9001:2015 for the production of massage chairs and portable massagers, and the site was assessed by TÜV Rheinland on 12 August 2026 - a supplier assessment of the site, not a product certificate and not a document with an expiry date.
 What we cannot do is invent your standard. Send the critical, major and minor definitions, the AQL level and the name of the inspector, and we will confirm them against the model before production starts.
 ## 11. The one-page checklist
 - Critical, major and minor defects defined in writing before the deposit
@@ -2858,6 +2860,7 @@ COMPARISON
 # 4D vs 8D massage chair: what the numbers actually mean
 2D, 3D and 4D describe how the rollers move. 8D does not. What each term means, why the label does not track price, and the five specifications to compare instead.
 Updated 21 December 2026
+Short answer. 2D, 3D and 4D describe how the rollers move; 8D has no published definition. Across our 14-chair range the cheapest 4D is US$210 and the most expensive US$488, while 8D chairs run US$176-240 - the label does not set the price. ISO 9001:2015 certificate GXLH41025Q11354R0M, valid to 8 September 2028.
 There is no published standard that defines an “8D” massage chair. 2D, 3D and 4D describe measurable differences in how the rollers move. “8D” is a marketing label, and its meaning changes from one factory to the next. The label does not track price either: in our own range a 4D chair sells at US$210 and an 8D chair at US$227, while the most expensive chair we make, at US$488, is labelled 4D.
 ## 4D vs 8D at a glance
 | 4D | 8D
@@ -2928,6 +2931,7 @@ COMPARISON
 # SL track vs S track vs L track: what the difference means for buyers
 An S track follows the spine to the hips, an L track continues under the seat, an SL track does both. Coverage, cost and what to confirm before ordering.
 Updated 24 December 2026
+Short answer. An S track follows the spine to the hips; an L track continues under the seat; an SL track does both. Of the 14 chairs we make, eight are listed SL track and none a pure L track. Cartons load 50-104 units per 40HQ. ISO 9001:2015 certificate GXLH41025Q11354R0M, valid to 8 September 2028.
 An S track follows the curve of the spine from the neck down to the hips. An L track continues past the hips and under the seat, reaching the glutes and upper thighs. An SL track combines both: the S curve at the top, the L extension at the bottom. What a buyer actually feels is how far down the massage reaches. In our own range the eight chairs listed with an SL track run from US$178 to US$539; the six with no track listed run from US$138 to US$273.
 ## The three track shapes
 The track is the guide the rollers ride on. Its shape decides which part of the body the mechanism can reach - and that is a more consequential decision than how many Ds the maker prints on the box.
@@ -3284,7 +3288,8 @@ URL: https://lemesy.com/container-loading-calculator.html
 TOOL · CONTAINER LOADING
 # Massage chair container loading calculator
 How many massage chairs fit in a 40HQ or a 20GP, and what a mixed order really takes. Pick models and quantities below - the numbers come from the carton data published on our own product pages, not from an industry average.
-Updated 23 December 2026 · 19 products · 68 m³ usable per 40HQ
+Updated 28 December 2026 · 19 products · 68 m³ usable per 40HQ
+Short answer. A 40HQ takes 50 to 104 LEMESY chairs depending on carton size, calculated on 68 m³ of usable space. The heaviest full load is about 6.8 tonnes, so volume, not weight, is the limit. ISO 9001:2015 certificate GXLH41025Q11354R0M.
 ## 1. Work out a load
 + Add another model Reset
 Single-model figures are the ones published on each product page. Mixed loads add the space each model occupies in those figures, so a chair that loads 65 to a 40HQ counts as 1.046 m³ per unit rather than its 1.039 m³ carton. Real mixed loads can lose a little more space because cartons do not nest perfectly.
@@ -3366,7 +3371,7 @@ We do not authorise agents, resellers or other accounts to quote, invoice or col
 - Confirm any change of bank details. If you receive new payment instructions or a change of account, confirm them with us on WhatsApp +86 153 5913 2594 or at cynthiasu@lemesy.com before you pay.
 - Not sure a message is from us? Forward it or send a screenshot to the same address and we will confirm whether it came from LEMESY.
 ## Company identity
-Fujian Lemesy Electronics Co., Ltd. was founded in 2018 and manufactures at 3rd Floor, No.59, Xitan Town Industrial Zone, Fu'an City, Ningde, Fujian Province, China. Quality management is certified to GB/T 19001-2016 / ISO 9001:2015 under certificate GXLH41025Q11354R0M, valid until 8 September 2028, and the site was assessed by TÜV Rheinland in August 2026. Every figure on this page is repeated on factory facts , so it can be cross-checked.
+Fujian Lemesy Electronics Co., Ltd. was founded in 2018 and manufactures at 3rd Floor, No.59, Xitan Town Industrial Zone, Fu'an City, Ningde, Fujian Province, China. Quality management is certified to GB/T 19001-2016 / ISO 9001:2015 under certificate GXLH41025Q11354R0M, valid until 8 September 2028, and the site was assessed by TÜV Rheinland on 12 August 2026 - a point-in-time assessment of the site, not a product certificate and not a document with an expiry date. Every figure on this page is repeated on factory facts , so it can be cross-checked.
 ## If another site contacts you
 Tell us. Send the domain, the email address or a screenshot to cynthiasu@lemesy.com and we will confirm whether it is ours. We would rather check a message than have a buyer pay the wrong company.
 Contact LEMESY → Factory facts →
