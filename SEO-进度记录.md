@@ -59,6 +59,32 @@
 - 12-26 交付 `LEMESY-LinkedIn-Pulse-01-8D-vs-4D.md`（公司页 Pulse 第一篇，765 词，标题三选一 + 首评 + 个人号短帖版 + 发布清单；链接带 utm_source=linkedin&utm_campaign=pulse-2027-01），已于 12-26 由 Cynthia Su 账号以公司页身份发布（文章入口 `linkedin.com/article/new/?author=urn:li:fsd_company:144291421`）：https://www.linkedin.com/pulse/8d-4d-number-massage-chair-what-14-models-taught-us-lemesy-vaklc （已 web_fetch 公开可见；副标题因编辑器无副标题栏放在正文第一段；未加封面图；小标题为纯文本段落）。截图 outputs-linkedin\。
 
 ---
+## 2026-12-28 追加 · 站内三处修改（Short answer 块 + 证书号 + TÜV 口径）
+
+### 1. 五个内页顶部加 Short answer 块
+- compare-4d-vs-8d（52 词）、compare-sl-track-vs-s-track（55）、container-loading-calculator（40）、blog-minimum-order-quantity（47）、wholesale-massage-chairs（44）
+- 样式：`.short-answer`（左橙条 + #fff6f0 底），写进 style.css，版本号 v30 → v31，全站 61 页同步
+- 内容都带数字（4D 210–488 / 8D 176–240；SL 8 款、无纯 L；40HQ 50–104 台、最重满载 6.8 t；MOQ 1/2/5、价格 11.50–539；14 款 138–488、30/70、15–20/25–35）
+
+### 2. ISO 9001 证书号改成可见纯文本
+- 之前这 4 页的 GXLH41025Q11354R0M 只存在于 JSON-LD 的 award 字段，正文 0 次 → AI 说"未能独立确认"
+- 现：4D/SL/计算器/wholesale 的 Short answer 块里写入；4d-massage-chair、sl-track-massage-chair 的认证行补「(certificate GXLH41025Q11354R0M)」
+- MOQ 页未加（正文没声称 ISO，不硬塞）
+
+### 3. TÜV 口径
+- about / official-channels / wholesale / blog-pre-shipment-inspection 四处：'assessed by TÜV Rheinland in August 2026' → 'on 12 August 2026 — a point-in-time assessment of the site, not a product certificate and not a document with an expiry date.'
+- 交期全站已统一 15–20 / 25–35（核对过，无 25–40 之类变体）
+
+### 4. 计算器
+- WebApplication 补 `"dateModified":"2026-12-28"`；页面 meta 改 Updated 28 December 2026
+
+### 5. 构建与验证
+- llms-full 重建 336,162 字节 / 59,270 词；sitemap 59 条
+- 提交 cc4f786 已部署；线上核对：5 页都有 short-answer、style v31、4 页证书号可见、dateModified 在
+- IndexNow 提交 10 个 URL 200 OK
+
+---
+
 ## 2026-12-28（周一）· Bing 收录核查 + www 旧地址处理
 
 ### 1. Bing 站长工具读数
