@@ -63,6 +63,8 @@
 
 > 2026-12-28 P2：新建 massage-chairs-for-gyms.html（1,236 词），title Massage Chairs for Gyms, Recovery Rooms and Health Clubs | LEMESY。内容：Short answer + 六点场景差异 + 三款 SL 对照表（8D SL Track /65台、Electric Full Body /51台、Luxury 4D 180° /55台）+ 腿部件单列（Zero Gravity Full Body /150W/74台，注明不属 SL）+ 下单六项 + 不做投币款 + 4 条常见问题。blog 卡片 + 5 篇相关阅读 + wholesale text-link；llms +1；sitemap 63；IndexNow 200；提交 aea2fab 已上线（线上 200、1236 词）。
 
+> 2026-12-28 · 用户说准备上商用机：把站内「不做投币款」的表述全部改口。gyms 页第 4 节改为「Commercial and coin-operated models」（在加商用线，含投币款，问型号/收款方式/MOQ/交期）；gyms FAQ「Do you sell a coin-operated version?」改为商用线在加；buyer-questions Q13 同为改口；并保留「不做医疗疗效表述」。提交 7053697 已部署，IndexNow 200。待用户给商用机型号/参数后建 /coin-operated-massage-chair.html 专页。
+
 ## 2026-12-28 追加 · P0「How do massage chairs work」上线（对标三家同行词表）
 
 ### 依据
