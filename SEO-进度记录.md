@@ -1,5 +1,43 @@
 # lemesy.com SEO 进度记录
 
+## 2026-12-28 收工版 · 明天（12-29）从这里开始
+
+**今天做完的八件事**
+
+1. **Bing 收录核查**（只读）：Site Explorer Indexed **19** / Error 0 / Warning 1 / Excluded 2；URLs 22；sitemap Success（59 条）；已提交 URL 59。URL 检查：compare-4d-vs-8d、compare-sl-track 已收录；container-loading-calculator、blog-minimum-order-quantity、wholesale 三个是 Discovered but not crawled（wholesale 有 66 条内链仍不抓 → 不是链接问题，是 Bing 抓取配额）。已提交这 3 个 URL（today 0 → 3，配额 100 → 97）。
+2. **www 旧地址处理**：新版 Bing 控制台已无 Site Move 工具（直连 sitemove 返回 No pages found）；改用 CONFIGURATION → Block URLs，把 8 个 www 地址屏蔽，类型选 **URL & Cache**（默认 Cache only 不从搜索移除），90 天（约 2027-03-28 到期；www 是 308 不是 200，到期也不会回来）。列表 Active blocks 8。
+3. **站内三处修改**：5 个内页加 Short answer 块（compare-4d、compare-sl、calculator、MOQ、wholesale）；ISO 证书号 GXLH41025Q11354R0M 改成可见纯文本（此前只在 JSON-LD）；TÜV 口径改为「12 August 2026 — point-in-time，不是产品证书、无有效期」；calculator 补 dateModified；style.css v30 → v31（全站 61 页）。
+4. **Reddit 选题再写两篇**：blog-same-massage-chair-different-name（1,011 词；5 个检查项 + 自家三对同箱规型号举例 + 九栏比价表）、blog-massage-chair-buyer-questions（852 词；14 问带数字）。
+5. **Semrush 三家同行拆解**：vdgroupcn（AS 6，0–3 流量，29/54 词）、rongqin（AS 2，0，1/1）、forrest（AS 2，0，28/50）——三家自然流量近乎 0；产出 `semrush-3-competitors-plan.md`，列出 P0–P6。
+6. **P0 上线**：blog-how-do-massage-chairs-work.html（1,009 词）——2D/3D/4D/8D 对照、S/L/SL 轨道、气囊/加热/零重力、90–150 W、8 款 SL；结尾一节明确不写医疗疗效。
+7. **P1**：wholesale-massage-chairs.html 标题改复数 `Massage Chair Manufacturers & Wholesale Supplier | LEMESY`（title / og / twitter / JSON-LD 共 4 处，57 字符）。
+8. **P2 上线**：massage-chairs-for-gyms.html（1,236 词）——三款 SL 对照（8D SL $235/65、Electric Full Body $261/51、Luxury 4D 180° $420/55）+ 腿部件单列（Zero Gravity Full Body $199/150W/74 台）+ 下单六项 + 不做医疗表述 + 4 条问答。
+9. **商用机表述改口**（用户说准备上商用机）：gyms 页第 4 节与 FAQ、buyer-questions Q13 全部从「不做投币款」改为「正在加商用线，含投币款，可问型号/收款方式/MOQ/交期」；「标准机型不发布商用评级」保留。
+
+**今天新增/改动的页面（4 个新 URL + 1 个标题）**
+- 新：blog-same-massage-chair-different-name.html、blog-massage-chair-buyer-questions.html、blog-how-do-massage-chairs-work.html、massage-chairs-for-gyms.html
+- 改：wholesale-massage-chairs.html（标题）、5 个内页（short answer）、about / official-channels / blog-pre-shipment-inspection（TÜV）、4d-massage-chair / sl-track-massage-chair（证书号）
+- sitemap 63 条；llms-full 353,722 字节 / 62,463 词；IndexNow 今天共提交约 22 个 URL，全部 200
+- 提交：bbe46c6 → 9c0845c（12-28 共 16 个提交），全部已推送，工作区干净
+
+**明天（12-29）第一件事**
+- 你：GSC 对今天 4 个新 URL 点「请求编入索引」（blog-same-massage-chair-different-name、blog-massage-chair-buyer-questions、blog-how-do-massage-chairs-work、massage-chairs-for-gyms）
+- 我：Bing 复查 —— Indexed 是否从 19 下降（www 8 条屏蔽生效后），3 个提交 URL 是否已抓取
+
+**挂在工厂/你那边、没做的**
+1. 商用机参数（要给：型号名、价格、MOQ、箱规/毛重/每 40HQ 台数、电压/功率、投币或纸币或扫码方式、交期、照片）→ 我建 `coin-operated-massage-chair.html`，并把 gyms Q13、buyer-questions Q13 的内链指过去
+2. 备件清单（可售备件 + 价格 + 起订）→ 才能写「spare parts」那篇
+3. 两个箱规疑点：OEM 多功能椅毛重 18.5 kg；折叠款 Size 与箱规相同；另有 11 个产品页缺展开尺寸
+4. Perplexity / Gemini 补跑 20 问（记录表两列空着）
+5. §4A 导流位（邮件签名、PI 页脚链接、WhatsApp 话术、PDF 二维码）
+6. LinkedIn：个人号转发短帖 + 文章首评
+
+**待我做的备选（按性价比）**
+- P5：`/faqs`、`/shipping-delivery`、`/payment-terms` 三个聚合页（对标 forrest 的信任页）
+- 2 周后（约 1-11）复查 Bing 索引与 3 个新页是否被抓；90 天后（3-28）www 屏蔽到期无需续（308 非 200）
+
+---
+
 ## 2026-12-26 收工版 · 下周一（12-28）从这里开始
 
 **今天做完的四件事**
