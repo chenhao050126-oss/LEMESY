@@ -14,7 +14,7 @@
 
 **下次先做**
 1. **Bing 复查** `compare-4d`、`compare-sl` 是否恢复 Indexed（12-31 或 1-2 后再看）；顺便看 Indexed 是否回到 19+。
-2. **GSC 请求索引**（用户）：12-29 新上的 3 个信任页 + 商用机页 = 4 条：`/faqs.html`、`/shipping-delivery.html`、`/payment-terms.html`、`/coin-operated-massage-chair.html`。
+2. **GSC 请求索引**（用户）：12-29 新上的 3 个信任页 + 商用机页 = 4 条：`/faqs.html`、`/shipping-delivery.html`、`/payment-terms.html`、`/coin-operated-massage-chair.html`。　**→ 用户 12-29 晚已点（已完成）**。
 3. Perplexity 从 Q11 继续（Search/Auto 模式）；有结果后把 Perplexity、Gemini 两列录进 `AI提及监测-20问与记录表.md`。
 4. （可选）侧栏 10 个页面加 `Commercial Massage Chairs` → 链 coin-operated 页，并改该页 title/H1 含 commercial massage chair。
 5. （可选）数据驱动改造，等要批量上那 29 款椅子时做。
