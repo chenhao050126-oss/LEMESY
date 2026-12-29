@@ -5,7 +5,8 @@
 - 起因：用户说「以后上产品很麻烦」。做了目录层数据化：工作区根 **`products.json`**（19 个产品的 title / data_name / price / image / alt / width / height → 19 条；`listings` 记录 10 个列表页各放哪些 slug）+ **`build_catalog.py`**。
 - `build_catalog.py` 做的事：按 listings 重写 10 个页面的 `#prod-grid` 卡片、`#prod-count` 计数、`products.html` 标题里的「N Lines」、`chairs.html` 标题里的「N Models from US$… FOB」、每个列表页的 ItemList JSON-LD（numberOfItems + itemListElement）、以及计数句（Compare all N massage chairs / manufactures N massage chair models / Models in range / N massage products / N across six categories）。
 - 这次只是重构（输出与线上一致：chairs 14、products 19、4d 5、sl-track 8、cushions/pillows/compression/foot/mats 各 1、wholesale 14）；顺便把部分卡片丢失的 width/height 补回；10 个页面 JSON-LD 全部合法；线上 4 页抽查 200 且计数一致。
-- 以后上新流程：改 `products.json`（加一条）→ `python build_catalog.py` → `python build_sitemap.py` → `python build_llms_full.py` → indexnow。**仍未数据化**：产品详情页本身（还是逐个 HTML，模板生成脚本未做）；另外 37 个页面里散文式的「14 款」说法（4d/compare/faqs/blog 等）不在脚本管辖范围，下次批量上新时用脚本清一遍。
+- 以后上新流程：改 `products.json`（加一条）→ `python build_catalog.py` → `python build_sitemap.py` → `python build_llms_full.py` → indexnow。- 又加了 `renumber_catalog.py`（干跑 `python renumber_catalog.py 14 15`，确认后加 `--apply`）：一条命令把全站 39 个页面里「14 款 / fourteen / 14 chairs / 14-model / all 14」等计数说法统一改成新数字（干跑结果：102 处 / 39 个文件）。**价格区间（US$138–488）不在此脚本内，要手动改**。
+- **仍未数据化**：产品详情页本身（还是逐个 HTML，模板生成脚本未做）；另外 37 个页面里散文式的「14 款」说法（4d/compare/faqs/blog 等）不在脚本管辖范围，下次批量上新时用脚本清一遍。
 
 ---
 
