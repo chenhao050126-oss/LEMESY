@@ -1,5 +1,17 @@
 # lemesy.com SEO 进度记录
 
+## 2026-12-29 晚 · 商用机页面上线（coin-operated-massage-chair.html，A5H1）
+
+- 用户给了阿里国际站商品链接（product 1600894251685）并纠正箱规：**包装 134×76×110 cm、净重 63 kg、毛重 78 kg**（阿里页面原写 105×79×123 / 65/75 kg，且产品尺寸与包装尺寸互相矛盾，一律以用户为准）。价格口径：**所列价是单收款模块（硬币或纸币）的价，硬币+纸币一体更贵**。
+- 新页 `coin-operated-massage-chair.html`（commit 611d7ab）：Title `Coin-Operated Massage Chair: Vending Chair for Malls and Lobbies | LEMESY`；9 节（对运营方/顾客分别有什么、硬币/纸币/一体三行、价格阶梯 580–499、规格表、装柜、摆放、订购、8 问 FAQ）。FAQPage 8 条 + WebPage + Breadcrumb(Home→Coin-operated massage chair)。约 1,060 词。
+- 价格阶梯：US$580（1–49）/ 575（50–99）/ 560（100–499）/ 499（≥500）；MOQ 1；交期 1–10 件 15 天、11–60 件 30 天、>60 另议；功率写 **90 W**（阿里详情表里 90w，但 key attributes 同时出现 120W/150W，已向用户标注待确认）；电压 110–240 V 50/60 Hz、24 V 到椅身；箱积 1.120 m³ → 40HQ **60 台**（68÷1.12）；毛重 78 kg；证书 CE/RoHS/LVD；定制 Logo/包装 +$2/件 起 5 件、功能改动起 10 件。
+- 功能（阿里产品描述原文改写）：未付款落座报警、前 10/20 秒免费体验、扶手按键（升降/后仰/调节/暂停）＋USB 充电、铁质钱箱、按价格设定按摩时长、收益管理 App 实时查看。
+- 内链：gyms 第 4 节与 FAQ「Do you sell a coin-operated version?」、buyer-questions Q13、faqs「Do you sell coin-operated chairs?」（含 schema 文本）都已改写并链到新页；llms.txt 加 1 条（写在 Payment terms 前）；llms-full EXTRA 加该页（385,482 字节 / 68,020 词）；sitemap 66 → **67**；IndexNow 5 条 200。
+- 线上核验：新页 200，A5H1 / 134×76 文本在；faqs 200 且含 A5H1。
+- 待用户确认：① 功率到底 90 W 还是 120/150 W；② 是否接受信用卡/扫码收款（阿里标题带 Credit Card，页面未写清，正文写成「如需刷卡先说」）。
+
+---
+
 ## 2026-12-29 晚 · Perplexity 20 问（手动，跑了一部分）
 
 - 用户在 perplexity.ai（账号 FJLMS 03，免费版）手动逐题跑 20 问；会话列表显示已跑 **Q1–Q10**（4D vs 8D / SL-S-L track / 40HQ / MOQ / Zero Gravity features / Reliable manufacturers / Fujian factories / Manufacturer with… / OEM-ODM / Verify a factory），Q1–Q10 已发起（另有两个「欢迎使用 Perplexity」入门会话）。
