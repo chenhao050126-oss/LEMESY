@@ -1,5 +1,26 @@
 # lemesy.com SEO 进度记录
 
+## 2026-12-29 收工版 · 下次从这里开始
+
+**今天做完的（按时间）**
+1. 用户已在 GSC 对 12-28 上线的 4 个 URL 点「请求编入索引」。
+2. **Bing 复查**：Indexed **17**（昨 19）/ Error 0 / Warning 1 / Excluded 2 / URLs 20；`compare-4d-vs-8d-massage-chair` 与 `compare-sl-track-vs-s-track` 从「已收录」变 **Indexed but cannot be served**（怀疑是 12-28 的 8 条 www Block URL 匹配到正文页，时间吻合）。→ 已撤掉全部 8 条 Block（Active blocks 0）；URL Submission 提交 12-28 的 4 个新 URL（今日 4，配额 96，总数 63）；刚撤完时两页仍为 cannot be served、Indexed 仍 17。详见 `bing-recheck-2026-12-29\` `bing-fix-2026-12-29\`。
+3. **P5 三个信任页上线**：`faqs.html`（34 问 6 组）、`shipping-delivery.html`（8 节）、`payment-terms.html`（7 节），各有 FAQPage schema；页脚全站加 3 链接；wholesale/contact/factory-facts/3 篇 blog 加内链；sitemap 63→66；llms/llms-full 更新；IndexNow 200；vercel.json 加 `/faqs` `/shipping-delivery` `/payment-terms` 三条 rewrite（commit 25b59ce、321b391）。
+4. **事故**：写记录时 C 盘写满（剩余 0 MB），`SEO-进度记录.md` 一度变 0 字节并误提交（9ee13c1）→ 已从 25b59ce 还原；删工作区 npm 缓存 .npmcache 199 MB + npm-cache-lemesy 77 MB。**现在 C 盘只剩约 180 MB，需要清理**（候选：`.video-edit` 155 MB、`tools\vercel-cli` 128 MB、Windows 磁盘清理）。
+5. **Perplexity 20 问（用户手动）**：Q1–Q10 已答；Q11 卡住，提示「您已用完 Computer 免费轮次」——是 Computer 代理模式额度，不是搜索额度。**明天切回 Auto/Search 模式从 Q11 继续**，已答 10 题结果未录表。
+6. **Gemini 20 问**：用户已问完，但结果没有录（浏览器去读太慢且扣了用户 14 积分，用户叫停「别统计了」）。Gemini 那列空着。
+7. **商用机 A5H1 上线**：`coin-operated-massage-chair.html`（commit 611d7ab；随后 120 W + 信用卡 commit dc072e5）。箱规按用户纠正：**134×76×110 cm、净 63 kg、毛 78 kg**，1.120 m³，40HQ 60 台；MOQ 1；US$499–580 分四档；**所列价是硬币或纸币单模块价，硬币+纸币一体更贵，信用卡收款可做（独立配置）**。gyms / buyer-questions Q13 / faqs 已改口并加链接；sitemap 66→67；llms 更新；IndexNow 200。`chairs.html` 在 14 款网格上方加「Commercial line」横条（commit fa5f66e），**不计入 14 款**。
+8. 讨论过但**未做**：把商用机并进 14 款（要动 37 个页面的「14」说法 + 对比表加行，不划算）；新建 `commercial-massage-chairs.html` 类目页（改为以后把侧栏 Commercial Massage Chairs 直接链到 coin-operated 页）；给静态站做「数据驱动」小改造（products.json + 脚本生成卡片/计数/对比表），用户说「先这样先」。
+
+**下次先做**
+1. **Bing 复查** `compare-4d`、`compare-sl` 是否恢复 Indexed（12-31 或 1-2 后再看）；顺便看 Indexed 是否回到 19+。
+2. **GSC 请求索引**（用户）：10-29 新上的 3 个信任页 + 商用机页 = 4 条：`/faqs.html`、`/shipping-delivery.html`、`/payment-terms.html`、`/coin-operated-massage-chair.html`。
+3. Perplexity 从 Q11 继续（Search/Auto 模式）；有结果后把 Perplexity、Gemini 两列录进 `AI提及监测-20问与记录表.md`。
+4. （可选）侧栏 10 个页面加 `Commercial Massage Chairs` → 链 coin-operated 页，并改该页 title/H1 含 commercial massage chair。
+5. （可选）数据驱动改造，等要批量上那 29 款椅子时做。
+
+---
+
 ## 2026-12-29 · chairs.html 加「Commercial line」横条（commit fa5f66e）
 
 - 决定：商用机 A5H1 **不计入「14 款」**（全站 37 个页面写 14 / fourteen / US$138–488、对比表 14 行 13 列，并入要动太多处）。改为在 chairs.html 的 `#prod-grid` 上方加一条 `.short-answer` 样式的横条：`Commercial line. Coin-operated massage chair A5H1 — US$499–580, MOQ 1, coin, bill or card. It sits outside the 14 home models: see the commercial model →`（链到 coin-operated-massage-chair.html）。
