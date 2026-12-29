@@ -8,7 +8,7 @@
 - 功能（阿里产品描述原文改写）：未付款落座报警、前 10/20 秒免费体验、扶手按键（升降/后仰/调节/暂停）＋USB 充电、铁质钱箱、按价格设定按摩时长、收益管理 App 实时查看。
 - 内链：gyms 第 4 节与 FAQ「Do you sell a coin-operated version?」、buyer-questions Q13、faqs「Do you sell coin-operated chairs?」（含 schema 文本）都已改写并链到新页；llms.txt 加 1 条（写在 Payment terms 前）；llms-full EXTRA 加该页（385,482 字节 / 68,020 词）；sitemap 66 → **67**；IndexNow 5 条 200。
 - 线上核验：新页 200，A5H1 / 134×76 文本在；faqs 200 且含 A5H1。
-- 待用户确认：① 功率到底 90 W 还是 120/150 W；② 是否接受信用卡/扫码收款（阿里标题带 Credit Card，页面未写清，正文写成「如需刷卡先说」）。
+- **已确认（用户 12-29）**：功率 **120 W**；**支持信用卡收款**（作为独立配置按椅报价，另加硬币/纸币一体更贵）。页面已改（commit dc072e5）：规格表、短答、FAQ 全部 120 W；付款表加「Credit card」一行；短答/meta/规格表 Payment 行都提到 credit-card reader。阿里页面数字用户说不用管。
 
 ---
 
