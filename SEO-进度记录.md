@@ -1,5 +1,15 @@
 # lemesy.com SEO 进度记录
 
+## 2026-12-29 晚 · Perplexity 20 问（手动，跑了一部分）
+
+- 用户在 perplexity.ai（账号 FJLMS 03，免费版）手动逐题跑 20 问；截图显示已开出 13 个会话（4D vs 8D / SL-S-L track / 40HQ / MOQ / Zero Gravity features / Reliable manufacturers / Fujian factories / Manufacturer with… / OEM-ODM / Verify a factory / What is Fujian Lemesy… / What do you know about LEMESY…）。
+- 跑到第 13 题（Q11 What do you know about LEMESY massage chair?，页面显示「等待回复」）时弹出提示：**「您已用完 Computer 免费轮次 — 升级以解锁更高的 Computer 使用限额和更先进的模型。」** → 停在这里，结果还没整理进 `AI提及监测-20问与记录表.md` 的 Perplexity 列。
+- 原因：用的是 Perplexity 的 **Computer（代理）模式**，它有免费轮次上限（Perplexity 帮助：Pro 方案起才含 Computer；Free 只有有限的 top-model 周额度）。普通 **Search / Auto** 模式是逐条搜索，不消耗 Computer 轮次。
+- 明天继续：① 在输入框左下的模式/模型选择器里从 Computer 切回 **Auto / Search（搜索）**；② 没问完的题用「新会话」继续（Q11 的会话可重发一次）；③ 已跑完的 12 题结果需人工/截图补录到记录表 Perplexity 列（mentioned / cited / 被引用页面 / 同行 / 备注）。
+- 另：截图右侧输入框下方模式显示「默认（云端）… 轻度」，切换入口在那一行。
+
+---
+
 ## 2026-12-29 · P5 三个信任页上线（faqs / shipping-delivery / payment-terms）
 
 **产出（commit 25b59ce，已推送）**
