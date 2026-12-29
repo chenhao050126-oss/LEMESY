@@ -13,6 +13,7 @@
 - 上下文链接：wholesale（Shipping 节 + Payment 节 + FAQ 上方）、contact（FAQ 上方）、factory-facts（Where to go next）、blog-payment-terms、blog-container-loading-freight、blog-air-freight-vs-sea-freight 的 Related reading。
 - sitemap 63 → **66**；llms.txt 加 3 条（Start here 段）；llms-full 重建 378,054 字节 / 66,676 词（EXTRA 信任页加 3 条）；IndexNow 提交 10 URL → 200。
 - 线上核验：三页 200，h1、FAQPage 均在；index 页脚三链接各 1 次。
+- 另在 `vercel.json` 加 3 条 rewrite：`/faqs`、`/shipping-delivery`、`/payment-terms` 也返回 200（同一页面，canonical 仍是 .html 版），commit 321b391；两条路径都可用。
 
 **事故**：写本节时 C 盘写满（剩余 0 MB），`SEO-进度记录.md` 被写成 0 字节并误提交（9ee13c1）。已从 25b59ce 用 git checkout 还原，清理工作区两个 npm 缓存（.npmcache 199 MB、npm-cache-lemesy 77 MB）后重写；C 盘现余约 258 MB。**提醒用户：C 盘几乎满，需要清理。**
 
