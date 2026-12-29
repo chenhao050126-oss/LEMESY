@@ -1,5 +1,13 @@
 # lemesy.com SEO 进度记录
 
+## 2026-12-29 · chairs.html 加「Commercial line」横条（commit fa5f66e）
+
+- 决定：商用机 A5H1 **不计入「14 款」**（全站 37 个页面写 14 / fourteen / US$138–488、对比表 14 行 13 列，并入要动太多处）。改为在 chairs.html 的 `#prod-grid` 上方加一条 `.short-answer` 样式的横条：`Commercial line. Coin-operated massage chair A5H1 — US$499–580, MOQ 1, coin, bill or card. It sits outside the 14 home models: see the commercial model →`（链到 coin-operated-massage-chair.html）。
+- chairs.html 的 Updated 日期 24 → 29 December 2026；`#prod-count` 仍为 14，pcard 网格未动。
+- 线上核验 200：横条文案、链接、日期在；计数仍 14。IndexNow 提交 chairs.html 200。
+
+---
+
 ## 2026-12-29 晚 · 商用机页面上线（coin-operated-massage-chair.html，A5H1）
 
 - 用户给了阿里国际站商品链接（product 1600894251685）并纠正箱规：**包装 134×76×110 cm、净重 63 kg、毛重 78 kg**（阿里页面原写 105×79×123 / 65/75 kg，且产品尺寸与包装尺寸互相矛盾，一律以用户为准）。价格口径：**所列价是单收款模块（硬币或纸币）的价，硬币+纸币一体更贵**。
