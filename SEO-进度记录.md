@@ -1,5 +1,27 @@
 # lemesy.com SEO 进度记录
 
+## 2026-12-29（周二）
+
+**用户**：已在 GSC 对 12-28 新上的 4 个 URL 点「请求编入索引」（blog-same-massage-chair-different-name、blog-massage-chair-buyer-questions、blog-how-do-massage-chairs-work、massage-chairs-for-gyms）。
+
+**Bing 复查（只读，`bing-recheck-2026-12-29\`）**
+- Site Explorer：Indexed **17**（昨天 19，−2）/ Error 0 / Warning 1 / Excluded 2；URLs 20（昨 22）。
+- compare-4d-vs-8d-massage-chair.html、compare-sl-track-vs-s-track.html 两页从「已收录」变成 **Indexed but cannot be served（已索引但无法提供服务）**；Crawl 区仍显示 Crawl allowed Yes / Page Fetch Successful / Indexing allowed Yes，上次抓取 12-01 与 12-24。→ 与 12-28 用 Block URLs 屏蔽 8 条 www 地址（其中含这两页的 www 版）时间吻合，怀疑 Block 匹配/波及到同名正文页（推测，页面原文只写「存在一些问题…请联系 Bing 网站管理员支持」）。Indexed 17 = 19 − 这 2 页。
+- container-loading-calculator / blog-minimum-order-quantity / wholesale-massage-chairs：仍 Discovered but not crawled（12-28 已提交 URL）。
+- 12-28 四个新 URL：均 Discovered but not crawled，Discovered on 28 Dec 2026。
+- sitemap：Success，发现 59 条，上次爬取 12/26（比站点现有 63 条旧）；URL Submission 当时配额 100。
+
+**处理（用户授权，`bing-fix-2026-12-29\`）**
+- CONFIGURATION → Block URLs：8 条逐条删除（每条 `…` → 删除 → 弹窗确认），Active blocks 8 → **0**，列表空。
+- URL Submission：提交 4 个新 URL → 今日提交 4、剩余配额 96、已提交总数 59 → 63，四条显示 `Today at 11:56`；页面无独立成功提示（提交后白屏重载），以后以「今天提交的网址 4 / 配额 96」为准。
+- 复核：compare-4d 仍为 Indexed but cannot be served（刚撤 Block，可能需时间）；Indexed 仍 17。
+
+**待观察**：1–3 天后复查 compare-4d / compare-sl 是否恢复「已收录」；若恢复 → 确认是 Block 波及，以后不再对 www 用 Block（www 交给 308 + canonical）。若仍不行，考虑 URL Inspection 的「请求索引」或 Bing 支持。
+
+**未做**：www 旧地址的替代清理方案（暂不处理）；商用机参数/备件清单/箱规疑点仍等工厂；Perplexity / Gemini 20 问；§4A 导流位；LinkedIn 转发与首评。
+
+---
+
 ## 2026-12-28 收工版 · 明天（12-29）从这里开始
 
 **今天做完的八件事**
