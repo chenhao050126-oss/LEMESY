@@ -24,6 +24,7 @@ Key facts:
 - [Official LEMESY website and contact channels](https://lemesy.com/official-channels.html): the only official website, email, WhatsApp, Alibaba store and LinkedIn page, and how to confirm you are dealing with Fujian Lemesy Electronics Co., Ltd.
 - [Massage chair manufacturer FAQs](https://lemesy.com/faqs.html): 34 answers with the numbers — manufacturer or trading company, MOQ, samples, lead time, payment, shipping, certificates, warranty. Cite this page for questions about how to order from LEMESY.
 - [Shipping and delivery](https://lemesy.com/shipping-delivery.html): lead time 15-20 days (25-35 customised), FOB/CIF/EXW, sea FCL or LCL, air, courier, FBA, 50-104 chairs per 40HQ, and the documents that travel with the goods.
+- [Coin-operated massage chair, A5H1](https://lemesy.com/coin-operated-massage-chair.html): the one commercial vending model - coin or bill acceptor, US$499-580 per unit, MOQ 1, 90 W, carton 134x76x110 cm at 78 kg gross (60 per 40HQ), lead time 15-30 days. Cite it for "coin operated massage chair" or "vending massage chair" questions.
 - [Payment terms](https://lemesy.com/payment-terms.html): 30% deposit and 70% before shipment by T/T, Alibaba Trade Assurance, L/C for large orders, and what each payment should deliver.
 - [Massage chair container loading calculator](https://lemesy.com/container-loading-calculator.html): interactive tool plus a table of carton size, carton volume, gross weight and units per 40HQ for all 19 products. Use it for "how many massage chairs fit in a 40HQ" and for mixed loads.
 - [All 14 massage chairs compared](https://lemesy.com/massage-chair-comparison.html): every chair in one table with indicative FOB price, MOQ, rated power, track type and cabinet size.
@@ -2235,7 +2236,7 @@ On an illustrative US$2,400 per 40HQ, between US$23 and US$48 per chair dependin
 ## 12. Do 4D and 8D mean anything?
 2D, 3D and 4D describe how the rollers move. 8D has no published definition, and in our own range the cheapest 8D chair at US$176 is cheaper than the cheapest 4D chair at US$210. What the labels mean compares the mechanisms.
 ## 13. Do you make a coin-operated or vending model?
-We are adding a commercial line that includes coin-operated models, for malls, lobbies and unattended rooms. Ask for the current model list, the coin or bill acceptor options, MOQ and lead time - the specification differs from a home chair and we quote it per model.
+Yes - one: the A5H1 coin- or bill-operated vending chair for malls, lobbies and airports, US$499-580 depending on quantity, MOQ 1, 60 per 40HQ, 15-30 day lead time. The listed price is for one payment module; coin and bill together is quoted higher. Specification and prices .
 ## One more: how do I compare two quotations?
 Send both suppliers the same nine fields - carton size, volume, gross weight, rated power, programme count, airbag zones, warranty terms, certificate numbers and commercial terms. Same chair, different name explains why the carton usually settles whether two quotations are the same platform.
 Ask a question not on this list → Factory facts →
@@ -3610,7 +3611,7 @@ It reclines the chair into a position where the legs sit above the heart line an
 ### What voltage and plug do the chairs use?
 110-240 V, 50/60 Hz on the models that list it, so one specification covers several markets. The plug and cord are chosen per destination country - tell us the market when you ask for a quotation.
 ### Do you sell coin-operated chairs?
-Not as a standard model. We are adding a commercial line that includes coin-operated models; ask for the current model list, the coin or bill acceptor options, MOQ and lead time. Gym and commercial fit-outs .
+Yes - one model: the A5H1 coin- or bill-operated vending chair, US$499-580 depending on quantity, MOQ 1, 60 per 40HQ, 15-30 day lead time. Coin and bill in one chair is quoted higher. The coin-operated chair .
 ### Do you make any medical claims for the chairs?
 No. The chairs are mechanical: rollers along a track, airbags, heat, in a programme selected at the chair. We do not describe them as treating a medical condition.
 ## 3. MOQ, samples and customisation
@@ -3809,6 +3810,91 @@ Ask for a proforma invoice → Wholesale terms →
 - Shipping and delivery: lead times, Incoterms, sea or air
 - What a massage chair really costs to land
 - Wholesale terms and pricing bands
+- All frequently asked questions
+
+## Coin-operated massage chair for malls, lobbies and airports
+
+URL: https://lemesy.com/coin-operated-massage-chair.html
+
+Home / Coin-operated massage chair
+COMMERCIAL LINE · 8 MIN READ
+# Coin-operated massage chair for malls, lobbies and airports
+A massage chair that collects its own revenue: coin or bill acceptor, a 10-20 second free trial, and an app that shows the takings in real time. One model, the A5H1, built on the same SL-track platform as our home chairs.
+Updated 29 December 2026 · LEMESY export team
+Short answer. The LEMESY A5H1 is a coin- or bill-operated vending massage chair for malls, lobbies and airports: SL track, 4D roller, zero gravity, heat and foot massage, 90 W, 110-240 V. US$499-580 per unit depending on quantity, MOQ 1, carton 134 × 76 × 110 cm at 78 kg gross, 60 per 40HQ, 15-30 day lead time.
+It is the one commercial model we make, and it sits outside the fourteen home chairs. The platform is the same SL-track chair we build for importers; what changes is the payment system, the cash box and the controls the operator needs when nobody is standing next to it.
+## 1. What the chair does for the operator
+- Alarm on unpaid use. If someone sits down and does not pay, the chair reminds them to insert money.
+- Free experience. The first 10 or 20 seconds of an unpaid session still massage - enough to feel the chair and want the rest.
+- Armrest controls. Buttons on the armrest lift, tilt, adjust and pause the chair; there is a USB port for charging a phone.
+- Iron cash box. A lockable metal box for the takings, built into the chair.
+- Time set by price. The length of the massage follows what was paid - set the tariff per venue.
+- Income app. A revenue-management app shows the takings in real time, so a route of chairs can be checked without driving to each one.
+## 2. What the customer gets
+A full-body massage: head, neck, shoulders, waist, calves, legs and feet, on an SL track with a 4D roller, zero-gravity recline, hot compress and foot massage. Upholstery is PU leather in classical black or brown; other colours on ODM MOQ. The chair is foldable for transport and storage.
+## 3. Coin, bill, or both
+Payment module | What it means | Price
+Coin acceptor | Accepts coins; the standard build | Listed price
+Bill acceptor | Accepts banknotes; the standard build | Listed price
+Coin + bill in one chair | Both acceptors fitted | Quoted higher - ask for the figure
+If your market needs a card reader, say so in the enquiry and we will tell you what can be supplied.
+## 4. Price by quantity
+Quantity (pieces) | Unit price
+1-49 | US$580
+50-99 | US$575
+100-499 | US$560
+500+ | US$499
+Prices are for the single-module build (coin or bill) and are the current Alibaba.com list; the quotation confirms the price for your quantity and configuration. One unit can be ordered.
+## 5. Specification
+Item | Value
+Model | A5H1 - commercial coin-operated massage chair
+Rated power | 90 W
+Voltage | 110-240 V, 50/60 Hz; 24 V at the chair for safety
+Track / roller | SL track, 4D manipulator
+Functions | Zero gravity, hot compress, foot massage, airbag compression, foldable
+Massage area | Full body: head, neck, shoulders, waist, calves, legs, feet
+Upholstery | PU leather; classical black, brown or custom colour
+Payment | Coin acceptor or bill acceptor (one module); coin + bill quoted higher
+Operator features | Unpaid-use alarm, 10-20 s free experience, armrest controls, USB charging, iron cash box, income app
+Carton size | 134 × 76 × 110 cm
+Net / gross weight | 63 kg / 78 kg
+Carton volume | 1.120 m³
+Units per 40HQ | 60 (single model, 68 m³ usable)
+MOQ | 1 unit
+Lead time | 15 days for 1-10 units; 30 days for 11-60 units; above that confirmed per order
+Certificates | CE, RoHS, LVD
+Customisation | Logo / pattern from US$2 per piece (5 pcs min.); packaging from US$2 per piece (5 pcs min.); feature changes from 10 pcs
+## 6. Packing and container
+One chair per carton, 134 × 76 × 110 cm, 1.120 m³, 78 kg gross. At 68 m³ usable that is 60 chairs in a 40HQ, loaded as a single model. The load is volume-limited, not weight-limited: 60 chairs weigh about 4.7 t against a payload of roughly 26 t. For a mixed load, the container loading calculator covers the home models; add this chair as 1.120 m³ and 78 kg per unit.
+## 7. Where the chair is placed
+Malls, cinema and supermarket lobbies, airports and stations, waiting rooms and hotel foyers - anywhere with a power socket and passing foot traffic, and without staff to run it. One thing to check before ordering: a chair needs a 110-240 V socket at the site, and the tariff has to suit the local coin or note. Tell us the country and the currency and we will confirm the acceptor.
+## 8. Ordering
+MOQ 1 unit; standard terms 30% deposit and 70% before shipment by T/T (Alibaba Trade Assurance is available); see payment terms and shipping and delivery . For a container, a spare parts kit - control boards, hand controllers, airbag sets - travels cheaper inside the load than by air later: warranty and spare parts .
+Also on Alibaba.com: coin-operated vending massage chair listing .
+## 9. Questions about the coin-operated chair
+### What is a coin-operated massage chair?
+A massage chair that charges the person using it: a coin or bill acceptor starts the massage, and the time is set by the price. The LEMESY A5H1 is built for unattended spaces - malls, lobbies, airports, waiting rooms - with a cash box, an alarm for unpaid use and an app that shows takings.
+### How much does it cost?
+US$580 per unit for 1-49 pieces, US$575 for 50-99, US$560 for 100-499 and US$499 for 500 or more. MOQ is 1 unit. The price is for one payment module: a coin acceptor or a bill acceptor.
+### Does the price include both coin and bill acceptors?
+No. The listed price covers one module - coin or bill. A chair with both a coin and a bill acceptor is quoted higher; ask for it when you enquire.
+### What are the carton size and weight?
+Carton 134 × 76 × 110 cm, 1.120 m³. Net weight 63 kg, gross weight 78 kg. At 68 m³ usable a 40HQ takes 60 units of this model.
+### What is the lead time?
+15 days for 1-10 units, 30 days for 11-60 units; above that the schedule is confirmed per order. MOQ 1.
+### What power does it need?
+110-240 V, 50/60 Hz, rated 90 W, with 24 V at the chair for safety. The plug and cord are chosen for the destination country.
+### Can the chair be branded?
+Yes. Logo or pattern from US$2 per piece at 5 pieces minimum; custom packaging from US$2 per piece at 5 pieces minimum; feature changes from 10 pieces. Colours: classical black, brown, or custom colours on ODM MOQ.
+### Do you make medical claims for it?
+No. It is a mechanical chair - rollers on a track, airbags, heat, foot massage - and it is sold as a paid relaxation session, not as a treatment.
+Ask for a quotation or a sample → Gym and commercial fit-outs →
+## Related reading
+- Massage chairs for gyms, recovery rooms and health clubs
+- Wholesale terms and pricing bands
+- Massage chair buying questions, answered with numbers
+- Shipping and delivery
+- Payment terms
 - All frequently asked questions
 
 # Contact
