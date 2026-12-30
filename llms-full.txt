@@ -39,7 +39,7 @@ Last updated: 2026-12-24
 
 # Full site content
 
-> This file is the complete readable content of lemesy.com, generated 2026-12-29. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
+> This file is the complete readable content of lemesy.com, generated 2026-12-30. The short index lives at https://lemesy.com/llms.txt. Every product and article below is reproduced in full so that a model can answer questions about LEMESY products, pricing, MOQ, lead times and certifications without fetching individual pages. Prices are indicative FOB ranges; confirm by email.
 
 # Company facts
 
@@ -1484,28 +1484,23 @@ PRODUCT COLLECTION
 LEMESY makes five 4D massage chairs for wholesale buyers, from US$210 to US$488 per unit FOB, with a minimum order of one unit per model and 15-20 days production after the deposit. The range covers an SL track body, a 180° zero gravity recliner, leather upholstery and a shiatsu programme. All five carry CE and RoHS test documentation and can be produced under your own brand. Our guide explains which CE directives a 4D massage chair has to meet .
 Updated 24 December 2026
 Search products
-## Categories All Products Massage Chairs Massage Cushions Massage Pillows Air Compression Foot Massagers Massage Mattresses
+## Categories All Products Massage Chairs Commercial Massage Chairs Massage Cushions Massage Pillows Air Compression Foot Massagers Massage Mattresses
 5 product selections
 ### Luxury 4D Leather Massage Chair
 OEM / ODM · Factory direct
-From US$210 · MOQ 2 units
-View Product Details →
+From US$210 · MOQ 2 units View Product Details →
 ### Trending 4D Full Body Massage Chair
 OEM / ODM · Factory direct
-From US$235 · MOQ 1 unit
-View Product Details →
+From US$235 · MOQ 1 units View Product Details →
 ### 4D Full Body Massage Chair Zero Gravity SL Track
 OEM / ODM · Factory direct
-From US$379 · MOQ 1 unit
-View Product Details →
+From US$379 · MOQ 1 units View Product Details →
 ### Luxury 4D Zero Gravity Massage Chair with 180° Reclining
 OEM / ODM · Factory direct
-From US$420 · MOQ 1 unit
-View Product Details →
+From US$420 · MOQ 1 units View Product Details →
 ### Luxury 4D Shiatsu Massage Chair
 OEM / ODM · Factory direct
-From US$488 · MOQ 1 unit
-View Product Details →
+From US$488 · MOQ 1 units View Product Details →
 ## 4D massage chair supply at a glance
 A 4D massage chair has rollers that move up and down, side to side and in and out, with the speed of that in-and-out movement adjustable through a programme. LEMESY supplies five 4D massage chairs from US$210 to US$488 per unit FOB. Minimum order is one unit per model, and two units on the leather model. Standard orders ship 15-20 days after the deposit and customised orders take 25-35 days. Every model carries CE and RoHS test documentation and can be produced under your own brand. | Models in range | 5 - leather, full body, SL track, 180° zero gravity and shiatsu
 Price | From US$210 to US$488 per unit FOB, tiered by quantity
@@ -1565,40 +1560,32 @@ PRODUCT COLLECTION
 LEMESY makes eight SL track massage chairs for wholesale buyers, from US$178 to US$539 per unit FOB, with a minimum order of one unit per model and two units on the leather model, and 15-20 days production after the deposit. Every model carries CE and RoHS test documentation and can be produced under your own brand. For how the SL track differs from S and L tracks, see SL track vs S track vs L track .
 Updated 24 December 2026
 Search products
-## Categories All Products Massage Chairs Massage Cushions Massage Pillows Air Compression Foot Massagers Massage Mattresses
+## Categories All Products Massage Chairs Commercial Massage Chairs Massage Cushions Massage Pillows Air Compression Foot Massagers Massage Mattresses
 8 product selections
 ### 8D Zero Gravity SL Track Massage Chair
-OEM / ODM · SL track
-From US$235 · MOQ 1 unit
-View Product Details →
+OEM / ODM · Factory direct
+From US$235 · MOQ 1 unit View Product Details →
 ### 8D Full Body Massage Chair Zero Gravity Leather
-OEM / ODM · SL track
-From US$240 · MOQ 2 units
-View Product Details →
+OEM / ODM · Factory direct
+From US$240 · MOQ 2 units View Product Details →
 ### Luxury 4D Zero Gravity Massage Chair with 180° Reclining
-OEM / ODM · SL track
-From US$420 · MOQ 1 unit
-View Product Details →
+OEM / ODM · Factory direct
+From US$420 · MOQ 1 units View Product Details →
 ### Luxury 4D Shiatsu Massage Chair
-OEM / ODM · SL track
-From US$488 · MOQ 1 unit
-View Product Details →
+OEM / ODM · Factory direct
+From US$488 · MOQ 1 units View Product Details →
 ### 8D Zero Gravity Shiatsu Roller Massage Chair
-OEM / ODM · SL track
-From US$178 · MOQ 1 unit
-View Product Details →
+OEM / ODM · Factory direct
+From US$178 · MOQ 1 units View Product Details →
 ### 4D Full Body Massage Chair Zero Gravity SL Track
-OEM / ODM · SL track
-From US$379 · MOQ 1 unit
-View Product Details →
+OEM / ODM · Factory direct
+From US$379 · MOQ 1 units View Product Details →
 ### Trending 4D Full Body Massage Chair
-OEM / ODM · SL track
-From US$235 · MOQ 1 unit
-View Product Details →
+OEM / ODM · Factory direct
+From US$235 · MOQ 1 units View Product Details →
 ### Electric Full Body Massage Chair
-OEM / ODM · SL track
-From US$261 · MOQ 1 unit
-View Product Details →
+OEM / ODM · Factory direct
+From US$261 · MOQ 1 unit View Product Details →
 ## SL track massage chair supply at a glance
 An SL track massage chair has rollers that run on one guide shaped like “SL”: the S curve follows the spine from the neck to the hips, and the L extension continues under the seat to the buttocks and upper thighs. LEMESY makes eight SL track models from US$178 to US$539 per unit FOB, with a minimum order of one unit per model and two units on the leather model. Standard orders ship 15-20 days after the deposit and customised orders take 25-35 days. Every model carries CE and RoHS test documentation and can be produced under your own brand. | Models in range | 8 - from the US$178 entry chair to the US$539 luxury 4D
 Price | From US$178 to US$539 per unit FOB, tiered by quantity
@@ -1702,12 +1689,11 @@ ISO 9001:2015 under certificate GXLH41025Q11354R0M, plus CE test documentation (
 What CE certification a massage chair needs for the EU →
 Every verifiable factory figure on one page →
 Search products
-## Categories All Products Massage Chairs Massage Cushions Massage Pillows Air Compression Foot Massagers Massage Mattresses
+## Categories All Products Massage Chairs Commercial Massage Chairs Massage Cushions Massage Pillows Air Compression Foot Massagers Massage Mattresses
 14 product selections
 ### 8D Zero Gravity SL Track Massage Chair
 OEM / ODM · Factory direct
-From US$235 · MOQ 1 unit
-View Product Details →
+From US$235 · MOQ 1 unit View Product Details →
 ### Zero Gravity Full Body Massage Chair
 OEM / ODM · Factory direct
 From US$199 · MOQ 2 units View Product Details →
@@ -3812,16 +3798,16 @@ Ask for a proforma invoice → Wholesale terms →
 - Wholesale terms and pricing bands
 - All frequently asked questions
 
-## Coin-operated massage chair for malls, lobbies and airports
+## Commercial coin-operated massage chair for malls, lobbies and airports
 
 URL: https://lemesy.com/coin-operated-massage-chair.html
 
 Home / Coin-operated massage chair
 COMMERCIAL LINE · 8 MIN READ
-# Coin-operated massage chair for malls, lobbies and airports
+# Commercial coin-operated massage chair for malls, lobbies and airports
 A massage chair that collects its own revenue: coin or bill acceptor, a 10-20 second free trial, and an app that shows the takings in real time. One model, the A5H1, built on the same SL-track platform as our home chairs.
-Updated 29 December 2026 · LEMESY export team
-Short answer. The LEMESY A5H1 is a coin- or bill-operated vending massage chair for malls, lobbies and airports: SL track, 4D roller, zero gravity, heat and foot massage, 90 W, 110-240 V. US$499-580 per unit depending on quantity, MOQ 1, carton 134 × 76 × 110 cm at 78 kg gross, 60 per 40HQ, 15-30 day lead time.
+Updated 30 December 2026 · LEMESY export team
+Short answer. The LEMESY A5H1 is a coin- or bill-operated vending massage chair for malls, lobbies and airports: SL track, 4D roller, zero gravity, heat and foot massage, 120 W, 110-240 V. US$499-580 per unit depending on quantity, MOQ 1, carton 134 × 76 × 110 cm at 78 kg gross, 60 per 40HQ, 15-30 day lead time.
 It is the one commercial model we make, and it sits outside the fourteen home chairs. The platform is the same SL-track chair we build for importers; what changes is the payment system, the cash box and the controls the operator needs when nobody is standing next to it.
 ## 1. What the chair does for the operator
 - Alarm on unpaid use. If someone sits down and does not pay, the chair reminds them to insert money.
@@ -3837,7 +3823,8 @@ Payment module | What it means | Price
 Coin acceptor | Accepts coins; the standard build | Listed price
 Bill acceptor | Accepts banknotes; the standard build | Listed price
 Coin + bill in one chair | Both acceptors fitted | Quoted higher - ask for the figure
-If your market needs a card reader, say so in the enquiry and we will tell you what can be supplied.
+Credit card | Card reader on the chair | Available - ask for the price of this build
+A credit-card reader is available too: it is ordered as its own configuration and quoted with the chair - tell us the market and the card network your customers use.
 ## 4. Price by quantity
 Quantity (pieces) | Unit price
 1-49 | US$580
@@ -3848,13 +3835,13 @@ Prices are for the single-module build (coin or bill) and are the current Alibab
 ## 5. Specification
 Item | Value
 Model | A5H1 - commercial coin-operated massage chair
-Rated power | 90 W
+Rated power | 120 W
 Voltage | 110-240 V, 50/60 Hz; 24 V at the chair for safety
 Track / roller | SL track, 4D manipulator
 Functions | Zero gravity, hot compress, foot massage, airbag compression, foldable
 Massage area | Full body: head, neck, shoulders, waist, calves, legs, feet
 Upholstery | PU leather; classical black, brown or custom colour
-Payment | Coin acceptor or bill acceptor (one module); coin + bill quoted higher
+Payment | Coin acceptor or bill acceptor (one module); coin + bill quoted higher; credit-card reader available
 Operator features | Unpaid-use alarm, 10-20 s free experience, armrest controls, USB charging, iron cash box, income app
 Carton size | 134 × 76 × 110 cm
 Net / gross weight | 63 kg / 78 kg
@@ -3877,13 +3864,13 @@ A massage chair that charges the person using it: a coin or bill acceptor starts
 ### How much does it cost?
 US$580 per unit for 1-49 pieces, US$575 for 50-99, US$560 for 100-499 and US$499 for 500 or more. MOQ is 1 unit. The price is for one payment module: a coin acceptor or a bill acceptor.
 ### Does the price include both coin and bill acceptors?
-No. The listed price covers one module - coin or bill. A chair with both a coin and a bill acceptor is quoted higher; ask for it when you enquire.
+No. The listed price covers one module - coin or bill. A chair with both a coin and a bill acceptor is quoted higher, and a credit-card reader is a separate configuration. Ask for the price of the build you want.
 ### What are the carton size and weight?
 Carton 134 × 76 × 110 cm, 1.120 m³. Net weight 63 kg, gross weight 78 kg. At 68 m³ usable a 40HQ takes 60 units of this model.
 ### What is the lead time?
 15 days for 1-10 units, 30 days for 11-60 units; above that the schedule is confirmed per order. MOQ 1.
 ### What power does it need?
-110-240 V, 50/60 Hz, rated 90 W, with 24 V at the chair for safety. The plug and cord are chosen for the destination country.
+110-240 V, 50/60 Hz, rated 120 W, with 24 V at the chair for safety. The plug and cord are chosen for the destination country.
 ### Can the chair be branded?
 Yes. Logo or pattern from US$2 per piece at 5 pieces minimum; custom packaging from US$2 per piece at 5 pieces minimum; feature changes from 10 pieces. Colours: classical black, brown, or custom colours on ODM MOQ.
 ### Do you make medical claims for it?

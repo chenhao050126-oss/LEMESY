@@ -8,15 +8,15 @@
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://lemesy.com/assets/prod/m5-01.webp</image:loc>
-      <image:title>LEMESY luxury 4D leather massage chair</image:title>
+      <image:title>LEMESY Luxury 4D Leather Massage Chair</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lemesy.com/assets/prod/n5-01.webp</image:loc>
-      <image:title>LEMESY trending 4D full body massage chair</image:title>
+      <image:title>LEMESY Trending 4D Full Body Massage Chair</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lemesy.com/assets/prod/n3-01.webp</image:loc>
-      <image:title>LEMESY 4D full body zero gravity SL track massage chair</image:title>
+      <image:title>LEMESY 4D Full Body Massage Chair Zero Gravity SL Track</image:title>
     </image:image>
   </url>
   <url>
@@ -160,6 +160,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://lemesy.com/commercial-massage-chairs.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/coin-01.webp</image:loc>
+      <image:title>LEMESY A5H1 coin-operated massage chair</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lemesy.com/compare-4d-vs-8d-massage-chair.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -184,7 +194,7 @@
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://lemesy.com/assets/prod/acb-01.webp</image:loc>
-      <image:title>LEMESY eight chamber air compression wellness boot</image:title>
+      <image:title>LEMESY eight chamber air compression wellness boots</image:title>
     </image:image>
   </url>
   <url>
@@ -206,7 +216,7 @@
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://lemesy.com/assets/prod/cus-01.webp</image:loc>
-      <image:title>LEMESY leather seat massage cushion</image:title>
+      <image:title>LEMESY seat massage cushion with vibration and rollers</image:title>
     </image:image>
   </url>
   <url>
@@ -238,7 +248,7 @@
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://lemesy.com/assets/prod/foot-01.webp</image:loc>
-      <image:title>LEMESY foot and calf massager</image:title>
+      <image:title>LEMESY foot and calf massager with heat</image:title>
     </image:image>
   </url>
   <url>
@@ -284,7 +294,7 @@
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://lemesy.com/assets/prod/mat-01.webp</image:loc>
-      <image:title>LEMESY electric infrared massage mat with airbags and vibration</image:title>
+      <image:title>LEMESY infrared massage mat with airbags</image:title>
     </image:image>
   </url>
   <url>
@@ -560,11 +570,11 @@
     </image:image>
     <image:image>
       <image:loc>https://lemesy.com/assets/prod/m2-01.webp</image:loc>
-      <image:title>LEMESY 8D full body leather massage chair with zero gravity</image:title>
+      <image:title>LEMESY 8D Full Body Massage Chair Zero Gravity Leather</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lemesy.com/assets/prod/m6-01.webp</image:loc>
-      <image:title>LEMESY luxury 4D zero gravity massage chair with extended SL track and 180 degree recline</image:title>
+      <image:title>LEMESY Luxury 4D Zero Gravity Massage Chair with 180° Reclining</image:title>
     </image:image>
   </url>
   <url>
