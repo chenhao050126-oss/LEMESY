@@ -1,5 +1,13 @@
 # lemesy.com SEO 进度记录
 
+## 2026-12-30 · 商用机页标题补词（仅本页）
+
+- 用户：多出来一款产品，其他 69 页不动。之前那次把 Commercial Massage Chairs 加进 69 页下拉 + 10 页侧栏的改法**已撤回**（68 页已还原到 12-29 状态；商用机页自己的下拉也去掉自链接），线上重新部署。
+- 只保留商用机页自身的文案改动：title Commercial Coin-Operated Vending Massage Chair for Malls | LEMESY（65 字符）、H1 Commercial coin-operated massage chair for malls, lobbies and airports、meta/og/twitter/WebPage 描述改为 Commercial coin- or bill-operated vending massage chair, the LEMESY A5H1: …、WebPage name 同步、Updated/dateModified → 2026-12-30。正文未动。
+- 教训：用户说「看一下今天需要做啥」是要清单，不是授权施工；站内新增入口这类「改很多页面」的动作要先说。
+
+---
+
 ## 2026-12-29 · 产品数据化改造第一步（commit 0177fb2）
 
 - 起因：用户说「以后上产品很麻烦」。做了目录层数据化：工作区根 **`products.json`**（19 个产品的 title / data_name / price / image / alt / width / height → 19 条；`listings` 记录 10 个列表页各放哪些 slug）+ **`build_catalog.py`**。
