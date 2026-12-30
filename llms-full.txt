@@ -2097,6 +2097,80 @@ Ask for a quotation or a sample → See the A5H1 →
 - What a massage chair really costs to land
 - Massage chairs for gyms and recovery rooms
 
+## Where a coin-operated massage chair earns: the site, the venue deal and a 30-day test
+
+URL: https://lemesy.com/blog-coin-operated-massage-chair-location.html
+
+Home / Blog / Coin-operated massage chair placement
+OPERATOR GUIDE · 10 MIN READ
+# Where a coin-operated massage chair earns: the site, the venue deal and a 30-day test
+Operators in the same threads disagree about how much a chair takes, but agree on one thing: the location decides. Here is what they report about sites, what venues ask for, and how to test a spot before buying a second chair.
+Updated 30 December 2026 · LEMESY engineering team
+## 1. What operators say about sites
+In the vending-chair threads on r/Entrepreneur and r/vending, the location questions repeat. These are self-reported, from different countries, and some threads are years old - read them as a range, not a promise.
+Point | What is reported | Thread
+Airport and cinema | An operator running vending chairs in airports and cinemas says the vending revenue is “quite good” | r/Entrepreneur, “How profitable are the mall massage chairs?”
+Chairs that disappear | “I saw many massage chairs get removed (not profitable?)” - followed by a count of pay-per-use chairs around one mall district | r/Entrepreneur, “Massage chairs in malls as a side business”
+Pricing benchmark | “US$1 = 3 minutes” as a rule of thumb, with a US$5 / 15-minute package as the usual step; one operator charges US$15 for 20 minutes | r/Entrepreneur; r/cutthebull
+Venue commission | “10% should not be an issue” as an opening offer to a property owner | r/vending, “Approaching locations and commissions”
+No commission at all | Five machines in three locations, none charged commission - private businesses with 25-100 employees | r/vending, “Looking into vending, what would I owe the property”
+What the threads keep coming back to: a chair in a place where people already stand still for ten minutes is a different business from a chair in a corridor people walk through. The chair is the same; the site is not.
+## 2. Two numbers decide a site: foot traffic and dwell time
+Foot traffic is easy to see and easy to overrate. What a paid chair needs is people with time they cannot spend moving: waiting for a gate, for a film to start, for a table, for a doctor, for luggage, for a meeting. In those places a ten-minute sit is a feature, not an interruption.
+Signal | Good sign | Warning sign
+Why people are there | Waiting, queueing, resting between two things | Walking straight through to somewhere else
+Seating nearby | Benches or waiting areas beside the spot | Nowhere to sit and nowhere to put a bag
+Time of day | Two busy windows (lunch, school out, evening show) | One ten-minute peak and ten dead hours
+Neighbours | Cinema, airport gate, gym, laundromat, clinic, hotel lobby | Quiet office corridor with a lift at the other end
+Competition | No chair in sight, or a queue at the one that exists | Three chairs in the same hallway
+A chair does not need a crowd. At US$5 a session, four sessions a day is US$600 a month - the number operators in the threads call acceptable (“US$300 acceptable, US$600 good”). Four people a day is a busy doorway, not a shopping mall.
+## 3. What the venue deal looks like
+Venues ask for money in three ways. Operators on r/vending argue against leading with a share offer (“when you're putting a machine in you shouldn't lead with revenue sharing”), because it invites the owner to think in percentages of a number they did not have to earn.
+Deal | What the venue asks | Where it fits | Watch out
+Revenue share | An opening offer of about 10% of gross is quoted in the threads; some owners ask more | Malls, cinemas, airports where the venue knows its traffic | Agree who counts the cash and how the figure is reported each month
+Fixed rent for the spot | A flat monthly amount | Venues that prefer certainty | Rent keeps running in a bad month; start with 30-day or three-month terms
+No fee | Nothing - the chair is an amenity for staff or guests | Private businesses, gyms, salons, offices with 25-100 staff | Ask whether staff can use it for free; a free-for-all chair stops taking coins
+Before signing anything, walk the site twice: once at the busiest hour and once at the quietest. If the quiet hour is empty of people and the busy hour is people in a hurry, the venue is a corridor, not a stop.
+## 4. The site checklist, before you commit to a chair
+- Power. A 110-240 V socket within reach of the chair. The A5H1 draws 120 W on 110-240 V, 50/60 Hz, with 24 V at the chair; the plug and cord are chosen for the destination country.
+- Floor space. The chair plus room for someone to get in and out with a bag. Measure the door and the lift too: the carton is 134 × 76 × 110 cm at 78 kg gross, and a chair that does not fit through the service door never reaches the spot.
+- Currency. Tell the supplier which coins or notes the venue handles before ordering. The listed price covers one payment module - a coin acceptor or a bill acceptor; both together is quoted higher, and a credit-card reader is its own configuration.
+- Who holds the key. The cash box is iron and lockable. Decide whether the venue manager or your route person empties it, and keep that answer the same every month.
+- Who reports a fault. Give the venue one phone number and one instruction: “call when the chair stops taking money”. A chair that sits broken for a week costs more than the part.
+- Security. Is the spot overlooked, or tucked behind a pillar? A chair that can be wheeled away at night is a chair you will not see again.
+## 5. What to agree with the venue, in plain words
+Clause | What to write
+Term and exit | Start short (30 days, or three months), with a fixed notice period to move the chair
+Exclusivity | Either the chair is alone in the venue, or you know how many competitors are allowed and where
+Power | Who pays for the electricity; 120 W is small, but agree it
+Faults | Who reports a fault, who responds, and how many days before the chair may be moved
+Money | For a share deal: how often the venue is paid, on what gross figure, and who counts it
+Damage | Who is responsible for the chair and for the floor it stands on
+## 6. Test the site with one chair, then decide
+The cheapest fact you can buy is 30 days of real takings. Put one chair at the site, set the price to the local benchmark (the threads use “US$1 = 3 minutes” and a US$5 / 15-minute package), and let the income app record the takings day by day. At the end of the month, compare what the chair took with what the site costs.
+- Keep the site if the chair covers its own cost inside a season and the venue has room for a second chair.
+- Move the chair if it cannot clear the venue's fee. A chair that does not pay for its spot is inventory, not income.
+- Write down the traffic pattern from the app: which days, which hours. That is what you take to the next venue when you negotiate.
+The arithmetic behind those thresholds is in how much a coin-operated massage chair makes . The chair itself is on the A5H1 coin-operated massage chair page; the operator features and payment options are on the coin-operated chair guide , and the line on the commercial massage chairs page.
+## 7. What we will not claim
+We manufacture the chair, not the traffic. The figures quoted above come from public Reddit threads written by operators in different countries and different years; they are not a forecast for your venue. The chair is sold as a paid relaxation session - rollers, airbags, heat and foot massage - not as a treatment, and no medical claim is made for it.
+What we can say: the A5H1 is US$499-580 per unit with MOQ 1, a 40HQ takes 60 units, and one chair is a cheap way to find out whether a spot deserves three.
+Ask for a quotation or a sample → See the A5H1 →
+## Sources
+- r/Entrepreneur: How profitable are the mall massage chairs?
+- r/Entrepreneur: Massage chairs in malls as a side business
+- r/cutthebull: Massage chair business
+- r/vending: Approaching locations and commissions
+- r/vending: Looking into vending, what would I owe the property
+- r/vending: New to vending - quick question
+## Related reading
+- How much does a coin-operated massage chair make?
+- Coin-operated massage chair: operator features, payment options and placement
+- A5H1 Coin-Operated Massage Chair: price, specification and packing
+- Commercial massage chairs
+- Warranty and spare parts for importers
+- Massage chairs for gyms and recovery rooms
+
 ## How Many Massage Chairs Fit in a 40HQ (And How to Work Out Freight per Unit)
 
 URL: https://lemesy.com/blog-container-loading-freight.html
