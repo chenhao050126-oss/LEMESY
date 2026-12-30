@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lemesy.com/4d-massage-chair.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -137,7 +137,7 @@
   </url>
   <url>
     <loc>https://lemesy.com/chairs.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -189,7 +189,7 @@
   </url>
   <url>
     <loc>https://lemesy.com/compression.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -211,7 +211,7 @@
   </url>
   <url>
     <loc>https://lemesy.com/cushions.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -243,7 +243,7 @@
   </url>
   <url>
     <loc>https://lemesy.com/foot.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -289,7 +289,7 @@
   </url>
   <url>
     <loc>https://lemesy.com/mats.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -321,7 +321,7 @@
   </url>
   <url>
     <loc>https://lemesy.com/pillows.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -383,6 +383,16 @@
     <image:image>
       <image:loc>https://lemesy.com/assets/prod/8d-01.webp</image:loc>
       <image:title>LEMESY 8D zero gravity SL track massage chair in black with rose gold trim and a tablet arm</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lemesy.com/product-a5h1-coin-operated-massage-chair.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lemesy.com/assets/prod/coin-01.webp</image:loc>
+      <image:title>LEMESY A5H1 coin-operated massage chair in black with coin and bill acceptor on the armrest</image:title>
     </image:image>
   </url>
   <url>
@@ -527,7 +537,7 @@
   </url>
   <url>
     <loc>https://lemesy.com/products.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -561,7 +571,7 @@
   </url>
   <url>
     <loc>https://lemesy.com/sl-track-massage-chair.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -585,7 +595,7 @@
   </url>
   <url>
     <loc>https://lemesy.com/wholesale-massage-chairs.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
