@@ -1,5 +1,33 @@
 # lemesy.com SEO 进度记录
 
+## 2026-12-30 收工版 · 商用机独立成线 + 3 篇 Reddit 选题文章
+
+**今天做完的**
+1. 商用机（A5H1）单独成线，**不计入 14 款**：
+   - 新分类页 `commercial-massage-chairs.html`（1 张卡 + 7 节文案 + 5 段 JSON-LD，commit a62a699）
+   - 10 个列表页侧栏各加一行 `Commercial Massage Chairs → commercial-massage-chairs.html`（每页 1 个 `<a>`，共 10 个文件，其余字节未动）
+   - 新商品详情页 `product-a5h1-coin-operated-massage-chair.html`（照 8D 模板：5 张图集 + 缩略图、价格阶梯、Key facts、规格表、亮点 5 条、批发段、Related、8 条 FAQ + FAQPage、Product/Offer/Breadcrumb、询盘表单预填「A5H1 Coin-Operated Massage Chair」）；OG 图 `assets/og/product-a5h1-coin-operated-massage-chair.jpg`；分类页卡片改指该产品页（commit 90f3bde）
+   - 图片 `assets/prod/coin-01..05.webp`（01 白底主图、02 正面带投币/纸币口、03 金色款、04 车间排椅、05 用户指定的 MASSAGE CHAIR MANUFACTURING 拼图），均带 `-t` 缩略图；来源用户 12-30 发的阿里图
+   - `products.json`：新增 product 条（`product-a5h1-coin-operated-massage-chair.html`），`listings["commercial-massage-chairs.html"]` 改指该页；旧的 `coin-operated-massage-chair.html` 条保留未用
+   - `chairs.html`：上午误加、后又加过的横条 / 卡片块 / Updated 日期行**全部撤掉**（commit b1bef02 → ee1adea → d7009ff），最终该页 = 14 款 14 张卡 + 侧栏一行 + dateModified 2026-12-30
+   - sitemap 67 → 69；IndexNow 推了 3 条
+2. **3 篇 Reddit 选题文章**（均：Reddit 来源链接 5–8 条 + 站内相关阅读；blog 卡片 21 → 24；sitemap 69 → 72；llms-full 重建；IndexNow 200；线上核对 200）：
+   - `blog-coin-operated-massage-chair-income.html` —— 投币椅一个月能收多少 + US$580 vs US$4,000 回本表（commit 5f54b94）
+   - `blog-coin-operated-massage-chair-location.html` —— 点位 / 三种场地交易 / 30 天测试（commit 579316b）
+   - `blog-are-massage-chairs-worth-it.html` —— 值不值、会不会闲置（commit c5c6713）
+3. 没做/决定不做：`products.html`（All Products）不加商用机（会把 19 → 20，还要连带改 container-loading-calculator 等 3 处「19」）——用户同意不改；外链（EC21 等 4 个免费目录）用户说「后面再说」。
+4. 今天 push 时网络抖动（DNS/TLS）各重试 2–3 次才成功；已确认最终都推上去了。
+
+**下次先做（12-31）**
+1. **Bing 复查**：`compare-4d-vs-8d-massage-chair.html`、`compare-sl-track-vs-s-track.html` 是否从「Indexed but cannot be served」恢复；Indexed 是否回到 19+（12-29 撤的 8 条 Block，隔 2 天再看）。
+2. **GSC 请求索引（用户，5 条新 URL）**：`/commercial-massage-chairs.html`、`/product-a5h1-coin-operated-massage-chair.html`、`/blog-coin-operated-massage-chair-income.html`、`/blog-coin-operated-massage-chair-location.html`、`/blog-are-massage-chairs-worth-it.html`
+3. Perplexity 从 Q11 继续（切回 Auto/Search）；结果到了补 `AI提及监测-20问与记录表.md` 两列。
+4. 外链（待用户开口）：EC21、ExportHub、Go4WorldBusiness、eWorldTrade 注册（邮箱激活需用户）+ 更新 TradeWheel 旧资料。
+5. 下一篇候选（Reddit）：**身高体重适配**（帖多且新；需要工厂给承重 / 靠背高 / 座深 / 腿托长）；备选：二手残值、报错代码自检。
+6. C 盘仍只剩约 180 MB（可清 `.video-edit` 155 MB、`tools\vercel-cli` 128 MB）。
+
+---
+
 ## 2026-12-30 · 商用机页标题补词（仅本页）
 
 - 用户：多出来一款产品，其他 69 页不动。之前那次把 Commercial Massage Chairs 加进 69 页下拉 + 10 页侧栏的改法**已撤回**（68 页已还原到 12-29 状态；商用机页自己的下拉也去掉自链接），线上重新部署。
