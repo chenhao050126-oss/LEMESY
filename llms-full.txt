@@ -2030,6 +2030,73 @@ See massage chairs → Request specifications →
 - Inside the LEMESY factory
 - All buying guides
 
+## How much does a coin-operated massage chair make? What operators report, and the break-even arithmetic
+
+URL: https://lemesy.com/blog-coin-operated-massage-chair-income.html
+
+Home / Blog / Coin-operated massage chair income
+OPERATOR GUIDE · 11 MIN READ
+# How much does a coin-operated massage chair make? What operators report, and the break-even arithmetic
+Search Reddit for “massage chair business” and the same three questions come up: what does one chair take in a month, what does it cost, and what eats the margin. Here is what operators there say, and how the arithmetic works for a US$499-580 vending chair.
+Updated 30 December 2026 · LEMESY engineering team
+## 1. What operators on Reddit actually report
+Ask in r/Entrepreneur, r/smallbusiness or r/vending and the answers come back in the same shape. These are self-reported numbers from different countries, some threads are years old, and none is audited - but the ranges are consistent enough to be useful as a sanity check.
+Question | What operators say | Thread
+Revenue per chair per month | Aim for US$500-1,000+; US$300 acceptable, US$600 good, premium locations higher | r/Entrepreneur, “Massage chair business”
+Price per session | “US$1 = 3 minutes” as a rule of thumb; a US$5 / 15-minute package is the usual step | r/Entrepreneur, “How profitable are the mall massage chairs?”
+What a chair costs | One older thread puts chairs at about US$4,000 each, bought locally | r/cutthebull, “Massage chair business”
+Repairs | “10%-80% of your net” depending on doing it yourself or calling a technician | r/Entrepreneur, “Massage chair business”
+Starting capital | Plan on roughly US$50,000 for a small set of chairs | r/smallbusiness, “Massage chair vending”
+The risk | “I saw many massage chairs get removed (not profitable?)” | r/Entrepreneur, “Massage chairs in malls as a side business”
+Two things repeat in every thread. Revenue is a function of the location and the price per minute, not of the chair - the same model takes a third as much in a quiet corridor as in a busy entrance. And the line item that turns a good site into a bad one is repair: a chair that sits out of order for three weeks earns nothing.
+## 2. The break-even arithmetic: US$580 chair against a US$4,000 chair
+The chairs in the Reddit threads were bought at local retail prices. A coin-operated chair bought factory-direct from Fujian is a different number: our A5H1 is US$580 per unit at 1-49 pieces and US$499 from 500 pieces. Take the price per session the threads use - US$5 for 15 minutes - and run the same chair in the same spot:
+Sessions per day | Revenue per month | Payback at US$580 | Payback at US$4,000
+2 | US$300 | 1.9 months | 13.3 months
+4 | US$600 | 1.0 month | 6.7 months
+6 | US$900 | 0.6 months | 4.4 months
+8 | US$1,200 | 0.5 months | 3.3 months
+10 | US$1,500 | 0.4 months | 2.7 months
+Assumptions: US$5 per session, 30 days a month, before venue share, power, cleaning and repairs. If the venue takes 20-30% of the takings, add roughly a third to every payback figure. A US$4,000 chair usually includes local delivery, installation and dealer support - that is what the premium buys; the chair itself is the same kind of machine.
+Read the table the other way round as well. At US$580 a chair does not need a premium location to make sense: two sessions a day covers it inside one season. That is also why operators in the threads talk about how many chairs a site can carry rather than which chair - a US$580 unit can be tested in four spots for the price of one retail chair.
+## 3. What the chair has to do to earn that money
+The operator features are the specification, not the massage programme. On the A5H1 they are: an alarm when someone sits down without paying; a 10-20 second free experience, so the chair sells itself; time set by the price; armrest buttons to lift, recline, adjust and pause; a USB port; a lockable iron cash box; and an app that shows takings in real time, so a route of chairs can be checked without driving to each one.
+The payment module decides which markets the chair can work in. The listed price covers one module - a coin acceptor or a bill acceptor. A chair with both is quoted higher, and a credit-card reader is a separate configuration. Tell the supplier the country and the currency before you order: a coin acceptor set for the wrong currency is a chair that takes nothing.
+Power is modest: 120 W on 110-240 V, 50/60 Hz, with 24 V at the chair. Any socket in the venue will carry it; the plug and cord are chosen for the destination country.
+## 4. Where the money leaks: repairs and spare parts
+The 10%-80% repair figure from the threads is the whole argument for buying parts with the container. On this class of chair the failures that stop a payment are usually small: a coin acceptor that jams, a roller carriage belt or plastic gear, an airbag that will not inflate, a hand controller or control board, a limit switch on the recline. None of them is expensive; all of them take the chair out of service while the part travels by air.
+- Stock the small parts with the chair order. Control boards, hand controllers, airbag sets and one spare coin acceptor per ten chairs.
+- Use the app to find the fault before the visit. A chair that shows takings at zero while the venue says it is busy is usually the acceptor, not the chair.
+- Agree the warranty in writing before the container ships. Who pays for the part, who pays for the labour, and how many days a replacement takes to arrive.
+The warranty and spare parts article sets out what to agree; the 40HQ loading guide shows how much room a spare-parts carton takes (almost none).
+## 5. The supplier checklist for a vending chair
+Ask | A5H1 answer
+Unit price by quantity | US$580 (1-49), US$575 (50-99), US$560 (100-499), US$499 (500+)
+What the price includes | One payment module: coin acceptor or bill acceptor; coin + bill quoted higher; card reader separate
+Minimum order and lead time | MOQ 1 unit; 15 days for 1-10 units, 30 days for 11-60 units after deposit
+Power | 120 W, 110-240 V, 50/60 Hz; 24 V at the chair
+Carton and loading | 134 × 76 × 110 cm, 1.120 m³, 63 kg net / 78 kg gross, 60 units per 40HQ
+Certification | CE, RoHS, LVD
+Customisation | Logo or pattern from US$2 per piece (5 pcs min.); packaging from US$2 per piece (5 pcs min.); feature changes from 10 pcs
+The full specification sits on the A5H1 coin-operated massage chair page; the operator features and the payment options are explained on the coin-operated chair guide , and the line on the commercial massage chairs page.
+## 6. What we will not claim
+We manufacture the chair; we do not run the route, and we cannot tell you what a given location will take. The figures above are either quoted from public operator threads or labelled as assumptions. The chair is sold as a paid relaxation session - rollers, airbags, heat and foot massage - not as a treatment, and no medical claim is made for it.
+What we can say: at US$499-580 per unit, one chair per site is a cheap way to test a location before committing real money to it. Buy one, put it where people already wait, and let the app tell you in a month whether the site deserves the second chair.
+Ask for a quotation or a sample → See the A5H1 →
+## Sources
+- r/Entrepreneur: Massage chair business
+- r/Entrepreneur: How profitable are the mall massage chairs?
+- r/smallbusiness: Massage chair vending
+- r/Entrepreneur: Massage chairs in malls as a side business
+- r/cutthebull: Massage chair business
+## Related reading
+- Coin-operated massage chair: operator features, payment options and placement
+- A5H1 Coin-Operated Massage Chair: price, specification and packing
+- Commercial massage chairs
+- Warranty and spare parts for importers
+- What a massage chair really costs to land
+- Massage chairs for gyms and recovery rooms
+
 ## How Many Massage Chairs Fit in a 40HQ (And How to Work Out Freight per Unit)
 
 URL: https://lemesy.com/blog-container-loading-freight.html
