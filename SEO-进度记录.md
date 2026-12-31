@@ -1,5 +1,33 @@
 # lemesy.com SEO 进度记录
 
+## 2026-12-31 收工版 · 收录全面排查 + Perplexity + C 盘清理（元旦假期后回来做外链）
+
+**今天做完的**
+1. **Bing 复查**（详见下一节）：两页已恢复 Indexed successfully，Site Explorer 仍 17。
+2. **GSC / Bing 全量收录排查**：
+   - GSC（数据更新 12-28）：已编入索引 **61** / 未编入 **6**。未编入 6 条：2 条备用网页（`index.html`、`contact.html?product=mats`，规范标记正常）· 3 条已抓取未编入（`coin-operated-massage-chair.html`、`faqs.html`、`payment-terms.html`，12-29 抓的，排队）· 1 条已发现未编入（`product-4d-full-body-chair.html`，没被抓过；站内 22 个内链、在 sitemap）。
+   - 12-30 新上的 3 页（commercial 分类页、A5H1 产品页、income 博客）**GSC 3/3 已收录**。
+   - sitemap：成功，上次读取 12-27、发现 59 条（当时 59，现 72，下次读取同步）。
+   - 效果：近 28 天（12-02~12-29）点击 1、展示 780、CTR 0.1%、均位 29.7；近 3 个月（11-16 起）点击 **8**、展示 **918**、CTR 0.9%、均位 **29.1**、查询 109 条。
+   - Bing：Indexed 17 / Excluded 2 / Warning 1 / URLs 20；3 个新页 Discovered but not crawled（12-30 发现）；`oem-odm.html` Excluded（20 Nov 抓）；API InIndex 12-30 = 29；URL 提交配额 每天 100、**每月 100**（未用）。
+3. **Perplexity Q11–Q20**（Search 模式代跑）：提到 5/10（Q11、12、13、15、19），引用 5/10 且全是内页（wholesale ×4、4d ×2、chairs ×1、blog-landed-cost ×1；首页 ×3）；未提 5 题是流程/名单题（Q14、Q16–18、Q20）。原始记录 `ai-mention-2026-12\perplexity.md`；记录表 Perplexity 列 Q11–Q20 已填。**Q1–Q10（Computer 模式）待补，Gemini 整列待补。**
+4. 用户已在 GSC 请求索引 5 条（commercial 分类页、A5H1 产品页、3 篇新博客）。
+5. **C 盘清理**：0.21 GB → **7.78 GB**。删了 npm-cache 936 MB、AliWorkbenchTemp 1.3 GB、Temp、Chrome 缓存、360 旧版 254 MB + Cache/Code Cache 201 MB、AlibabaSupplier 1393 MB、QianniuCEF 953 MB、AlibabaSupplierCEF 312 MB、QianniuTemp 158 MB、1688CEF 125 MB、1688-buyer-pc-updater 65 MB、DingTalk 175 MB。360 还剩 237 MB 被 sesvc / 360huabao / 360zipUpdate 占用。
+6. **流量复盘**：7 周新站、3 个月 8 点击/918 展示/均位 29.1 → 还到不了询盘阶段（广告才有咨询）；接近第一页的页面：compare-4d 14.3（111 展示）、CE 认证 8.3（82）、首页 10.4（80）、chairs 16.3（69）、quality 19.9（33）。加速三件事：外链、这 5 页的 title/内链、只写买家意图词。
+7. **外链方案已讲清**：EC21 → ExportHub → Go4WorldBusiness → eWorldTrade，每站 6 步（注册 → 公司资料 → 简介 → 类目 → 图 → 邮箱验证）；文案用 `offsite\company-profile.md` + `offsite\logo-square.png`，名称/地址/电话三处必须一致。**用户决定元旦放假回来再开工。**
+
+**下次先做（2027-01-04 起）**
+1. **EC21 注册**（外链第一站）：我开浏览器填，用户只收邮箱验证码。
+2. 5 个接近第一页页面的 title/description + 内链优化（compare-4d、CE 认证、chairs、quality、首页）——待用户点头。
+3. GSC：重新提交 sitemap（让它读 72 条）；可对 `product-4d-full-body-chair.html` 请求索引；3 条已抓取未编入等一周再看。
+4. Perplexity Q1–Q10 历史回填 + Gemini 列。
+5. Bing API 提交 5 条新 URL（月配额 100）——待确认。
+6. 下一篇 blog：身高体重适配（等工厂给承重 / 靠背高 / 座深 / 腿托长）。
+7. `oem-odm.html` 在 Bing 被 Excluded（20 Nov 抓）——待查。
+8. 360 剩 237 MB（sesvc 等后台进程）——退出后可删。
+
+---
+
 ## 2026-12-31 · Bing 复查（12-29 撤 Block 后第 2 天）
 
 - 只读，浏览器 `browser_user`（已登录 fjlms6251@gmail.com）读 Bing Webmaster Tools；截图在 `bing-recheck-2026-12-31\01-site-explorer-overview.png`、`02-url-inspection-compare-4d-vs-8d-massage-chair.png`、`03-url-inspection-compare-sl-track-vs-s-track.png`。
