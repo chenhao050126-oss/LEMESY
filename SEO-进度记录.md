@@ -1,5 +1,15 @@
 # lemesy.com SEO 进度记录
 
+## 2026-12-31 · Bing 复查（12-29 撤 Block 后第 2 天）
+
+- 只读，浏览器 `browser_user`（已登录 fjlms6251@gmail.com）读 Bing Webmaster Tools；截图在 `bing-recheck-2026-12-31\01-site-explorer-overview.png`、`02-url-inspection-compare-4d-vs-8d-massage-chair.png`、`03-url-inspection-compare-sl-track-vs-s-track.png`。
+- Site Explorer（Indexed URLs，Last 6 months）：**Indexed 17 / Error 0 / Warning 1 / Excluded 2 / URLs 20** —— 与 12-29 完全相同，计数还没回升（12-28 是 19）。
+- URL Inspection：`compare-4d-vs-8d-massage-chair.html` 与 `compare-sl-track-vs-s-track.html` 都已从 12-29 的「Indexed but cannot be served」变成 **Indexed successfully / URL can appear on Bing**；Crawl allowed Yes、Page Fetch Successful、Indexing allowed Yes、No SEO/GEO issues found。两页最后抓取仍是 01 Dec 18:44 / 24 Dec 18:44（撤 Block 后没重抓，是状态重算）。
+- API 旁证：Bing Webmaster API GetCrawlStats 的 InIndex 12-29 27 → 12-30 **29**，12-30 抓 14 页、2xx 31、CrawlErrors 0；GetUrlInfo 最后抓取时间同为 01 Dec / 24 Dec。
+- 结论：两页已恢复可服务；总览 Indexed 计数可能滞后，1–2 天后（1-2）再看是否回到 19+。
+
+---
+
 ## 2026-12-30 收工版 · 商用机独立成线 + 3 篇 Reddit 选题文章
 
 **今天做完的**
